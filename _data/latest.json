@@ -2,7 +2,7 @@
  "day": "2026-11-28",
  "label": "Saturday 28 November 2026",
  "issue": 39,
- "edition_label": "Midday edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-11-28",
@@ -85,23 +85,43 @@
     "sunset": "15:57",
     "summary": "Heavy drizzle likely. A high of 11°C and a low of 5°C, a moderate breeze from the south, gusting 35 mph. Sunrise 07:33, sunset 15:57."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": {
+    "day": "2026-11-29",
+    "code": 51,
+    "words": "light drizzle",
+    "icon": "🌦️",
+    "high": 11,
+    "low": 8,
+    "rain_chance": 84,
+    "rain_mm": 0.1,
+    "wind": 11,
+    "gusts": 22,
+    "direction": "westerly",
+    "sunrise": "07:35",
+    "sunset": "15:56",
+    "summary": "Light drizzle likely. A high of 11°C and a low of 8°C, a moderate breeze from the west. Sunrise 07:35, sunset 15:56."
+   }
   }
  ],
  "weather": {
-  "day": "2026-11-28",
-  "code": 55,
-  "words": "heavy drizzle",
-  "icon": "🌧️",
+  "day": "2026-11-29",
+  "code": 51,
+  "words": "light drizzle",
+  "icon": "🌦️",
   "high": 11,
-  "low": 5,
-  "rain_chance": 100,
-  "rain_mm": 4.0,
-  "wind": 17,
-  "gusts": 35,
-  "direction": "southerly",
-  "sunrise": "07:33",
-  "sunset": "15:57",
-  "summary": "Heavy drizzle likely. A high of 11°C and a low of 5°C, a moderate breeze from the south, gusting 35 mph. Sunrise 07:33, sunset 15:57."
+  "low": 8,
+  "rain_chance": 84,
+  "rain_mm": 0.1,
+  "wind": 11,
+  "gusts": 22,
+  "direction": "westerly",
+  "sunrise": "07:35",
+  "sunset": "15:56",
+  "summary": "Light drizzle likely. A high of 11°C and a low of 8°C, a moderate breeze from the west. Sunrise 07:35, sunset 15:56."
  },
  "briefing": {
   "day": "2026-11-27",
