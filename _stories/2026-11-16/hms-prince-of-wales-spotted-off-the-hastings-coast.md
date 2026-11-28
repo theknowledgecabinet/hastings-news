@@ -53,6 +53,9 @@ related:
 - url: /2026/10/23/police-secure-closure-order-for-hastings-property/
   title: Police secure closure order for Hastings property
   day: '2026-10-23'
+- url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
+  title: Vehicle seized in Whitefriars Road after drug reports
+  day: '2026-11-28'
 ---
 {% raw %}
 Royal Navy aircraft carrier HMS Prince of Wales passed the Hastings coast on the morning of Monday 16 November, according to local photographer Marie Richardson, who captured the picture.

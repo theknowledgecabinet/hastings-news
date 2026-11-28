@@ -55,15 +55,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
+  title: Vehicle seized in Whitefriars Road after drug reports
+  day: '2026-11-28'
 - url: /2026/11/03/police-make-18-weekend-arrests-in-hastings-and-rother/
   title: Police make 18 weekend arrests in Hastings and Rother
   day: '2026-11-03'
 - url: /2026/11/13/police-appeal-for-information-over-st-leonards-burglary/
   title: Police appeal for information over St Leonards burglary
   day: '2026-11-13'
-- url: /2026/10/28/police-launch-safer-town-centres-campaign-and-new-asb-powers/
-  title: Police launch Safer Town Centres campaign and new ASB powers
-  day: '2026-10-28'
 ---
 {% raw %}
 Sussex Police are asking for witnesses after an alleged assault in Hastings town centre.

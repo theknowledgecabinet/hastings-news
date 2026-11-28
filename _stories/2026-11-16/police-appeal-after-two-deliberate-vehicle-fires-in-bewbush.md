@@ -53,12 +53,12 @@ related:
 - url: /2026/11/14/sussex-police-warn-against-uninsured-drivers-with-roadside-checks/
   title: Sussex Police warn against uninsured drivers with roadside checks
   day: '2026-11-14'
+- url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
+  title: Vehicle seized in Whitefriars Road after drug reports
+  day: '2026-11-28'
 - url: /2026/10/27/police-appeal-after-catapults-reported-in-bexhill-s-egerton-park/
   title: Police appeal after catapults reported in Bexhill's Egerton Park
   day: '2026-10-27'
-- url: /2026/11/19/police-appeal-for-witnesses-after-alleged-assault-in-hastings-town/
-  title: Police appeal for witnesses after alleged assault in Hastings town centre
-  day: '2026-11-19'
 ---
 {% raw %}
 Sussex Police are appealing for witnesses after two vehicle fires in Bewbush, which are being treated as deliberate.

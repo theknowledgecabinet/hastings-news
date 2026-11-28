@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 28 Nov 2026 12:38:20 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 18:36:50 +0000</lastBuildDate>
+  <item>
+    <title>Vehicle seized in Whitefriars Road after drug reports</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/</link>
+    <guid isPermaLink="false">story-295</guid>
+    <pubDate>Sat, 28 Nov 2026 18:36:50 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>Sussex Police have seized a vehicle in Hastings following reports of suspected drug-related activity on Whitefriars Road. Officers attended the scene after a member of the public provided information about a vehicle believed to be linked to the activity.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/295/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>You&#x27;s Chinese Restaurant in St Leonards given food hygiene rating of 1</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/28/you-s-chinese-restaurant-in-st-leonards-given-food-hygiene-rating-of-1/</link>
@@ -844,16 +855,6 @@
     <description>A Bexhill councillor has raised concerns over pedestrian safety as part of proposals to build 146 new homes on land off Spindlewood Drive in Little Common.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/228/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings veteran to walk 40 miles for two local charities</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/19/hastings-veteran-to-walk-40-miles-for-two-local-charities/</link>
-    <guid isPermaLink="false">story-229</guid>
-    <pubDate>Thu, 19 Nov 2026 19:07:22 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>John Holland-Hobbs from Hastings will walk 40 miles in 12 hours on Saturday 28 November to raise funds for the East Sussex Veterans Hub and the Hastings and Rother Ukrainian Branch.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/229/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
     </media:content>
   </item>
 </channel>

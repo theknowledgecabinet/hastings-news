@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/crime.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 25 Nov 2026 07:08:53 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 18:36:50 +0000</lastBuildDate>
+  <item>
+    <title>Vehicle seized in Whitefriars Road after drug reports</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/</link>
+    <guid isPermaLink="false">story-295</guid>
+    <pubDate>Sat, 28 Nov 2026 18:36:50 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>Sussex Police have seized a vehicle in Hastings following reports of suspected drug-related activity on Whitefriars Road. Officers attended the scene after a member of the public provided information about a vehicle believed to be linked to the activity.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/295/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Hastings driver fined for hitting traffic lights</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/25/hastings-driver-fined-for-hitting-traffic-lights/</link>
