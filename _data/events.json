@@ -44,6 +44,39 @@
   "when": "Sun 29 Nov"
  },
  {
+  "starts": "2026-11-30",
+  "ends": null,
+  "title": "Donna Canale’s End of Term Showcase",
+  "time": "7:00pm – 9:30pm",
+  "venue": "Barnaby's Lounge, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/live-music/donna-canales-end-of-term-showcase/",
+  "summary": "Donna Canale’s Jazz Class presents its End of Term Showcase, featuring singers performing jazz standards, swinging favourites and soulful blues. The evening offers a warm, welcoming atmosphere with live vocals and food available.",
+  "when": "Mon 30 Nov"
+ },
+ {
+  "starts": "2026-11-30",
+  "ends": null,
+  "title": "Jenny Lind Open Mic: Plugged In Mondays",
+  "time": "7:00pm – 10:00pm",
+  "venue": "The Jenny Lind, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/live-music/jenny-lind-open-mic-plugged-in-mondays/",
+  "summary": "Open mic nights hosted by James Friis-Lawrence and Josh Gentle, welcoming seasoned performers and first-timers to share music with a friendly crowd.",
+  "when": "Mon 30 Nov"
+ },
+ {
+  "starts": "2026-11-30",
+  "ends": null,
+  "title": "Christmas Vintage Collage Workshop",
+  "time": "3:00pm – 5:00pm",
+  "venue": "Barnaby's Lounge, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/courses-classes-workshops/christmas-vintage-collage-workshop/",
+  "summary": "Join artist Susie Warren to make festive cards and decorations using Victorian and 20th-century paper materials. Beginners and experienced participants are welcome, with a £5–£10 donation covering materials and tuition.",
+  "when": "Mon 30 Nov"
+ },
+ {
   "starts": "2026-12-02",
   "ends": null,
   "title": "The Longshore Drifters",
@@ -64,5 +97,16 @@
   "url": "https://hastingssussex.uk/events/shopping-fairs-markets/hastings-old-town-christmas-late-night-opening/late-night-christmas-shopping-and-photobooth/",
   "summary": "Shop and visit the Sparkes photobooth, open late for Hastings Old Town late night Christmas shopping.",
   "when": "Thu 3 Dec"
+ },
+ {
+  "starts": "2026-12-05",
+  "ends": null,
+  "title": "Winter Wonderland Snowflake Ball",
+  "time": "8 pm",
+  "venue": "St Leonards Church, St Leonards",
+  "places": "St Leonards",
+  "url": "https://whatshappeninghastings.co.uk/event/winter-wonderland-snowflake-ball/",
+  "summary": "A late-night ball with live music and DJs at St Leonards Church, featuring a best-dressed prize and dancing until 1:30 am. The event supports Arts on Prescription's art and nature sessions in Alexandra Park.",
+  "when": "Sat 5 Dec"
  }
 ]
