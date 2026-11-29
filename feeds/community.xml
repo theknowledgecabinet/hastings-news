@@ -6,7 +6,29 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 28 Nov 2026 07:07:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:37:51 +0000</lastBuildDate>
+  <item>
+    <title>JJ Waller&#x27;s St Leonards and Hastings Volume 3 released</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/jj-waller-s-st-leonards-and-hastings-volume-3-released/</link>
+    <guid isPermaLink="false">story-301</guid>
+    <pubDate>Sun, 29 Nov 2026 12:37:51 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Photographer JJ Waller has released the third volume of his St Leonards and Hastings photography series in time for Christmas. The book is described by contributors Erica Smith and Tina Morris as a gift for local residents, capturing the town&#x27;s change over the years.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/301/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Bookbuster owner Tim Barton urges locals to support independent shops</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/bookbuster-owner-tim-barton-urges-locals-to-support-independent-shops/</link>
+    <guid isPermaLink="false">story-299</guid>
+    <pubDate>Sun, 29 Nov 2026 12:37:18 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Tim Barton, who has run Bookbuster on Queen’s Road in Hastings for 13 years, says independent bookshops are struggling against online sales and chain stores.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/299/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Hastings Old Town landmark property goes to auction</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/28/hastings-old-town-landmark-property-goes-to-auction/</link>
@@ -517,28 +539,6 @@
     <category>Community &amp; people</category>
     <description>The 10cc will play a greatest hits show at the White Rock Theatre on Wednesday 20 May 2027, the band&#x27;s booking for the town has been announced.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/210/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Morris dancers close Hastings Old Town Cider Festival at the Crown</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/18/morris-dancers-close-hastings-old-town-cider-festival-at-the-crown/</link>
-    <guid isPermaLink="false">story-212</guid>
-    <pubDate>Wed, 18 Nov 2026 07:29:50 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Hastings&#x27; newest Morris dance side, The Molly Winklers, danced at the Crown pub in All Saints Street on Saturday as the final act of the Old Town Cider Festival.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/212/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings housing co-operative to dissolve after a year at 5 Harold Place</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/17/hastings-housing-co-operative-to-dissolve-after-a-year-at-5-harold/</link>
-    <guid isPermaLink="false">story-207</guid>
-    <pubDate>Tue, 17 Nov 2026 19:27:35 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A Hastings housing co-operative has announced it is to be dissolved, having been unable to continue.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/207/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

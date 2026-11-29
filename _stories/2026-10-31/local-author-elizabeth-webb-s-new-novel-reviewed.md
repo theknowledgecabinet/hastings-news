@@ -56,6 +56,10 @@ image:
   licence_url: null
   page: ''
   default: false
+related:
+- url: /2026/11/29/bookbuster-owner-tim-barton-urges-locals-to-support-independent-shops/
+  title: Bookbuster owner Tim Barton urges locals to support independent shops
+  day: '2026-11-29'
 ---
 {% raw %}
 A new book by locally based author Elizabeth Webb has been reviewed by Michael Salmon in the Hastings Online Times. Dexter's Lot, published by BiblioMuso, follows its protagonist as he stumbles "from the exciting world of rock music to the mundane world of the supermarket," enduring many trials along the way.
