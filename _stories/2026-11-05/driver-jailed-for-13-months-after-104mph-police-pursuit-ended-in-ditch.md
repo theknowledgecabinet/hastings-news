@@ -62,6 +62,9 @@ related:
 - url: /2026/11/25/hastings-driver-fined-for-hitting-traffic-lights/
   title: Hastings driver fined for hitting traffic lights
   day: '2026-11-25'
+- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
+  title: Driver, 75, reported after police stop on Bexhill Road
+  day: '2026-11-29'
 ---
 {% raw %}
 A disqualified driver has been jailed for 13 months after leading police on a 31-minute pursuit through Hastings, Winchelsea and Rye that ended in a ditch in Iden.

@@ -58,12 +58,12 @@ related:
 - url: /2026/10/30/police-appeal-after-car-and-horse-rider-incident-in-bexhill/
   title: Police appeal after car and horse rider incident in Bexhill
   day: '2026-10-30'
+- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
+  title: Driver, 75, reported after police stop on Bexhill Road
+  day: '2026-11-29'
 - url: /2026/11/14/trains-between-bexhill-and-eastbourne-cut-short-by-signalling-fault/
   title: Trains between Bexhill and Eastbourne cut short by signalling fault
   day: '2026-11-14'
-- url: /2026/11/19/bexhill-councillor-raises-pedestrian-safety-concerns-over-146-homes/
-  title: Bexhill councillor raises pedestrian safety concerns over 146 homes plan
-  day: '2026-11-19'
 ---
 {% raw %}
 A collision involving multiple vehicles was reported on the A259 Little Common Road in Bexhill on Tuesday evening.

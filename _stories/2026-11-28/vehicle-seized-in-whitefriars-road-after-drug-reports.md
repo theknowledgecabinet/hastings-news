@@ -61,9 +61,9 @@ related:
 - url: /2026/10/23/police-secure-closure-order-for-hastings-property/
   title: Police secure closure order for Hastings property
   day: '2026-10-23'
-- url: /2026/11/03/police-make-18-weekend-arrests-in-hastings-and-rother/
-  title: Police make 18 weekend arrests in Hastings and Rother
-  day: '2026-11-03'
+- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
+  title: Driver, 75, reported after police stop on Bexhill Road
+  day: '2026-11-29'
 ---
 {% raw %}
 Sussex Police have seized a vehicle in Hastings following reports of suspected drug-related activity on Whitefriars Road. Officers attended the scene after a member of the public provided information about a vehicle believed to be linked to the activity.

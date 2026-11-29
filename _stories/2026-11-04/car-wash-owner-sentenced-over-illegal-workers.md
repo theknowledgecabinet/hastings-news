@@ -61,9 +61,9 @@ related:
 - url: /2026/11/18/hastings-man-found-guilty-of-multiple-rapes-police-say/
   title: Hastings man found guilty of multiple rapes, police say
   day: '2026-11-18'
-- url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
-  title: Vehicle seized in Whitefriars Road after drug reports
-  day: '2026-11-28'
+- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
+  title: Driver, 75, reported after police stop on Bexhill Road
+  day: '2026-11-29'
 ---
 {% raw %}
 A car wash owner in Hastings has been sentenced after illegal workers were repeatedly found at his business, Sussex Police said.

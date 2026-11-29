@@ -62,9 +62,9 @@ related:
 - url: /2026/11/07/st-leonards-and-hastings-properties-sell-at-clive-emson-auction/
   title: St Leonards and Hastings properties sell at Clive Emson auction
   day: '2026-11-07'
-- url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
-  title: Christmas Tree Festival returns to St Clements Church
-  day: '2026-11-19'
+- url: /2026/11/29/guestling-house-hotel-and-vineyard-listed-for-1-5m/
+  title: Guestling House Hotel and vineyard listed for £1.5m
+  day: '2026-11-29'
 ---
 {% raw %}
 A mixed commercial and residential property in Hastings Old Town is coming up for auction in December. The end-terrace at 58A & 58B High Street is listed with a freehold guide price of £260,000-plus. It is famously known as the Shirley Leaf & Petal Company and home to the Flower Makers Museum.

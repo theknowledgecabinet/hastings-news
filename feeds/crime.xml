@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/crime.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 28 Nov 2026 18:36:50 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:37:52 +0000</lastBuildDate>
+  <item>
+    <title>Driver, 75, reported after police stop on Bexhill Road</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/</link>
+    <guid isPermaLink="false">story-302</guid>
+    <pubDate>Sun, 29 Nov 2026 18:37:52 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>A 75-year-old motorist has been reported for multiple driving offences after being stopped by police on Bexhill Road in Hastings.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/302/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Vehicle seized in Whitefriars Road after drug reports</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/</link>

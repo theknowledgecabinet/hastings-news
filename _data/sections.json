@@ -4,7 +4,7 @@
   "label": "Crime & courts",
   "colour": "#b03a2e",
   "url": "/section/crime/",
-  "count": 41
+  "count": 42
  },
  {
   "key": "politics",
@@ -32,7 +32,7 @@
   "label": "Business",
   "colour": "#2e7d4f",
   "url": "/section/business/",
-  "count": 21
+  "count": 22
  },
  {
   "key": "traffic",

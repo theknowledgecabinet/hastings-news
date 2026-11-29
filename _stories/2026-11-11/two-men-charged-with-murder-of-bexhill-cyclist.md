@@ -62,6 +62,9 @@ image:
   default: false
 checked: '2026-11-11T08:26:27+00:00'
 related:
+- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
+  title: Driver, 75, reported after police stop on Bexhill Road
+  day: '2026-11-29'
 - url: /2026/11/18/officers-visit-east-sussex-college-to-talk-to-students-about-knife/
   title: Officers visit East Sussex College to talk to students about knife crime
   day: '2026-11-18'

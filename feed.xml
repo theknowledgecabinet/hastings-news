@@ -6,7 +6,29 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 29 Nov 2026 12:37:51 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:38:15 +0000</lastBuildDate>
+  <item>
+    <title>Guestling House Hotel and vineyard listed for £1.5m</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/guestling-house-hotel-and-vineyard-listed-for-1-5m/</link>
+    <guid isPermaLink="false">story-303</guid>
+    <pubDate>Sun, 29 Nov 2026 18:38:15 +0000</pubDate>
+    <category>Business</category>
+    <description>Guestling House Hotel, a countryside hospitality business in the village of Guestling, has been put up for sale. The property is located on Winchelsea Road, between Hastings and Rye, and is set within a 20-acre estate.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/303/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Driver, 75, reported after police stop on Bexhill Road</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/</link>
+    <guid isPermaLink="false">story-302</guid>
+    <pubDate>Sun, 29 Nov 2026 18:37:52 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>A 75-year-old motorist has been reported for multiple driving offences after being stopped by police on Bexhill Road in Hastings.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/302/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>JJ Waller&#x27;s St Leonards and Hastings Volume 3 released</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/jj-waller-s-st-leonards-and-hastings-volume-3-released/</link>
@@ -835,27 +857,6 @@
     <description>The 18th Smudger&#x27;s Charity Golf Day has raised more than £7,500, taking the total raised since the charity launched to more than £110,000, the Hastings Observer reports.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/236/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Planning roundup: new houses, surgery flats and games area among latest applications</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/20/planning-roundup-new-houses-surgery-flats-and-games-area-among-latest/</link>
-    <guid isPermaLink="false">story-237</guid>
-    <pubDate>Fri, 20 Nov 2026 12:54:52 +0000</pubDate>
-    <category>Council</category>
-    <description>Proposals for four new houses, the conversion of a former GP surgery into flats and a new outdoor sports facility are among the latest planning applications submitted to Hastings Borough Council, the Hastings Observer reports.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/237/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Refugee resettlement project reports 264 moved into work or education</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/20/refugee-resettlement-project-reports-264-moved-into-work-or-education/</link>
-    <guid isPermaLink="false">story-231</guid>
-    <pubDate>Fri, 20 Nov 2026 07:44:14 +0000</pubDate>
-    <category>Council</category>
-    <description>Hastings Borough Council&#x27;s Resettlement Employability Project has supported more than 384 people since launching in 2023, with 264 participants moving into employment or education, the council said. That includes 56 people so far this year.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/231/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
     </media:content>
   </item>
 </channel>

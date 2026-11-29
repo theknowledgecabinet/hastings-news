@@ -61,12 +61,12 @@ related:
 - url: /2026/11/21/hastings-charity-secretary-speaks-out-for-mothers-separated-from/
   title: Hastings charity secretary speaks out for mothers separated from their children
   day: '2026-11-21'
+- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
+  title: Driver, 75, reported after police stop on Bexhill Road
+  day: '2026-11-29'
 - url: /2026/11/21/hastings-women-take-to-seafront-to-support-lift-the-curfew-campaign/
   title: Hastings women take to seafront to support 'Lift the Curfew' campaign
   day: '2026-11-21'
-- url: /2026/11/25/hastings-driver-fined-for-hitting-traffic-lights/
-  title: Hastings driver fined for hitting traffic lights
-  day: '2026-11-25'
 ---
 {% raw %}
 A Hastings mother has won a national award for her campaign to make the roads safer, following the death of her son in a road accident.
