@@ -6,7 +6,27 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/council.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 26 Nov 2026 18:38:45 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 09:40:12 +0000</lastBuildDate>
+  <item>
+    <title>Political accountability: Council approves £1.55m playground upgrade plan</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/</link>
+    <guid isPermaLink="false">story-298</guid>
+    <pubDate>Sun, 29 Nov 2026 09:40:12 +0000</pubDate>
+    <category>Council</category>
+    <description>Hastings Borough Council has approved a £1.55 million programme to improve playgrounds across the borough. The funding comes from three sources: £1.0 million from the Pride in Place Impact Fund, £270,000 from the Ministry of Housing, Communities and Local Government Playground Fund, and £280,000 from existing Council capital funding. Cabinet resolved unanimously to use these funds for the borough-wide improvement programme.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/abstract/story-298/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
+  <item>
+    <title>Political accountability: Council approves new payment model for care homes</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/29/political-accountability-council-approves-new-payment-model-for-care/</link>
+    <guid isPermaLink="false">story-297</guid>
+    <pubDate>Sun, 29 Nov 2026 09:38:45 +0000</pubDate>
+    <category>Council</category>
+    <description>East Sussex County Council has approved a change to how it pays residential and nursing care homes. The Lead Member for Adult Social Care and Health, Mark Estcourt, agreed to move to a &#x27;gross payment model&#x27; starting in the 2027/28 financial year. The decision follows a business case that outlined the preferred option for this transition.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/abstract/story-297/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
   <item>
     <title>Hastings Pride in Place board agrees £75,000 capacity funding</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/26/hastings-pride-in-place-board-agrees-75-000-capacity-funding/</link>
@@ -503,28 +523,6 @@
     <category>Council</category>
     <description>The West Hill Lift has been closed for essential surveys and repairs, according to the Hastings Independent Press.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/111/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings Draft Local Plan: Convent site open for comment until 12 November</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/05/hastings-draft-local-plan-convent-site-open-for-comment-until-12/</link>
-    <guid isPermaLink="false">story-107</guid>
-    <pubDate>Thu, 05 Nov 2026 08:19:34 +0000</pubDate>
-    <category>Council</category>
-    <description>The deadline for the public to comment on the Hastings Borough Council&#x27;s Draft Local Plan is Thursday 12 November, and one of the most argued-over parts of it is what happens to the Convent of the Holy Child Jesus in Lower Bohemia.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/107/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Council to seek group to take lease of Hollington Community Centre</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/04/council-to-seek-group-to-take-lease-of-hollington-community-centre/</link>
-    <guid isPermaLink="false">story-103</guid>
-    <pubDate>Wed, 04 Nov 2026 19:18:58 +0000</pubDate>
-    <category>Council</category>
-    <description>East Sussex County Council is looking for a local group to take on the lease of Hollington Community Centre in Old Church Road, after saying the building needs significant investment to bring it back into good repair.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/103/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

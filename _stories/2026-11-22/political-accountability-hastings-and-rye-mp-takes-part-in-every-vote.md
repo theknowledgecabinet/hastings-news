@@ -66,15 +66,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/11/29/political-accountability-mp-raises-care-home-fee-hike-and-energy/
+  title: 'Political accountability: MP raises care home fee hike and energy bills in Commons'
+  day: '2026-11-29'
 - url: /2026/10/27/173-residents-urge-hastings-mp-to-publicly-oppose-rosebank-oil-field/
   title: 173 residents urge Hastings MP to publicly oppose Rosebank oil field
   day: '2026-10-27'
 - url: /2026/10/28/eight-hastings-and-rother-residents-renew-challenge-to-mp-over/
   title: Eight Hastings and Rother residents renew challenge to MP over Palestine Action ban
   day: '2026-10-28'
-- url: /2026/11/06/mp-joins-launch-of-hastings-st-leonards-poppy-appeal/
-  title: MP joins launch of Hastings & St Leonards Poppy Appeal
-  day: '2026-11-06'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/hastings-and-rye-mp/

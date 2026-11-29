@@ -59,12 +59,12 @@ related:
 - url: /2026/11/03/toilets-top-of-residents-list-in-21-5m-pride-in-place-survey/
   title: Toilets top of residents' list in £21.5m Pride in Place survey
   day: '2026-11-03'
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
   title: Hastings to get £1.2 million Fairness Fund for community projects
   day: '2026-10-28'
-- url: /2026/11/26/hastings-pride-in-place-board-agrees-75-000-capacity-funding/
-  title: Hastings Pride in Place board agrees £75,000 capacity funding
-  day: '2026-11-26'
 ---
 {% raw %}
 New litter bins are being installed around Hastings as part of the government's Pride in Place scheme, which saw the town awarded £20 million.

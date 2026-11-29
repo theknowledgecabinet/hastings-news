@@ -58,15 +58,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/10/28/hastings-to-receive-1m-from-the-government-s-derelict-buildings-fund/
   title: Hastings to receive £1m from the government's derelict buildings fund
   day: '2026-10-28'
 - url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
   title: Hastings to get £1.2 million Fairness Fund for community projects
   day: '2026-10-28'
-- url: /2026/11/26/ombudsman-upholds-complaint-against-east-sussex-county-council/
-  title: Ombudsman upholds complaint against East Sussex County Council
-  day: '2026-11-26'
 ---
 {% raw %}
 East Sussex County Council has secured £2.9 million of incentive funding from the Department for Transport for road maintenance after publishing its Highway Maintenance Transparency Report.

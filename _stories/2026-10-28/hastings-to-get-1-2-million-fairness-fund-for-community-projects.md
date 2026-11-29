@@ -53,15 +53,15 @@ image:
   default: false
 checked: '2026-10-28T13:05:34+00:00'
 related:
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/10/28/hastings-to-receive-1m-from-the-government-s-derelict-buildings-fund/
   title: Hastings to receive £1m from the government's derelict buildings fund
   day: '2026-10-28'
 - url: /2026/11/19/hastings-council-approves-4-4-million-for-playgrounds-padel-courts/
   title: Hastings council approves £4.4 million for playgrounds, padel courts and heritage repairs
   day: '2026-11-19'
-- url: /2026/10/29/new-litter-bins-appear-in-hastings-under-pride-in-place-funding/
-  title: New litter bins appear in Hastings under Pride in Place funding
-  day: '2026-10-29'
 ---
 {% raw %}
 Hastings Borough Council has launched The Fairness Fund, a £1.2 million programme to support community-led projects that improve opportunities, health and wellbeing in the parts of the town where funding is needed most.

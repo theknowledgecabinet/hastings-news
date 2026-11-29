@@ -57,6 +57,9 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/11/29/political-accountability-mp-raises-care-home-fee-hike-and-energy/
+  title: 'Political accountability: MP raises care home fee hike and energy bills in Commons'
+  day: '2026-11-29'
 - url: /2026/11/02/coalition-says-october-s-budget-cut-the-warm-homes-plan-by-up-to-5-7bn/
   title: Coalition says October's budget cut the Warm Homes Plan by up to £5.7bn
   day: '2026-11-02'

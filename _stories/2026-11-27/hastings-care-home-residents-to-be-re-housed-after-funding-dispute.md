@@ -65,9 +65,9 @@ related:
 - url: /2026/11/03/one-east-sussex-reorganisation-to-proceed-with-four-lewes-wards/
   title: One East Sussex reorganisation to proceed, with four Lewes wards moving to Brighton
   day: '2026-11-03'
-- url: /2026/11/17/hastings-housing-co-operative-to-dissolve-after-a-year-at-5-harold/
-  title: Hastings housing co-operative to dissolve after a year at 5 Harold Place
-  day: '2026-11-17'
+- url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
+  title: 'Political accountability: Council approves new payment model for care homes'
+  day: '2026-11-29'
 ---
 {% raw %}
 East Sussex County Council is working to find new accommodation for 28 residents of Old Hastings House after failing to agree on increased placement costs.

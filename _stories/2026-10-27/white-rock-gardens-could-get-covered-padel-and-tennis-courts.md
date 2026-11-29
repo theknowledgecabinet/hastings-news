@@ -72,12 +72,12 @@ related:
 - url: /2026/11/19/hastings-council-approves-4-4-million-for-playgrounds-padel-courts/
   title: Hastings council approves £4.4 million for playgrounds, padel courts and heritage repairs
   day: '2026-11-19'
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/11/06/call-for-interest-in-future-use-of-sandhurst-recreation-ground/
   title: Call for interest in future use of Sandhurst Recreation Ground
   day: '2026-11-06'
-- url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
-  title: Hastings to get £1.2 million Fairness Fund for community projects
-  day: '2026-10-28'
 ---
 {% raw %}
 Hastings Borough Council says it is being considered to receive £1.3million from the Lawn Tennis Association to develop a covered tennis and padel centre at White Rock Gardens.

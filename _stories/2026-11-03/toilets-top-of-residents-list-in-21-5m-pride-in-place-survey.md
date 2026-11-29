@@ -59,12 +59,12 @@ related:
 - url: /2026/10/29/new-litter-bins-appear-in-hastings-under-pride-in-place-funding/
   title: New litter bins appear in Hastings under Pride in Place funding
   day: '2026-10-29'
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/11/15/hastings-mp-says-1-27-million-secured-for-local-playgrounds/
   title: Hastings MP says £1.27 million secured for local playgrounds
   day: '2026-11-15'
-- url: /2026/10/28/residents-call-for-action-over-former-hastings-public-toilets-site/
-  title: Residents call for action over former Hastings public toilets site
-  day: '2026-10-28'
 ---
 {% raw %}
 New toilets have topped the list of improvements residents want in Hastings, after MP Helena Dollimore asked how the £21.5 million of Government Pride in Place funding should be spent.

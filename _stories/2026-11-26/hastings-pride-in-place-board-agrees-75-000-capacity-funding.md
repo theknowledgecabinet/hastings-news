@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-11-26T18:38:45+00:00'
 related:
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/10/29/new-litter-bins-appear-in-hastings-under-pride-in-place-funding/
   title: New litter bins appear in Hastings under Pride in Place funding
   day: '2026-10-29'
 - url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
   title: Hastings to get £1.2 million Fairness Fund for community projects
   day: '2026-10-28'
-- url: /2026/11/03/toilets-top-of-residents-list-in-21-5m-pride-in-place-survey/
-  title: Toilets top of residents' list in £21.5m Pride in Place survey
-  day: '2026-11-03'
 ---
 {% raw %}
 The Hastings Pride in Place Board met on 13 November to decide how to allocate capacity funding for community groups. The board agreed to release up to £75,000 for the current funding round, with the remaining £25,000 from the total £100,000 allocation carried forward to future rounds.

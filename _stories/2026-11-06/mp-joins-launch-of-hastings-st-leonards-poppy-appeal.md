@@ -62,12 +62,12 @@ related:
 - url: /2026/10/28/eight-hastings-and-rother-residents-renew-challenge-to-mp-over/
   title: Eight Hastings and Rother residents renew challenge to MP over Palestine Action ban
   day: '2026-10-28'
+- url: /2026/11/29/political-accountability-mp-raises-care-home-fee-hike-and-energy/
+  title: 'Political accountability: MP raises care home fee hike and energy bills in Commons'
+  day: '2026-11-29'
 - url: /2026/11/03/toilets-top-of-residents-list-in-21-5m-pride-in-place-survey/
   title: Toilets top of residents' list in £21.5m Pride in Place survey
   day: '2026-11-03'
-- url: /2026/10/27/173-residents-urge-hastings-mp-to-publicly-oppose-rosebank-oil-field/
-  title: 173 residents urge Hastings MP to publicly oppose Rosebank oil field
-  day: '2026-10-27'
 ---
 {% raw %}
 Helena Dollimore, the MP for Hastings, Rye and the villages, has joined veterans and volunteers at the launch of this year's Hastings & St Leonards Poppy Appeal, held in Tesco, raising money for veterans and their families.

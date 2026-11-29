@@ -57,15 +57,15 @@ image:
   default: false
 checked: '2026-11-06T19:18:32+00:00'
 related:
+- url: /2026/11/29/political-accountability-council-approves-1-55m-playground-upgrade/
+  title: 'Political accountability: Council approves £1.55m playground upgrade plan'
+  day: '2026-11-29'
 - url: /2026/11/15/hastings-mp-says-1-27-million-secured-for-local-playgrounds/
   title: Hastings MP says £1.27 million secured for local playgrounds
   day: '2026-11-15'
 - url: /2026/11/19/hastings-council-approves-4-4-million-for-playgrounds-padel-courts/
   title: Hastings council approves £4.4 million for playgrounds, padel courts and heritage repairs
   day: '2026-11-19'
-- url: /2026/10/27/white-rock-gardens-could-get-covered-padel-and-tennis-courts/
-  title: White Rock Gardens could get covered padel and tennis courts
-  day: '2026-10-27'
 ---
 {% raw %}
 More than £1.5m to improve playgrounds across the town is set to be considered at the council's Cabinet meeting on Monday evening.
