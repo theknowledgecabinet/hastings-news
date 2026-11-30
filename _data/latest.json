@@ -2,7 +2,7 @@
  "day": "2026-11-30",
  "label": "Monday 30 November 2026",
  "issue": 41,
- "edition_label": "Midday edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-11-30",
@@ -85,23 +85,43 @@
     "sunset": "15:55",
     "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the south-west, gusting 33 mph. Sunrise 07:36, sunset 15:55."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": {
+    "day": "2026-12-01",
+    "code": 53,
+    "words": "drizzle",
+    "icon": "🌦️",
+    "high": 12,
+    "low": 10,
+    "rain_chance": 100,
+    "rain_mm": 3.3,
+    "wind": 18,
+    "gusts": 36,
+    "direction": "south-westerly",
+    "sunrise": "07:38",
+    "sunset": "15:55",
+    "summary": "Drizzle likely. A high of 12°C and a low of 10°C, a fresh breeze from the south-west, gusting 36 mph. Sunrise 07:38, sunset 15:55."
+   }
   }
  ],
  "weather": {
-  "day": "2026-11-30",
-  "code": 61,
-  "words": "light rain",
+  "day": "2026-12-01",
+  "code": 53,
+  "words": "drizzle",
   "icon": "🌦️",
   "high": 12,
   "low": 10,
-  "rain_chance": 74,
-  "rain_mm": 2.1,
-  "wind": 17,
-  "gusts": 33,
+  "rain_chance": 100,
+  "rain_mm": 3.3,
+  "wind": 18,
+  "gusts": 36,
   "direction": "south-westerly",
-  "sunrise": "07:36",
+  "sunrise": "07:38",
   "sunset": "15:55",
-  "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the south-west, gusting 33 mph. Sunrise 07:36, sunset 15:55."
+  "summary": "Drizzle likely. A high of 12°C and a low of 10°C, a fresh breeze from the south-west, gusting 36 mph. Sunrise 07:38, sunset 15:55."
  },
  "briefing": {
   "day": "2026-11-29",
