@@ -60,12 +60,12 @@ related:
 - url: /2026/11/18/morris-dancers-close-hastings-old-town-cider-festival-at-the-crown/
   title: Morris dancers close Hastings Old Town Cider Festival at the Crown
   day: '2026-11-18'
+- url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
+  title: Hastings Old Town hosts Catterning and Clemmening
+  day: '2026-11-30'
 - url: /2026/11/21/hastings-women-take-to-seafront-to-support-lift-the-curfew-campaign/
   title: Hastings women take to seafront to support 'Lift the Curfew' campaign
   day: '2026-11-21'
-- url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
-  title: Hastings Old Town traders to hold late-night Christmas shopping event
-  day: '2026-11-24'
 ---
 {% raw %}
 A new autumn ritual called 'Dusking' has reached the Hastings seafront, bringing morris dancing to the town's darkening days.

@@ -55,15 +55,15 @@ image:
   default: false
 checked: '2026-10-26T18:21:38+00:00'
 related:
+- url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
+  title: Hastings Old Town hosts Catterning and Clemmening
+  day: '2026-11-30'
 - url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
   title: Christmas Tree Festival returns to St Clements Church
   day: '2026-11-19'
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
-- url: /2026/11/11/st-leonards-frost-fair-returns-on-november-28-with-snow-queen-parade/
-  title: St Leonards Frost Fair returns on November 28 with Snow Queen parade
-  day: '2026-11-11'
 ---
 {% raw %}
 The Hastings Storytelling Festival comes to a close on Sunday, October 25, with a free Children's Day on the Stade and a Gruffalo themed parade through the Old Town.

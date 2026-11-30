@@ -59,12 +59,12 @@ related:
 - url: /2026/11/02/hastings-joins-in-the-dusking-morris-dancing-tradition/
   title: Hastings joins in the 'Dusking' morris-dancing tradition
   day: '2026-11-02'
+- url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
+  title: Hastings Old Town hosts Catterning and Clemmening
+  day: '2026-11-30'
 - url: /2026/11/16/minor-dents-with-hastings-born-holly-finch-play-the-jenny-lind/
   title: Minor Dents, with Hastings-born Holly Finch, play the Jenny Lind
   day: '2026-11-16'
-- url: /2026/11/12/hastings-pub-to-host-flying-nun-record-label-dj-night/
-  title: Hastings pub to host Flying Nun record label DJ night
-  day: '2026-11-12'
 ---
 {% raw %}
 Hastings' newest Morris dance side, The Molly Winklers, danced at the Crown pub in All Saints Street on Saturday as the final act of the Old Town Cider Festival.

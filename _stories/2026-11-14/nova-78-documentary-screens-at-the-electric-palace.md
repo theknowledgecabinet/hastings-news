@@ -54,6 +54,10 @@ image:
   licence_url: null
   page: ''
   default: false
+related:
+- url: /2026/11/30/local-filmmaker-to-screen-decades-of-hastings-event-footage/
+  title: Local filmmaker to screen decades of Hastings event footage
+  day: '2026-11-30'
 ---
 {% raw %}
 An 80-minute documentary about the Nova Convention in 1978 New York is coming to Hastings this weekend.

@@ -59,12 +59,12 @@ related:
 - url: /2026/11/18/hastings-rnli-fish-supper-raises-920-at-old-town-fryer/
   title: Hastings RNLI fish supper raises £920 at Old Town Fryer
   day: '2026-11-18'
+- url: /2026/11/30/hastings-rnli-december-dip-returns-on-13-december/
+  title: Hastings RNLI December Dip returns on 13 December
+  day: '2026-11-30'
 - url: /2026/11/18/hastings-lions-donate-more-than-8-000-to-local-causes/
   title: Hastings Lions donate more than £8,000 to local causes
   day: '2026-11-18'
-- url: /2026/11/17/hastings-old-town-carnival-donates-over-5-000-to-local-good-causes/
-  title: Hastings Old Town Carnival donates over £5,000 to local good causes
-  day: '2026-11-17'
 ---
 {% raw %}
 Hastings RNLI has raised £983 to support its lifeboat crew following a quiz night held on Sunday, November 22. The event took place at the East Hastings Sea Angling Association.

@@ -62,9 +62,9 @@ related:
 - url: /2026/11/17/hastings-old-town-carnival-donates-over-5-000-to-local-good-causes/
   title: Hastings Old Town Carnival donates over £5,000 to local good causes
   day: '2026-11-17'
-- url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
-  title: Hastings Old Town traders to hold late-night Christmas shopping event
-  day: '2026-11-24'
+- url: /2026/11/30/hastings-rnli-december-dip-returns-on-13-december/
+  title: Hastings RNLI December Dip returns on 13 December
+  day: '2026-11-30'
 ---
 {% raw %}
 The annual Hastings RNLI fish supper has raised £920, with a sell-out crowd at the Old Town Fryer in Hastings Old Town.

@@ -62,9 +62,9 @@ related:
 - url: /2026/11/20/battle-town-council-marks-remembrance-day-and-sets-festive-dates/
   title: Battle Town Council marks Remembrance Day and sets festive dates
   day: '2026-11-20'
-- url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
-  title: Christmas Tree Festival returns to St Clements Church
-  day: '2026-11-19'
+- url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
+  title: Hastings Old Town hosts Catterning and Clemmening
+  day: '2026-11-30'
 ---
 {% raw %}
 Hastings' annual Act of Remembrance will take place at the war memorial in Alexandra Park at 11am on Sunday 8 November.
