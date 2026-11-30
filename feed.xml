@@ -6,7 +6,28 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 30 Nov 2026 12:38:48 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:37:54 +0000</lastBuildDate>
+  <item>
+    <title>Hastings Wetherspoon seeks later opening hours</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/30/hastings-wetherspoon-seeks-later-opening-hours/</link>
+    <guid isPermaLink="false">story-309</guid>
+    <pubDate>Mon, 30 Nov 2026 18:37:54 +0000</pubDate>
+    <category>Business</category>
+    <description>A licensing panel at Hastings Borough Council is due to consider a bid by the John Logie Baird pub in Havelock Road to extend its opening hours. The Wetherspoon chain wants to serve customers until 2am on Friday and Saturday nights, rather than the current 1am limit. It also seeks permission to stay open longer on St Patrick’s Day each year.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/309/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
+  <item>
+    <title>Queensway Gateway Road completion costs to exceed £7.8m</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/30/queensway-gateway-road-completion-costs-to-exceed-7-8m/</link>
+    <guid isPermaLink="false">story-308</guid>
+    <pubDate>Mon, 30 Nov 2026 18:37:36 +0000</pubDate>
+    <category>Traffic &amp; roadworks</category>
+    <description>East Sussex County Council’s final costs for completing the Queensway Gateway Road in Hastings are expected to exceed £7.8m, councillors have heard.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/308/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Hastings Old Town hosts Catterning and Clemmening</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/</link>
@@ -834,28 +855,6 @@
     <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
     <category>Business</category>
     <description>The convent&#x27;s sale will go ahead at auction on 16 December after a Hastings Borough Council panel rejected Save The Convent&#x27;s application to register the site as an Asset of Community Value, on the grounds that it had formerly been used as a language school. The 11.7 acre site in Magdalen Road is expected to sell at a guide price of £1.7m, in line with its local plan allocation for up to 200 new homes with heritage protection for its Grade II and II* listed buildings.</description>
-  </item>
-  <item>
-    <title>More than £20,000 of illegal tobacco seized from East Sussex shops</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/20/more-than-20-000-of-illegal-tobacco-seized-from-east-sussex-shops/</link>
-    <guid isPermaLink="false">story-242</guid>
-    <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
-    <category>Crime &amp; courts</category>
-    <description>More than £20,000 of illegal tobacco has been seized from shops across East Sussex in a major operation to tackle money laundering.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/242/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Battle resident wins £100 of high street vouchers in Solar Town draw</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/20/battle-resident-wins-100-of-high-street-vouchers-in-solar-town-draw/</link>
-    <guid isPermaLink="false">story-243</guid>
-    <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A Battle resident has won £100 worth of vouchers to spend at independent shops in the town after winning the first prize draw for Battle Solar Town&#x27;s community solar survey.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/243/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
   </item>
 </channel>
 </rss>

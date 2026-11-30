@@ -58,15 +58,15 @@ image:
   default: false
 checked: '2026-11-26T18:42:32+00:00'
 related:
+- url: /2026/11/30/hastings-wetherspoon-seeks-later-opening-hours/
+  title: Hastings Wetherspoon seeks later opening hours
+  day: '2026-11-30'
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
 - url: /2026/11/17/hastings-housing-co-operative-to-dissolve-after-a-year-at-5-harold/
   title: Hastings housing co-operative to dissolve after a year at 5 Harold Place
   day: '2026-11-17'
-- url: /2026/10/28/residents-call-for-action-over-former-hastings-public-toilets-site/
-  title: Residents call for action over former Hastings public toilets site
-  day: '2026-10-28'
 ---
 {% raw %}
 Hastings Borough Council is considering a new application to sell alcohol from a convenience store in the town centre. The premises, located at 5 to 6 Harold Place, is currently occupied by Forever Food. The latest bid, submitted by Subash Yogarajah, seeks permission for off-sales of alcohol from 10am to 11pm, seven days a week. The application also indicates plans to rename the business Harold Express.

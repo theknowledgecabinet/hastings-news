@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/traffic.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 26 Nov 2026 07:09:52 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:37:36 +0000</lastBuildDate>
+  <item>
+    <title>Queensway Gateway Road completion costs to exceed £7.8m</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/30/queensway-gateway-road-completion-costs-to-exceed-7-8m/</link>
+    <guid isPermaLink="false">story-308</guid>
+    <pubDate>Mon, 30 Nov 2026 18:37:36 +0000</pubDate>
+    <category>Traffic &amp; roadworks</category>
+    <description>East Sussex County Council’s final costs for completing the Queensway Gateway Road in Hastings are expected to exceed £7.8m, councillors have heard.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/308/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Line-side fault causes incorrect train delays on Hastings-Ashford route</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/26/line-side-fault-causes-incorrect-train-delays-on-hastings-ashford/</link>

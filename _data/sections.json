@@ -32,13 +32,13 @@
   "label": "Business",
   "colour": "#2e7d4f",
   "url": "/section/business/",
-  "count": 22
+  "count": 23
  },
  {
   "key": "traffic",
   "label": "Traffic & roadworks",
   "colour": "#9a7b12",
   "url": "/section/traffic/",
-  "count": 7
+  "count": 8
  }
 ]

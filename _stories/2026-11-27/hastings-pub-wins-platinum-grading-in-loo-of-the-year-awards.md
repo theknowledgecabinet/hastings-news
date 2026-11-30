@@ -51,15 +51,15 @@ image:
   default: false
 checked: '2026-11-27T18:38:52+00:00'
 related:
+- url: /2026/11/30/hastings-wetherspoon-seeks-later-opening-hours/
+  title: Hastings Wetherspoon seeks later opening hours
+  day: '2026-11-30'
 - url: /2026/11/23/hastings-rowing-club-names-new-chair-and-celebrates-2026-awards/
   title: Hastings Rowing Club names new chair and celebrates 2026 awards
   day: '2026-11-23'
 - url: /2026/10/29/new-litter-bins-appear-in-hastings-under-pride-in-place-funding/
   title: New litter bins appear in Hastings under Pride in Place funding
   day: '2026-10-29'
-- url: /2026/10/30/hastings-pizzeria-monellis-named-best-in-the-world-for-2026/
-  title: Hastings pizzeria Monellis named best in the world for 2026
-  day: '2026-10-30'
 ---
 {% raw %}
 The John Logie Baird pub in Havelock Road, Hastings, has been awarded a platinum grading in the Loo of the Year Awards 2026. The accolade recognises the quality and standards of the facility's toilets, which were judged by inspectors during unannounced visits.
