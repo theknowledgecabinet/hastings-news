@@ -31,7 +31,7 @@
    "high": 12,
    "low": 10,
    "rain_chance": 82,
-   "rain_mm": 0.5,
+   "rain_mm": 0.9,
    "wind": 18,
    "gusts": 35,
    "direction": "south-westerly",
