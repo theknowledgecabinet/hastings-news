@@ -69,9 +69,9 @@ related:
 - url: /2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/
   title: Hastings MP leads campaign for 3G football pitches
   day: '2026-12-01'
-- url: /2026/10/27/173-residents-urge-hastings-mp-to-publicly-oppose-rosebank-oil-field/
-  title: 173 residents urge Hastings MP to publicly oppose Rosebank oil field
-  day: '2026-10-27'
+- url: /2026/12/01/hastings-mp-and-residents-urge-action-over-pett-level-flooding/
+  title: Hastings MP and residents urge action over Pett Level flooding
+  day: '2026-12-01'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-28/hastings-and-rye-mp/

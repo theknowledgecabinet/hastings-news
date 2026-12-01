@@ -59,6 +59,9 @@ related:
 - url: /2026/11/25/hastings-library-hosts-grief-workshops-and-photo-talk-in-december/
   title: Hastings Library hosts grief workshops and photo talk in December
   day: '2026-11-25'
+- url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
+  title: Arts on Prescription moves Snowflake Ball to St Leonards Church
+  day: '2026-12-01'
 - url: /2026/11/28/hastings-old-town-landmark-property-goes-to-auction/
   title: Hastings Old Town landmark property goes to auction
   day: '2026-11-28'

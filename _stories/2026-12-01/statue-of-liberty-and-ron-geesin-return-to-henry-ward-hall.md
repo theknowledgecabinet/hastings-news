@@ -59,12 +59,12 @@ related:
 - url: /2026/11/05/from-hastings-to-the-royal-albert-hall-count-us-in-set-to-perform/
   title: 'From Hastings to the Royal Albert Hall: Count Us IN set to perform'
   day: '2026-11-05'
+- url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
+  title: Arts on Prescription moves Snowflake Ball to St Leonards Church
+  day: '2026-12-01'
 - url: /2026/10/24/thin-white-rope-s-odom-and-kunkel-to-play-the-jenny-lind-in-november/
   title: Thin White Rope's Odom and Kunkel to play the Jenny Lind in November
   day: '2026-10-24'
-- url: /2026/10/25/hastings-philharmonic-choir-to-sing-schubert-and-saint-saens/
-  title: Hastings Philharmonic Choir to sing Schubert and Saint-Saëns
-  day: '2026-10-25'
 ---
 {% raw %}
 Experimental big band Statue of Liberty is returning to Henry Ward Hall in Hastings on Friday 18 December. The 20-strong group, which draws on local musicians with diverse backgrounds in jazz, post-punk, and classical, previously played a sold-out show during Refugee Week in June.

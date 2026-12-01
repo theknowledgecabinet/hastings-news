@@ -3,6 +3,7 @@ layout: story
 title: Hastings RNLI December Dip returns on 13 December
 permalink: /2026/11/30/hastings-rnli-december-dip-returns-on-13-december/
 date: 2026-11-30 12:37:59 +0000
+updated: '2026-12-01T18:44:06+00:00'
 sid: 306
 day: '2026-11-30'
 edition: midday
@@ -26,6 +27,13 @@ what_next: Participants should register in advance as places are limited, and ar
 sources:
 - url: https://www.sussexexpress.co.uk/news/people/dare-you-take-the-plunge-to-be-part-of-the-hastings-rnli-december-dip-9382122
   name: Hastings Observer
+updates:
+- date: '2026-12-01T18:44:06+00:00'
+  edition: evening
+  text: Hastings RNLI has confirmed the December Dip will take place on Sunday, 13 December, at Hastings Lifeboat Station. Registration opens at 9.30am, with the first participants entering the water from 11am.
+  sources:
+  - url: https://www.sussexexpress.co.uk/news/people/dare-you-take-the-plunge-for-hastings-rnli-december-dip-9382122
+    name: Hastings Observer
 image:
   card:
     url: /assets/media/story/306/card.webp

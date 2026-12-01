@@ -63,9 +63,9 @@ related:
 - url: /2026/11/15/hastings-mp-says-1-27-million-secured-for-local-playgrounds/
   title: Hastings MP says £1.27 million secured for local playgrounds
   day: '2026-11-15'
-- url: /2026/11/06/mp-joins-launch-of-hastings-st-leonards-poppy-appeal/
-  title: MP joins launch of Hastings & St Leonards Poppy Appeal
-  day: '2026-11-06'
+- url: /2026/12/01/hastings-mp-and-residents-urge-action-over-pett-level-flooding/
+  title: Hastings MP and residents urge action over Pett Level flooding
+  day: '2026-12-01'
 ---
 {% raw %}
 Helena Dollimore, the MP for Hastings and Rye, has vowed to continue advocating for the future of Hastings Pier. In a social media video, she described the landmark as the “jewel in our crown” and emphasised its role in attracting tourists to the area.

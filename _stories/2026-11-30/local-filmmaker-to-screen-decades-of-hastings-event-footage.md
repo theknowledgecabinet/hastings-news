@@ -61,12 +61,12 @@ related:
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
+- url: /2026/12/01/st-leonards-wine-tasting-to-fund-hastings-sierra-leone-friendship-link/
+  title: St Leonards wine tasting to fund Hastings Sierra Leone Friendship Link
+  day: '2026-12-01'
 - url: /2026/11/14/nova-78-documentary-screens-at-the-electric-palace/
   title: Nova '78 documentary screens at the Electric Palace
   day: '2026-11-14'
-- url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
-  title: Hastings Old Town hosts Catterning and Clemmening
-  day: '2026-11-30'
 ---
 {% raw %}
 Local film maker Glenn Veness is set to screen footage of previous Hastings and St Leonards events at the Electric Palace Cinema in Hastings Old Town. The screening is scheduled for Saturday, December 5, at 7.30pm.

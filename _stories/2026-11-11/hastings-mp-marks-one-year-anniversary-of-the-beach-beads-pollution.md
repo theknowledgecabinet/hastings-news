@@ -65,12 +65,12 @@ related:
 - url: /2026/11/29/hastings-mp-pledges-support-for-pier-amid-legal-dispute/
   title: Hastings MP pledges support for pier amid legal dispute
   day: '2026-11-29'
+- url: /2026/12/01/hastings-mp-and-residents-urge-action-over-pett-level-flooding/
+  title: Hastings MP and residents urge action over Pett Level flooding
+  day: '2026-12-01'
 - url: /2026/10/29/beach-cleaners-remove-more-than-15kg-of-rubbish-from-local-beaches/
   title: Beach cleaners remove more than 15kg of rubbish from local beaches
   day: '2026-10-29'
-- url: /2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/
-  title: Hastings MP leads campaign for 3G football pitches
-  day: '2026-12-01'
 ---
 {% raw %}
 It is a year since Southern Water admitted responsibility for the millions of plastic beads that washed up on the beaches at Hastings, Camber Sands and at Rye Harbour Nature Reserve, and Hastings MP Helena Dollimore has marked the anniversary of what is thought to be one of the biggest plastic pollution incidents on the South Coast of England.
