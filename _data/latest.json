@@ -2,7 +2,7 @@
  "day": "2026-12-01",
  "label": "Tuesday 1 December 2026",
  "issue": 42,
- "edition_label": "Midday edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-12-01",
@@ -85,23 +85,43 @@
     "sunset": "15:55",
     "summary": "Heavy drizzle likely. A high of 13°C and a low of 10°C, a fresh breeze from the south-west, gusting 36 mph. Sunrise 07:38, sunset 15:55."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": {
+    "day": "2026-12-02",
+    "code": 51,
+    "words": "light drizzle",
+    "icon": "🌦️",
+    "high": 13,
+    "low": 12,
+    "rain_chance": 71,
+    "rain_mm": 0.1,
+    "wind": 17,
+    "gusts": 33,
+    "direction": "south-westerly",
+    "sunrise": "07:39",
+    "sunset": "15:54",
+    "summary": "Light drizzle likely. A high of 13°C and a low of 12°C, a moderate breeze from the south-west, gusting 33 mph. Sunrise 07:39, sunset 15:54."
+   }
   }
  ],
  "weather": {
-  "day": "2026-12-01",
-  "code": 55,
-  "words": "heavy drizzle",
-  "icon": "🌧️",
+  "day": "2026-12-02",
+  "code": 51,
+  "words": "light drizzle",
+  "icon": "🌦️",
   "high": 13,
-  "low": 10,
-  "rain_chance": 100,
-  "rain_mm": 6.1,
-  "wind": 18,
-  "gusts": 36,
+  "low": 12,
+  "rain_chance": 71,
+  "rain_mm": 0.1,
+  "wind": 17,
+  "gusts": 33,
   "direction": "south-westerly",
-  "sunrise": "07:38",
-  "sunset": "15:55",
-  "summary": "Heavy drizzle likely. A high of 13°C and a low of 10°C, a fresh breeze from the south-west, gusting 36 mph. Sunrise 07:38, sunset 15:55."
+  "sunrise": "07:39",
+  "sunset": "15:54",
+  "summary": "Light drizzle likely. A high of 13°C and a low of 12°C, a moderate breeze from the south-west, gusting 33 mph. Sunrise 07:39, sunset 15:54."
  },
  "briefing": {
   "day": "2026-11-30",

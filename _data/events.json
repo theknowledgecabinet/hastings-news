@@ -77,6 +77,50 @@
   "when": "Thu 3 Dec"
  },
  {
+  "starts": "2026-12-03",
+  "ends": null,
+  "title": "Bohemia Christmas",
+  "time": "4 to 7pm",
+  "venue": "Bohemia, St Leonards",
+  "places": "St Leonards",
+  "url": "https://saltguide.co.uk/bohemia",
+  "summary": "A Christmas celebration in Bohemia featuring late-night shopping, carols, live music, Santa, art and free drop-in workshops.",
+  "when": "Thu 3 Dec"
+ },
+ {
+  "starts": "2026-12-03",
+  "ends": null,
+  "title": "Old Town Late Night Christmas Shopping",
+  "time": "5pm to 8pm",
+  "venue": "Hastings Old Town, Hastings",
+  "places": "Hastings",
+  "url": "https://saltguide.substack.com/p/bohemia-christmas-is-here-plus-36",
+  "summary": "Hastings Old Town hosts a Christmas shopping event with late opening, a tree, mulled wine and special events in many of the shops. The night ends with sea shanties at the Jenny Lind.",
+  "when": "Thu 3 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Gorgeous Show Winter Special",
+  "time": "8 PM",
+  "venue": "Crown House, St Leonards",
+  "places": "St Leonards",
+  "url": "https://www.eventbrite.co.uk/e/gorgeous-show-winter-special-tickets-2004542469487",
+  "summary": "A festive special featuring drag, cabaret and burlesque at The Regency Rooms. The show is produced and hosted by Pupin DeVert and is suitable for ages 18+.",
+  "when": "Fri 4 Dec"
+ },
+ {
+  "starts": "2026-12-04",
+  "ends": null,
+  "title": "Home Alone + Booby Trap Christmas Card Making Workshop",
+  "time": "16:30",
+  "venue": "Electric Palace, Hastings",
+  "places": "Hastings",
+  "url": "https://electricpalacecinema.com/ElectricPalaceHastings.dll/WhatsOn?f=248167",
+  "summary": "A 30-minute booby-trap Christmas card workshop starts at 4pm, followed by the 1990 film Home Alone at 4.30pm.",
+  "when": "Fri 4 Dec"
+ },
+ {
   "starts": "2026-12-05",
   "ends": null,
   "title": "Winter Wonderland Snowflake Ball",
@@ -85,6 +129,17 @@
   "places": "St Leonards",
   "url": "https://whatshappeninghastings.co.uk/event/winter-wonderland-snowflake-ball/",
   "summary": "A late-night ball with live music and DJs at St Leonards Church, featuring a best-dressed prize and dancing until 1:30 am. The event supports Arts on Prescription's art and nature sessions in Alexandra Park.",
+  "when": "Sat 5 Dec"
+ },
+ {
+  "starts": "2026-12-05",
+  "ends": null,
+  "title": "Christmas with Liane Carroll & Friends",
+  "time": "7.30pm",
+  "venue": "St Clement's Church, Hastings",
+  "places": "Hastings",
+  "url": "https://www.saraleetrust.org/concert.html",
+  "summary": "Award-winning jazz singer Liane Carroll performs with Beccy Byrne and The Shady Pines. All proceeds go to The Sara Lee Trust, which provides free wellbeing therapies to local people affected by cancer.",
   "when": "Sat 5 Dec"
  }
 ]
