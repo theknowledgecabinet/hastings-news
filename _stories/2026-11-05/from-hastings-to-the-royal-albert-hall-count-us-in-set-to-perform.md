@@ -65,9 +65,9 @@ related:
 - url: /2026/10/22/alabama-3-acoustic-show-at-st-leonard-s-church/
   title: Alabama 3 acoustic show at St Leonard's Church
   day: '2026-10-22'
-- url: /2026/11/27/new-youth-hub-opens-at-6-7-cornwallis-street-in-hastings/
-  title: New youth hub opens at 6-7 Cornwallis Street in Hastings
-  day: '2026-11-27'
+- url: /2026/12/01/statue-of-liberty-and-ron-geesin-return-to-henry-ward-hall/
+  title: Statue of Liberty and Ron Geesin return to Henry Ward Hall
+  day: '2026-12-01'
 ---
 {% raw %}
 Fifty-one young musicians from Hastings and St Leonards will take the stage at the Royal Albert Hall on 10 November as part of the Music for Youth Proms.

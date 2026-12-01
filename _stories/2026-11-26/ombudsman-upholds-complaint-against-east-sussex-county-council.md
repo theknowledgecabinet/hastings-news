@@ -63,9 +63,9 @@ related:
 - url: /2026/11/15/east-sussex-joins-national-programme-to-use-creative-activities-for/
   title: East Sussex joins national programme to use creative activities for health
   day: '2026-11-15'
-- url: /2026/11/21/county-secures-2-9m-in-road-maintenance-funding-after-transparency/
-  title: County secures £2.9m in road maintenance funding after transparency report
-  day: '2026-11-21'
+- url: /2026/12/01/cabinet-to-vote-on-500k-for-winter-road-repairs/
+  title: Cabinet to vote on £500k for winter road repairs
+  day: '2026-12-01'
 ---
 {% raw %}
 The Local Government and Social Care Ombudsman has upheld a complaint against East Sussex County Council regarding the handling of a child’s special educational needs.

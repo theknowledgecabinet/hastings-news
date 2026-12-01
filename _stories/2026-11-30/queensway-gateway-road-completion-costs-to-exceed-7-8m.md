@@ -3,6 +3,7 @@ layout: story
 title: Queensway Gateway Road completion costs to exceed £7.8m
 permalink: /2026/11/30/queensway-gateway-road-completion-costs-to-exceed-7-8m/
 date: 2026-11-30 18:37:36 +0000
+updated: '2026-12-01T12:36:08+00:00'
 sid: 308
 day: '2026-11-30'
 edition: evening
@@ -28,6 +29,13 @@ description: East Sussex County Council’s final costs for completing the Queen
 sources:
 - url: https://www.sussexexpress.co.uk/news/politics/council/controversial-hastings-road-building-costs-expected-to-exceed-ps78m-9383820
   name: Hastings Observer
+updates:
+- date: '2026-12-01T12:36:08+00:00'
+  edition: midday
+  text: East Sussex County Council’s final costs for completing the Queensway Gateway Road are expected to exceed £7.8m, councillors have heard. The Place Scrutiny Committee considered an appraisal report on Monday, noting that the council has directly spent £7.382m so far, with a further £500,000 identified for close-out activities.
+  sources:
+  - url: https://www.sussexexpress.co.uk/news/politics/council/delayed-controversial-hastings-road-building-costs-expected-to-exceed-ps78m-9383820
+    name: Hastings Observer
 image:
   card:
     url: /assets/media/story/308/card.webp
@@ -60,15 +68,15 @@ image:
   default: false
 checked: '2026-11-30T18:37:36+00:00'
 related:
+- url: /2026/12/01/cabinet-to-vote-on-500k-for-winter-road-repairs/
+  title: Cabinet to vote on £500k for winter road repairs
+  day: '2026-12-01'
 - url: /2026/11/21/county-secures-2-9m-in-road-maintenance-funding-after-transparency/
   title: County secures £2.9m in road maintenance funding after transparency report
   day: '2026-11-21'
 - url: /2026/11/11/hastings-council-budgets-1-937-861-for-st-mary-in-the-castle-in-2026/
   title: Hastings council budgets £1,937,861 for St Mary in the Castle in 2026/27
   day: '2026-11-11'
-- url: /2026/10/25/hastings-castle-to-get-288-500-from-historic-england-for-repairs/
-  title: Hastings Castle to get £288,500 from Historic England for repairs
-  day: '2026-10-25'
 ---
 {% raw %}
 East Sussex County Council’s final costs for completing the Queensway Gateway Road in Hastings are expected to exceed £7.8m, councillors have heard.

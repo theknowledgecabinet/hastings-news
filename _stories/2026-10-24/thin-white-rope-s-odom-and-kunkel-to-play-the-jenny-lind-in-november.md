@@ -57,6 +57,9 @@ related:
 - url: /2026/11/16/minor-dents-with-hastings-born-holly-finch-play-the-jenny-lind/
   title: Minor Dents, with Hastings-born Holly Finch, play the Jenny Lind
   day: '2026-11-16'
+- url: /2026/12/01/statue-of-liberty-and-ron-geesin-return-to-henry-ward-hall/
+  title: Statue of Liberty and Ron Geesin return to Henry Ward Hall
+  day: '2026-12-01'
 ---
 {% raw %}
 Bassist-vocalist Stoo Odom and Roger Kunkel, both members of the Californian desert rock band Thin White Rope, will play the Jenny Lind in Hastings on Friday 20 November, according to the Hastings Online Times.

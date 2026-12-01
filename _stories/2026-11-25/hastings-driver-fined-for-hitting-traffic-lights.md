@@ -58,12 +58,12 @@ related:
 - url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
   title: Driver, 75, reported after police stop on Bexhill Road
   day: '2026-11-29'
+- url: /2026/12/01/man-charged-with-gbh-after-bladed-assault-outside-hastings-nightclub/
+  title: Man charged with GBH after bladed assault outside Hastings nightclub
+  day: '2026-12-01'
 - url: /2026/11/17/director-fined-over-fire-safety-breaches-at-hastings-york-gardens/
   title: Director fined over fire safety breaches at Hastings York Gardens
   day: '2026-11-17'
-- url: /2026/11/05/driver-jailed-for-13-months-after-104mph-police-pursuit-ended-in-ditch/
-  title: Driver jailed for 13 months after 104mph police pursuit ended in ditch
-  day: '2026-11-05'
 ---
 {% raw %}
 A man was fined after driving his Mercedes into traffic lights on Old London Road in Hastings. Colin Yeatman, 39, of Hawthorn Road, appeared at Brighton Magistrates' Court. He was found guilty of driving without due care and attention, failing to stop after an accident, and failing to report the incident.

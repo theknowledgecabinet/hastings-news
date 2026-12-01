@@ -76,9 +76,9 @@ related:
 - url: /2026/11/22/simpler-disability-allowance-set-for-east-sussex-care-users/
   title: Simpler disability allowance set for East Sussex care users
   day: '2026-11-22'
-- url: /2026/11/06/cabinet-to-consider-1-5m-playground-funding-on-monday/
-  title: Cabinet to consider £1.5m playground funding on Monday
-  day: '2026-11-06'
+- url: /2026/12/01/cabinet-to-vote-on-500k-for-winter-road-repairs/
+  title: Cabinet to vote on £500k for winter road repairs
+  day: '2026-12-01'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/east-sussex-county/
