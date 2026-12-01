@@ -27,23 +27,34 @@ sources:
   name: Hastings Online Times
 image:
   card:
-    url: /assets/media/abstract/story-317/card.webp
+    url: /assets/media/story/317/card.webp
     w: 400
     h: 267
   medium:
-    url: /assets/media/abstract/story-317/medium.webp
+    url: /assets/media/story/317/medium.webp
     w: 800
     h: 533
   large:
-    url: /assets/media/abstract/story-317/large.webp
-    w: 1400
-    h: 933
+    url: /assets/media/story/317/large.webp
+    w: 1344
+    h: 896
   share:
-    url: /assets/media/abstract/story-317/share.jpg
-  color: '#a77135'
-  alt: ''
-  abstract: true
-  default: true
+    url: /assets/media/story/317/share.jpg
+  color: '#8c8a88'
+  alt: Distant figures in robes holding blank signs outside a civic building
+  artist: AI-generated illustration
+  match: ai
+  ai: true
+  by:
+    name: Iris Ecclesbourne
+    slug: iris-ecclesbourne
+    title: Picture editor and illustrator
+    url: /reporters/iris-ecclesbourne/
+    photo: /assets/reporters/iris-ecclesbourne.jpg
+  licence: ''
+  licence_url: null
+  page: ''
+  default: false
 checked: '2026-12-01T18:39:04+00:00'
 related:
 - url: /2026/11/12/east-sussex-energy-group-urges-residents-to-contact-mps-on-heat-pumps/

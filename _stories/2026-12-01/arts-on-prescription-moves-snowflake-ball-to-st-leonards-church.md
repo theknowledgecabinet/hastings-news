@@ -37,24 +37,19 @@ image:
     h: 533
   large:
     url: /assets/media/story/320/large.webp
-    w: 1344
-    h: 896
+    w: 1400
+    h: 933
   share:
     url: /assets/media/story/320/share.jpg
-  color: '#54422e'
-  alt: Interior of a stone church decorated with festive lights and distant figures.
-  artist: AI-generated illustration
-  match: ai
-  ai: true
-  by:
-    name: Iris Ecclesbourne
-    slug: iris-ecclesbourne
-    title: Picture editor and illustrator
-    url: /reporters/iris-ecclesbourne/
-    photo: /assets/reporters/iris-ecclesbourne.jpg
-  licence: ''
+  color: '#818d92'
+  alt: Former Congregational Church, London Road, Hastings, East Sussex, seen from the northeast
+  artist: The Voice of Hassocks
+  match: exact
+  ai: false
+  by: null
+  licence: Public domain
   licence_url: null
-  page: ''
+  page: https://commons.wikimedia.org/wiki/File:Former_St_Leonards-on-Sea_United_Reformed_Church,_St_Leonards-on-Sea_(from_East).JPG
   default: false
 checked: '2026-12-01T18:43:14+00:00'
 related:
