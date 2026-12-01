@@ -57,15 +57,15 @@ image:
   default: false
 checked: '2026-11-29T12:37:43+00:00'
 related:
+- url: /2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/
+  title: Hastings MP leads campaign for 3G football pitches
+  day: '2026-12-01'
 - url: /2026/11/15/hastings-mp-says-1-27-million-secured-for-local-playgrounds/
   title: Hastings MP says £1.27 million secured for local playgrounds
   day: '2026-11-15'
 - url: /2026/11/06/mp-joins-launch-of-hastings-st-leonards-poppy-appeal/
   title: MP joins launch of Hastings & St Leonards Poppy Appeal
   day: '2026-11-06'
-- url: /2026/10/27/173-residents-urge-hastings-mp-to-publicly-oppose-rosebank-oil-field/
-  title: 173 residents urge Hastings MP to publicly oppose Rosebank oil field
-  day: '2026-10-27'
 ---
 {% raw %}
 Helena Dollimore, the MP for Hastings and Rye, has vowed to continue advocating for the future of Hastings Pier. In a social media video, she described the landmark as the “jewel in our crown” and emphasised its role in attracting tourists to the area.

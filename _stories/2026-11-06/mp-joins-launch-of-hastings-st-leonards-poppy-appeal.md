@@ -62,12 +62,12 @@ related:
 - url: /2026/11/29/hastings-mp-pledges-support-for-pier-amid-legal-dispute/
   title: Hastings MP pledges support for pier amid legal dispute
   day: '2026-11-29'
+- url: /2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/
+  title: Hastings MP leads campaign for 3G football pitches
+  day: '2026-12-01'
 - url: /2026/10/28/eight-hastings-and-rother-residents-renew-challenge-to-mp-over/
   title: Eight Hastings and Rother residents renew challenge to MP over Palestine Action ban
   day: '2026-10-28'
-- url: /2026/11/29/political-accountability-mp-raises-care-home-fee-hike-and-energy/
-  title: 'Political accountability: MP raises care home fee hike and energy bills in Commons'
-  day: '2026-11-29'
 ---
 {% raw %}
 Helena Dollimore, the MP for Hastings, Rye and the villages, has joined veterans and volunteers at the launch of this year's Hastings & St Leonards Poppy Appeal, held in Tesco, raising money for veterans and their families.

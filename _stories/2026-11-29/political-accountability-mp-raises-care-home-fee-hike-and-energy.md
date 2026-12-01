@@ -66,12 +66,12 @@ related:
 - url: /2026/11/22/political-accountability-hastings-and-rye-mp-takes-part-in-every-vote/
   title: 'Political accountability: Hastings and Rye MP takes part in every vote of the week'
   day: '2026-11-22'
+- url: /2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/
+  title: Hastings MP leads campaign for 3G football pitches
+  day: '2026-12-01'
 - url: /2026/10/27/173-residents-urge-hastings-mp-to-publicly-oppose-rosebank-oil-field/
   title: 173 residents urge Hastings MP to publicly oppose Rosebank oil field
   day: '2026-10-27'
-- url: /2026/11/06/mp-joins-launch-of-hastings-st-leonards-poppy-appeal/
-  title: MP joins launch of Hastings & St Leonards Poppy Appeal
-  day: '2026-11-06'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-28/hastings-and-rye-mp/

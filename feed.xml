@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 30 Nov 2026 18:37:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 07:09:47 +0000</lastBuildDate>
+  <item>
+    <title>Hastings MP leads campaign for 3G football pitches</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/</link>
+    <guid isPermaLink="false">story-310</guid>
+    <pubDate>Tue, 01 Dec 2026 07:09:47 +0000</pubDate>
+    <category>Politics</category>
+    <description>Helena Dollimore, the MP for Hastings and Rye, is leading a campaign to fund all-weather football pitches in the area. She said the lack of 3G surfaces could mean the town misses out on developing young talent.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/310/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Hastings Wetherspoon seeks later opening hours</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/30/hastings-wetherspoon-seeks-later-opening-hours/</link>
@@ -847,14 +858,6 @@
     <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
     <category>Community &amp; people</category>
     <description>East Sussex County Council has confirmed all netting will be wholly removed from Hastings Library once a suitable contractor is found, after a senior council officer wrote to the campaign group apologising for the deaths of the trapped birds. At least nine pigeons were found dead at the four-storey library last month; one surviving pigeon, named Hat-trick, was rescued with the help of Bexhill crane business Coussens and taken into care at RSPCA Mallydams Wood. The group is also pressing B&amp;Q at Ravenside, Bexhill, and the managers of Friston House and Waverley Court in St Leonards to remove their netting.</description>
-  </item>
-  <item>
-    <title>Update: Fire-hit St Leonards convent site goes to auction at £1.7m</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/07/fire-hit-st-leonards-convent-site-goes-to-auction-at-1-7m/</link>
-    <guid isPermaLink="false">story-127-update-2026-11-20T18:30:00+00:00</guid>
-    <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
-    <category>Business</category>
-    <description>The convent&#x27;s sale will go ahead at auction on 16 December after a Hastings Borough Council panel rejected Save The Convent&#x27;s application to register the site as an Asset of Community Value, on the grounds that it had formerly been used as a language school. The 11.7 acre site in Magdalen Road is expected to sell at a guide price of £1.7m, in line with its local plan allocation for up to 200 new homes with heritage protection for its Grade II and II* listed buildings.</description>
   </item>
 </channel>
 </rss>
