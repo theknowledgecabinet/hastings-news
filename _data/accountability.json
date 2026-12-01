@@ -66,14 +66,14 @@
    "keypost": false,
    "keyposts": null,
    "service": "Under a year",
-   "expected": 5,
-   "present": 4,
+   "expected": 6,
+   "present": 5,
    "apologies": 1,
    "absent": 0,
    "other": 2,
    "declarations": 2,
    "votes": 2,
-   "rate": 80,
+   "rate": 83,
    "committees": 3
   },
   {
@@ -116,14 +116,14 @@
    "keypost": true,
    "keyposts": "Leader of the Green Party Group and Chair of Place Scrutiny Committee",
    "service": "A year or more",
-   "expected": 11,
-   "present": 7,
+   "expected": 12,
+   "present": 8,
    "apologies": 4,
    "absent": 0,
    "other": 13,
    "declarations": 0,
    "votes": 3,
-   "rate": 64,
+   "rate": 67,
    "committees": 3
   },
   {
@@ -1079,13 +1079,13 @@
     {
      "name": "Green Party",
      "councillors": 6,
-     "expected": 45,
-     "present": 35,
+     "expected": 47,
+     "present": 37,
      "apologies": 10,
      "absent": 0,
      "other": 30,
      "declarations": 6,
-     "rate": 78
+     "rate": 79
     },
     {
      "name": "Reform UK",
@@ -1100,8 +1100,8 @@
     }
    ],
    "councillors": 8,
-   "expected": 73,
-   "present": 59,
+   "expected": 75,
+   "present": 61,
    "apologies": 14,
    "absent": 0,
    "other": 41,
