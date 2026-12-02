@@ -10,7 +10,7 @@
   "since": "2025-11-20",
   "email": "cllr.aidan.fisher@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/aidan-fisher/",
-  "attendance_text": "12 of 15 meetings (80%)",
+  "attendance_text": "13 of 16 meetings (81%)",
   "committees": [
    {
     "id": "150",
@@ -38,8 +38,8 @@
    }
   ],
   "tally": {
-   "expected": 15,
-   "present": 12,
+   "expected": 16,
+   "present": 13,
    "apologies": 3,
    "absent": 0,
    "attended": 4,
@@ -47,7 +47,7 @@
    "declarations": 2,
    "votes": 4
   },
-  "rate": 80,
+  "rate": 81,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -57,6 +57,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-26",
     "items": [
@@ -515,7 +532,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5130",
   "also": [],
   "ref_raw": "5130",
-  "summary": "Aidan Fisher is a Reform UK councillor for Hastings - Ashdown and Conquest on East Sussex County Council, a councillor since November 2025. Their posts: Chair of Planning Committee. In the last 12 months they were expected at 15 meetings and attended 12 (80%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 86% for its Reform UK councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Planning Committee. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
+  "summary": "Aidan Fisher is a Reform UK councillor for Hastings - Ashdown and Conquest on East Sussex County Council, a councillor since November 2025. Their posts: Chair of Planning Committee. In the last 12 months they were expected at 16 meetings and attended 13 (81%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 87% for its Reform UK councillors here. They sent apologies for 3 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies, chairing Planning Committee. They declared an interest at 2 meetings. They took part in 4 named votes, voting the same way as most of their party group in 4."
  },
  "escc-5309": {
   "name": "Jo Walker",
@@ -528,7 +545,7 @@
   "since": "2026-05-07",
   "email": "cllr.jo.walker@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/jo-walker/",
-  "attendance_text": "8 of 9 meetings (89%)",
+  "attendance_text": "9 of 10 meetings (90%)",
   "committees": [
    {
     "id": "141",
@@ -556,8 +573,8 @@
    }
   ],
   "tally": {
-   "expected": 9,
-   "present": 8,
+   "expected": 10,
+   "present": 9,
    "apologies": 1,
    "absent": 0,
    "attended": 2,
@@ -565,7 +582,7 @@
    "declarations": 1,
    "votes": 2
   },
-  "rate": 89,
+  "rate": 90,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -575,6 +592,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-10-29",
     "items": [
@@ -838,7 +872,7 @@
    }
   ],
   "ref_raw": "5309",
-  "summary": "Jo Walker is a Green Party councillor for Hastings - Baird and Ore on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 9 meetings and attended 8 (89%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Jo Walker is a Green Party councillor for Hastings - Baird and Ore on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 77% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5301": {
   "name": "Becca Horn",
@@ -851,7 +885,7 @@
   "since": "2026-05-07",
   "email": "cllr.becca.horn@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/becca-horn/",
-  "attendance_text": "5 of 6 meetings (83%)",
+  "attendance_text": "6 of 7 meetings (86%)",
   "committees": [
    {
     "id": "150",
@@ -873,8 +907,8 @@
    }
   ],
   "tally": {
-   "expected": 6,
-   "present": 5,
+   "expected": 7,
+   "present": 6,
    "apologies": 1,
    "absent": 0,
    "attended": 2,
@@ -882,9 +916,26 @@
    "declarations": 2,
    "votes": 2
   },
-  "rate": 83,
+  "rate": 86,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-30",
     "items": [
@@ -1107,7 +1158,7 @@
    }
   ],
   "ref_raw": "5301",
-  "summary": "Becca Horn is a Green Party councillor for Hastings - Braybrooke and Castle on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 2 meetings. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Becca Horn is a Green Party councillor for Hastings - Braybrooke and Castle on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 6 (86%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 77% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies. They declared an interest at 2 meetings. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5327": {
   "name": "Amanda Jobson",
@@ -1120,7 +1171,7 @@
   "since": "2026-05-07",
   "email": "cllr.amanda.jobson@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/amanda-jobson/",
-  "attendance_text": "3 of 3 meetings (100%)",
+  "attendance_text": "4 of 4 meetings (100%)",
   "committees": [
    {
     "id": "150",
@@ -1136,8 +1187,8 @@
    }
   ],
   "tally": {
-   "expected": 3,
-   "present": 3,
+   "expected": 4,
+   "present": 4,
    "apologies": 0,
    "absent": 0,
    "attended": 3,
@@ -1148,6 +1199,23 @@
   "rate": 100,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-10-13",
     "items": [
@@ -1331,7 +1399,7 @@
    }
   ],
   "ref_raw": "5327",
-  "summary": "Amanda Jobson is a Green Party councillor for Hastings - Central St Leonards and Gensing on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 3 meetings and attended 3 (100%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Amanda Jobson is a Green Party councillor for Hastings - Central St Leonards and Gensing on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 4 meetings and attended 4 (100%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 77% for its Green Party councillors here. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 2 committees and bodies. They declared an interest at 1 meeting. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-5322": {
   "name": "Mark Estcourt",
@@ -1344,7 +1412,7 @@
   "since": "2026-05-07",
   "email": "cllr.mark.estcourt@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/mark-estcourt/",
-  "attendance_text": "12 of 13 meetings (92%)",
+  "attendance_text": "13 of 14 meetings (93%)",
   "committees": [
    {
     "id": "133",
@@ -1372,8 +1440,8 @@
    }
   ],
   "tally": {
-   "expected": 13,
-   "present": 12,
+   "expected": 14,
+   "present": 13,
    "apologies": 1,
    "absent": 0,
    "attended": 6,
@@ -1381,7 +1449,7 @@
    "declarations": 1,
    "votes": 0
   },
-  "rate": 92,
+  "rate": 93,
   "upcoming": [
    {
     "day": "2026-12-08",
@@ -1397,6 +1465,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-23",
     "items": [
@@ -1815,7 +1900,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5322",
   "also": [],
   "ref_raw": "5322",
-  "summary": "Mark Estcourt is a Reform UK councillor for Hastings - Hollington and Wishing Tree on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Adult Social Care and Health. In the last 12 months they were expected at 13 meetings and attended 12 (92%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 86% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Mark Estcourt is a Reform UK councillor for Hastings - Hollington and Wishing Tree on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Adult Social Care and Health. In the last 12 months they were expected at 14 meetings and attended 13 (93%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 87% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
  },
  "escc-5295": {
   "name": "Karen Simnett",
@@ -1828,7 +1913,7 @@
   "since": "2026-05-07",
   "email": "cllr.karen.simnett@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/karen-simnett/",
-  "attendance_text": "5 of 7 meetings (71%)",
+  "attendance_text": "6 of 8 meetings (75%)",
   "committees": [
    {
     "id": "153",
@@ -1856,8 +1941,8 @@
    }
   ],
   "tally": {
-   "expected": 7,
-   "present": 5,
+   "expected": 8,
+   "present": 6,
    "apologies": 2,
    "absent": 0,
    "attended": 2,
@@ -1865,9 +1950,26 @@
    "declarations": 0,
    "votes": 2
   },
-  "rate": 71,
+  "rate": 75,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-04",
     "items": [
@@ -2110,7 +2212,7 @@
    }
   ],
   "ref_raw": "5295",
-  "summary": "Karen Simnett is a Green Party councillor for Hastings - Maze Hill and West St Leonards on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 5 (71%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Karen Simnett is a Green Party councillor for Hastings - Maze Hill and West St Leonards on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 8 meetings and attended 6 (75%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 77% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-2302": {
   "name": "Julia Hilton",
@@ -2123,7 +2225,7 @@
   "since": "2021-05-06",
   "email": "cllr.julia.hilton@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/julia-hilton/",
-  "attendance_text": "8 of 12 meetings (67%)",
+  "attendance_text": "8 of 13 meetings (62%)",
   "committees": [
    {
     "id": "150",
@@ -2145,16 +2247,16 @@
    }
   ],
   "tally": {
-   "expected": 12,
+   "expected": 13,
    "present": 8,
-   "apologies": 4,
+   "apologies": 5,
    "absent": 0,
    "attended": 11,
    "substitute": 2,
    "declarations": 0,
    "votes": 3
   },
-  "rate": 67,
+  "rate": 62,
   "upcoming": [
    {
     "day": "2026-12-03",
@@ -2164,6 +2266,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-30",
     "items": [
@@ -2717,7 +2836,7 @@
    }
   ],
   "ref_raw": "2302",
-  "summary": "Julia Hilton is a Green Party councillor for Hastings - Old Hastings and Tressell on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Green Party Group and Chair of Place Scrutiny Committee. In the last 12 months they were expected at 12 meetings and attended 8 (67%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 4 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Place Scrutiny Committee. They took part in 3 named votes, voting the same way as most of their party group in 3."
+  "summary": "Julia Hilton is a Green Party councillor for Hastings - Old Hastings and Tressell on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Green Party Group and Chair of Place Scrutiny Committee. In the last 12 months they were expected at 13 meetings and attended 8 (62%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 77% for its Green Party councillors here. They sent apologies for 5 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Place Scrutiny Committee. They took part in 3 named votes, voting the same way as most of their party group in 3."
  },
  "escc-5316": {
   "name": "Shaun Dowling",
@@ -2730,7 +2849,7 @@
   "since": "2026-05-07",
   "email": "cllr.shaun.dowling@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/shaun-dowling/",
-  "attendance_text": "8 of 10 meetings (80%)",
+  "attendance_text": "8 of 11 meetings (73%)",
   "committees": [
    {
     "id": "517",
@@ -2758,16 +2877,16 @@
    }
   ],
   "tally": {
-   "expected": 10,
+   "expected": 11,
    "present": 8,
-   "apologies": 2,
+   "apologies": 3,
    "absent": 0,
    "attended": 6,
    "substitute": 1,
    "declarations": 2,
    "votes": 2
   },
-  "rate": 80,
+  "rate": 73,
   "upcoming": [
    {
     "day": "2026-12-10",
@@ -2777,6 +2896,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-01",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Committee Member",
+      "committee": "Full Council",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+      "business": [
+       "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+       "Questions from County Councillors"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-27",
     "items": [
@@ -3179,7 +3315,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5316",
   "also": [],
   "ref_raw": "5316",
-  "summary": "Shaun Dowling is a Green Party councillor for Hastings - St Helens and Silverhill on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 10 meetings and attended 8 (80%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 2 meetings. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Shaun Dowling is a Green Party councillor for Hastings - St Helens and Silverhill on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 11 meetings and attended 8 (73%). The comparable figure is 81% for all East Sussex County Council councillors in this area and 77% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 2 meetings. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "hbc-2802": {
   "name": "Daniel Kendrick",
