@@ -25,19 +25,19 @@
   },
   {
    "day": "2026-12-03",
-   "code": 61,
-   "words": "light rain",
+   "code": 51,
+   "words": "light drizzle",
    "icon": "🌦️",
    "high": 12,
    "low": 11,
    "rain_chance": 100,
-   "rain_mm": 4.5,
-   "wind": 11,
-   "gusts": 21,
-   "direction": "southerly",
+   "rain_mm": 0.6,
+   "wind": 10,
+   "gusts": 20,
+   "direction": "south-easterly",
    "sunrise": "07:40",
    "sunset": "15:53",
-   "summary": "Light rain likely. A high of 12°C and a low of 11°C, a moderate breeze from the south. Sunrise 07:40, sunset 15:53.",
+   "summary": "Light drizzle likely. A high of 12°C and a low of 11°C, a moderate breeze from the south-east. Sunrise 07:40, sunset 15:53.",
    "label": "Tomorrow",
    "weekday": "Thu 3 Dec",
    "long": "Thursday 3 December"
@@ -106,9 +106,9 @@
  "briefing": {
   "day": "2026-12-02",
   "url": "/assets/podcast/2026-12-02.mp3",
-  "seconds": 140,
-  "bytes": 558956,
-  "length": "2 min"
+  "seconds": 573,
+  "bytes": 2292428,
+  "length": "10 min"
  },
  "video": {
   "id": "UWrzb8solZ8",
