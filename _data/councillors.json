@@ -3738,12 +3738,6 @@
   "rate": 73,
   "upcoming": [
    {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
-   {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
@@ -4106,12 +4100,6 @@
   },
   "rate": 85,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
@@ -4595,12 +4583,6 @@
   "rate": 81,
   "upcoming": [
    {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
-   {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
@@ -4983,7 +4965,7 @@
   "since": null,
   "email": "cllr.mark.etherington@hastings.gov.uk",
   "url": "/representatives/hastings-borough/mark-etherington/",
-  "attendance_text": "10 of 14 meetings (71%)",
+  "attendance_text": "10 of 13 meetings (77%)",
   "committees": [
    {
     "id": "130",
@@ -4999,16 +4981,16 @@
    }
   ],
   "tally": {
-   "expected": 14,
+   "expected": 13,
    "present": 10,
-   "apologies": 4,
+   "apologies": 3,
    "absent": 0,
    "attended": 0,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
   },
-  "rate": 71,
+  "rate": 77,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -5327,36 +5309,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "apologies",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=130&MId=5756&Ver=4",
-      "business": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ],
-      "decided": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2311",
@@ -5365,7 +5317,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2311",
   "also": [],
   "ref_raw": "2311",
-  "summary": "Mark Etherington is a Green Party councillor for Braybrooke on Hastings Borough Council. Their posts: Planning, Infrastructure & Regulatory Services Portfolio Holder; Armed Forces Champion. In the last 12 months they were expected at 14 meetings and attended 10 (71%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 4 meetings. They sit on 2 committees and bodies."
+  "summary": "Mark Etherington is a Green Party councillor for Braybrooke on Hastings Borough Council. Their posts: Planning, Infrastructure & Regulatory Services Portfolio Holder; Armed Forces Champion. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 2 committees and bodies."
  },
  "hbc-2312": {
   "name": "Becca Horn",
@@ -5807,12 +5759,6 @@
   },
   "rate": 86,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
@@ -6722,7 +6668,7 @@
   "since": "2024-05-06",
   "email": "cllr.paul.foster@hastings.gov.uk",
   "url": "/representatives/hastings-borough/paul-foster/",
-  "attendance_text": "10 of 16 meetings (62%)",
+  "attendance_text": "9 of 15 meetings (60%)",
   "committees": [
    {
     "id": "168",
@@ -6756,8 +6702,8 @@
    }
   ],
   "tally": {
-   "expected": 16,
-   "present": 10,
+   "expected": 15,
+   "present": 9,
    "apologies": 5,
    "absent": 1,
    "attended": 1,
@@ -6765,14 +6711,8 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 62,
+  "rate": 60,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
@@ -7082,25 +7022,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Licensing Sub Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5753&Ver=4",
-      "business": [
-       "Appointment of Chair for this Meeting",
-       "Application for a Gambling Premises Licence, with an Objection - Merkur Slots, 209-210 Queens Road, Hastings."
-      ],
-      "decided": [
-       "Application for a Gambling Premises Licence, with an Objection - Merkur Slots, 209-210 Queens Road, Hastings."
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=1173",
@@ -7109,7 +7030,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1173",
   "also": [],
   "ref_raw": "1173",
-  "summary": "Paul Foster is a Conservative councillor for Conquest on Hastings Borough Council, a councillor since May 2024. Their posts: Conservative Group Leader. In the last 12 months they were expected at 16 meetings and attended 10 (62%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 77% for its Conservative councillors here. They sent apologies for 5 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
+  "summary": "Paul Foster is a Conservative councillor for Conquest on Hastings Borough Council, a councillor since May 2024. Their posts: Conservative Group Leader. In the last 12 months they were expected at 15 meetings and attended 9 (60%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 77% for its Conservative councillors here. They sent apologies for 5 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
  },
  "hbc-2807": {
   "name": "Rob Drew",
@@ -7167,12 +7088,6 @@
   },
   "rate": 83,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
@@ -7345,7 +7260,7 @@
   "since": null,
   "email": "cllr.amanda.jobson@hastings.gov.uk",
   "url": "/representatives/hastings-borough/amanda-jobson/",
-  "attendance_text": "19 of 19 meetings (100%)",
+  "attendance_text": "18 of 18 meetings (100%)",
   "committees": [
    {
     "id": "168",
@@ -7379,8 +7294,8 @@
    }
   ],
   "tally": {
-   "expected": 19,
-   "present": 19,
+   "expected": 18,
+   "present": 18,
    "apologies": 0,
    "absent": 0,
    "attended": 0,
@@ -7744,25 +7659,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Chair",
-      "committee": "Licensing Sub Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5753&Ver=4",
-      "business": [
-       "Appointment of Chair for this Meeting",
-       "Application for a Gambling Premises Licence, with an Objection - Merkur Slots, 209-210 Queens Road, Hastings."
-      ],
-      "decided": [
-       "Application for a Gambling Premises Licence, with an Objection - Merkur Slots, 209-210 Queens Road, Hastings."
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2158",
@@ -7777,7 +7673,7 @@
    }
   ],
   "ref_raw": "2158",
-  "summary": "Amanda Jobson is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Deputy Mayor and Older Persons Champion. In the last 12 months they were expected at 19 meetings and attended 19 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sit on 5 committees and bodies, chairing Licensing Committee."
+  "summary": "Amanda Jobson is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Deputy Mayor and Older Persons Champion. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sit on 5 committees and bodies, chairing Licensing Committee."
  },
  "hbc-2314": {
   "name": "Paula Warne",
@@ -8768,7 +8664,7 @@
   "since": null,
   "email": "cllr.darren.mackenzie@hastings.gov.uk",
   "url": "/representatives/hastings-borough/darren-mackenzie/",
-  "attendance_text": "16 of 16 meetings (100%)",
+  "attendance_text": "15 of 15 meetings (100%)",
   "committees": [
    {
     "id": "130",
@@ -8796,8 +8692,8 @@
    }
   ],
   "tally": {
-   "expected": 16,
-   "present": 16,
+   "expected": 15,
+   "present": 15,
    "apologies": 0,
    "absent": 0,
    "attended": 0,
@@ -9156,36 +9052,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=130&MId=5756&Ver=4",
-      "business": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ],
-      "decided": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2321",
@@ -9194,7 +9060,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2321",
   "also": [],
   "ref_raw": "2321",
-  "summary": "Darren Mackenzie is a Green Party councillor for Maze Hill on Hastings Borough Council. Their posts: Finance, IT, Risk and Assets Portfolio Holder. In the last 12 months they were expected at 16 meetings and attended 16 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sit on 4 committees and bodies, chairing Standards Committee."
+  "summary": "Darren Mackenzie is a Green Party councillor for Maze Hill on Hastings Borough Council. Their posts: Finance, IT, Risk and Assets Portfolio Holder. In the last 12 months they were expected at 15 meetings and attended 15 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sit on 4 committees and bodies, chairing Standards Committee."
  },
  "hbc-2809": {
   "name": "Karen Simnett",
@@ -9258,12 +9124,6 @@
   },
   "rate": 80,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
@@ -9635,7 +9495,7 @@
   "since": "2021-05-11",
   "email": "cllr.julia.hilton@hastings.gov.uk",
   "url": "/representatives/hastings-borough/julia-hilton/",
-  "attendance_text": "23 of 26 meetings (88%)",
+  "attendance_text": "22 of 25 meetings (88%)",
   "committees": [
    {
     "id": "130",
@@ -9681,8 +9541,8 @@
    }
   ],
   "tally": {
-   "expected": 26,
-   "present": 23,
+   "expected": 25,
+   "present": 22,
    "apologies": 3,
    "absent": 0,
    "attended": 0,
@@ -10239,36 +10099,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Vice-Chair",
-      "committee": "Cabinet",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=130&MId=5756&Ver=4",
-      "business": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ],
-      "decided": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2041",
@@ -10283,7 +10113,7 @@
    }
   ],
   "ref_raw": "2041",
-  "summary": "Julia Hilton is a Green Party councillor for Old Hastings on Hastings Borough Council, a councillor since May 2021. Their posts: Deputy Leader of the Council, Shaping Places, Regeneration and Community Wealth Building Portfolio Holder. In the last 12 months they were expected at 26 meetings and attended 23 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 7 committees and bodies, chairing Museum Committee."
+  "summary": "Julia Hilton is a Green Party councillor for Old Hastings on Hastings Borough Council, a councillor since May 2021. Their posts: Deputy Leader of the Council, Shaping Places, Regeneration and Community Wealth Building Portfolio Holder. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 7 committees and bodies, chairing Museum Committee."
  },
  "hbc-2810": {
   "name": "Mike Frith",
@@ -10809,7 +10639,7 @@
   "since": null,
   "email": "cllr.jo.walker@hastings.gov.uk",
   "url": "/representatives/hastings-borough/jo-walker/",
-  "attendance_text": "20 of 21 meetings (95%)",
+  "attendance_text": "19 of 20 meetings (95%)",
   "committees": [
    {
     "id": "130",
@@ -10831,8 +10661,8 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 20,
+   "expected": 20,
+   "present": 19,
    "apologies": 1,
    "absent": 0,
    "attended": 0,
@@ -11307,36 +11137,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=130&MId=5756&Ver=4",
-      "business": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ],
-      "decided": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2316",
@@ -11351,7 +11151,7 @@
    }
   ],
   "ref_raw": "2316",
-  "summary": "Jo Walker is a Green Party councillor for Ore on Hastings Borough Council. Their posts: Climate, Nature and Green Spaces Portfolio Holder. In the last 12 months they were expected at 21 meetings and attended 20 (95%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Jo Walker is a Green Party councillor for Ore on Hastings Borough Council. Their posts: Climate, Nature and Green Spaces Portfolio Holder. In the last 12 months they were expected at 20 meetings and attended 19 (95%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
  },
  "hbc-2317": {
   "name": "Billie Barnes",
@@ -11587,12 +11387,6 @@
   "rate": 86,
   "upcoming": [
    {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
-   {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
@@ -11785,12 +11579,6 @@
   },
   "rate": 42,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
@@ -12343,7 +12131,7 @@
   "since": null,
   "email": "cllr.glenn.haffenden@hastings.gov.uk",
   "url": "/representatives/hastings-borough/glenn-haffenden/",
-  "attendance_text": "18 of 19 meetings (95%)",
+  "attendance_text": "17 of 18 meetings (94%)",
   "committees": [
    {
     "id": "130",
@@ -12365,8 +12153,8 @@
    }
   ],
   "tally": {
-   "expected": 19,
-   "present": 18,
+   "expected": 18,
+   "present": 17,
    "apologies": 1,
    "absent": 0,
    "attended": 0,
@@ -12374,7 +12162,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 95,
+  "rate": 94,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -12818,36 +12606,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Chair",
-      "committee": "Cabinet",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=130&MId=5756&Ver=4",
-      "business": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ],
-      "decided": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2159",
@@ -12856,7 +12614,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2159",
   "also": [],
   "ref_raw": "2159",
-  "summary": "Glenn Haffenden is a Green Party councillor for Tressell on Hastings Borough Council. Their posts: Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder. In the last 12 months they were expected at 19 meetings and attended 18 (95%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Cabinet and Employment Committee."
+  "summary": "Glenn Haffenden is a Green Party councillor for Tressell on Hastings Borough Council. Their posts: Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder. In the last 12 months they were expected at 18 meetings and attended 17 (94%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Cabinet and Employment Committee."
  },
  "hbc-2319": {
   "name": "Natalie Gaimster",
@@ -12869,7 +12627,7 @@
   "since": null,
   "email": "cllr.natalie.gaimster@hastings.gov.uk",
   "url": "/representatives/hastings-borough/natalie-gaimster/",
-  "attendance_text": "11 of 14 meetings (79%)",
+  "attendance_text": "10 of 13 meetings (77%)",
   "committees": [
    {
     "id": "158",
@@ -12903,8 +12661,8 @@
    }
   ],
   "tally": {
-   "expected": 14,
-   "present": 11,
+   "expected": 13,
+   "present": 10,
    "apologies": 3,
    "absent": 0,
    "attended": 0,
@@ -12912,7 +12670,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 79,
+  "rate": 77,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -13220,36 +12978,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-01",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Cabinet",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=130&MId=5756&Ver=4",
-      "business": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ],
-      "decided": [
-       "Museum Committee Recommendations",
-       "Adoption of a new Housing Strategy 2025-2030",
-       "Hastings Housing Company Ltd",
-       "Financial Monitoring Report",
-       "Fees and Charges",
-       "Treasury Management Update - 2025/26 Quarter 2",
-       "Medium Term Financial Strategy (MTFS)"
-      ]
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2319",
@@ -13258,7 +12986,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2319",
   "also": [],
   "ref_raw": "2319",
-  "summary": "Natalie Gaimster is a Green Party councillor for Tressell on Hastings Borough Council. In the last 12 months they were expected at 14 meetings and attended 11 (79%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
+  "summary": "Natalie Gaimster is a Green Party councillor for Tressell on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
  },
  "hbc-2814": {
   "name": "Derek Lawrence",
@@ -14086,12 +13814,6 @@
   "rate": 85,
   "upcoming": [
    {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
-   {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
@@ -14444,12 +14166,6 @@
   },
   "rate": 89,
   "upcoming": [
-   {
-    "day": "2026-12-02",
-    "time": "6.00 pm",
-    "committee": "Overview and Scrutiny Committee",
-    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850"
-   },
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
