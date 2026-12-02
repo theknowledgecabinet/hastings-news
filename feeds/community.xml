@@ -6,7 +6,15 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:44:18 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 12:36:22 +0000</lastBuildDate>
+  <item>
+    <title>Update: Hastings care home residents to be re-housed after funding dispute</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/</link>
+    <guid isPermaLink="false">story-290-update-2026-12-02T12:36:22+00:00</guid>
+    <pubDate>Wed, 02 Dec 2026 12:36:22 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>East Sussex County Council has confirmed it is working with Old Hastings House to find new accommodation for the 28 residents affected by the proposed fee increase. The council said it is unable to support the requested increase of between £550 and £600 per person per week, which would add around £800,000 to its annual expenditure.</description>
+  </item>
   <item>
     <title>St Leonards wine tasting to fund Hastings Sierra Leone Friendship Link</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/01/st-leonards-wine-tasting-to-fund-hastings-sierra-leone-friendship-link/</link>
@@ -529,17 +537,6 @@
     <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
     <category>Community &amp; people</category>
     <description>East Sussex County Council has confirmed all netting will be wholly removed from Hastings Library once a suitable contractor is found, after a senior council officer wrote to the campaign group apologising for the deaths of the trapped birds. At least nine pigeons were found dead at the four-storey library last month; one surviving pigeon, named Hat-trick, was rescued with the help of Bexhill crane business Coussens and taken into care at RSPCA Mallydams Wood. The group is also pressing B&amp;Q at Ravenside, Bexhill, and the managers of Friston House and Waverley Court in St Leonards to remove their netting.</description>
-  </item>
-  <item>
-    <title>Battle resident wins £100 of high street vouchers in Solar Town draw</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/20/battle-resident-wins-100-of-high-street-vouchers-in-solar-town-draw/</link>
-    <guid isPermaLink="false">story-243</guid>
-    <pubDate>Fri, 20 Nov 2026 18:30:00 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A Battle resident has won £100 worth of vouchers to spend at independent shops in the town after winning the first prize draw for Battle Solar Town&#x27;s community solar survey.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/243/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
   </item>
 </channel>
 </rss>

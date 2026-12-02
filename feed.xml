@@ -6,7 +6,23 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:44:18 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 12:36:24 +0000</lastBuildDate>
+  <item>
+    <title>Update: Police appeal for witnesses after alleged assault in Hastings town centre</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/19/police-appeal-for-witnesses-after-alleged-assault-in-hastings-town/</link>
+    <guid isPermaLink="false">story-223-update-2026-12-02T12:36:24+00:00</guid>
+    <pubDate>Wed, 02 Dec 2026 12:36:24 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>Jay Skinner, 28, of Pevensey Road, St Leonards, has been charged with grievous bodily harm with intent, police said. He appeared at Brighton Magistrates’ Court on Friday, November 20, and was remanded into custody. Sussex Police is still appealing for witnesses, quoting serial 116 of 15/11.</description>
+  </item>
+  <item>
+    <title>Update: Hastings care home residents to be re-housed after funding dispute</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/</link>
+    <guid isPermaLink="false">story-290-update-2026-12-02T12:36:22+00:00</guid>
+    <pubDate>Wed, 02 Dec 2026 12:36:22 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>East Sussex County Council has confirmed it is working with Old Hastings House to find new accommodation for the 28 residents affected by the proposed fee increase. The council said it is unable to support the requested increase of between £550 and £600 per person per week, which would add around £800,000 to its annual expenditure.</description>
+  </item>
   <item>
     <title>St Leonards wine tasting to fund Hastings Sierra Leone Friendship Link</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/01/st-leonards-wine-tasting-to-fund-hastings-sierra-leone-friendship-link/</link>
@@ -832,28 +848,6 @@
     <category>Council</category>
     <description>Smokers in Conquest Hospital&#x27;s emergency department can now get support to quit while they are in hospital.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/253/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-    </media:content>
-  </item>
-  <item>
-    <title>Political accountability: County cabinet decisions on care payments and highway policy</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/22/political-accountability-county-cabinet-decisions-on-care-payments/</link>
-    <guid isPermaLink="false">story-252</guid>
-    <pubDate>Sun, 22 Nov 2026 10:11:16 +0000</pubDate>
-    <category>Council</category>
-    <description>The most significant items for the area this week were decisions published by the county council&#x27;s lead cabinet members. At the Lead Member for Adult Social Care and Health meeting on Thursday 19 November at 2.00 pm, three decisions were published: the net to gross residential and nursing provider payments business case, the extension of the Integrated Health and Wellbeing Service contract, and proposed changes to Disability Related Expenditure. Area councillor Mark Estcourt was present. Councillor Johnny Denis (Green Party) declared a personal interest as the Lewes District Council cabinet member for community wellbeing, arts, culture, tourism and leisure, and did not consider it to be prejudicial.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/252/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Political accountability: Hastings and Rye MP takes part in every vote of the week</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/22/political-accountability-hastings-and-rye-mp-takes-part-in-every-vote/</link>
-    <guid isPermaLink="false">story-248</guid>
-    <pubDate>Sun, 22 Nov 2026 10:02:00 +0000</pubDate>
-    <category>Politics</category>
-    <description>This week&#x27;s official record for the MP for Hastings and Rye shows a week of routine votes and written answers, with no item relating to the constituency. Helena Dollimore, the Labour (Co-operative) MP for Hastings and Rye, took part in all ten recorded votes in the Commons.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/248/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
 </channel>

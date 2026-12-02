@@ -3,6 +3,7 @@ layout: story
 title: Police appeal for witnesses after alleged assault in Hastings town centre
 permalink: /2026/11/19/police-appeal-for-witnesses-after-alleged-assault-in-hastings-town/
 date: 2026-11-19 12:48:59 +0000
+updated: '2026-12-02T12:36:24+00:00'
 sid: 223
 day: '2026-11-19'
 edition: midday
@@ -24,6 +25,15 @@ what_next: The investigation is ongoing, Sussex Police said.
 sources:
 - url: https://www.sussexexpress.co.uk/news/crime/police-appeal-for-information-after-assault-in-hastings-town-centre-9360299
   name: Hastings Observer
+updates:
+- date: '2026-12-02T12:36:24+00:00'
+  edition: midday
+  text: Jay Skinner, 28, of Pevensey Road, St Leonards, has been charged with grievous bodily harm with intent, police said. He appeared at Brighton Magistrates’ Court on Friday, November 20, and was remanded into custody. Sussex Police is still appealing for witnesses, quoting serial 116 of 15/11.
+  sources:
+  - url: https://www.sussexexpress.co.uk/news/crime/man-seriously-assaulted-in-hastings-town-centre-with-bladed-weapon-9385193
+    name: Hastings Observer
+  - url: https://www.sussexexpress.co.uk/news/crime/man-seriously-assaulted-in-hastings-town-centre-with-bladed-weapon-in-middle-of-night-9385193
+    name: Hastings Observer
 image:
   card:
     url: /assets/media/story/223/card.webp

@@ -3,6 +3,7 @@ layout: story
 title: Hastings care home residents to be re-housed after funding dispute
 permalink: /2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/
 date: 2026-11-27 18:37:37 +0000
+updated: '2026-12-02T12:36:22+00:00'
 sid: 290
 day: '2026-11-27'
 edition: evening
@@ -27,6 +28,13 @@ sources:
 - url: https://www.bbc.co.uk/news/articles/cvglrnpn479yo?at_medium=RSS&at_campaign=rss
   name: BBC News Sussex
 comment: It is a difficult time for families to receive such news, and the search for stable new homes will be a priority for the coming weeks.
+updates:
+- date: '2026-12-02T12:36:22+00:00'
+  edition: midday
+  text: East Sussex County Council has confirmed it is working with Old Hastings House to find new accommodation for the 28 residents affected by the proposed fee increase. The council said it is unable to support the requested increase of between £550 and £600 per person per week, which would add around £800,000 to its annual expenditure.
+  sources:
+  - url: https://www.sussexexpress.co.uk/news/people/elderly-residents-face-move-from-hastings-care-home-over-proposed-fee-increase-9384877
+    name: Hastings Observer
 image:
   card:
     url: /assets/media/story/290/card.webp
