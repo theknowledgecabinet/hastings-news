@@ -51,6 +51,9 @@ image:
   default: false
 checked: '2026-11-25T18:41:46+00:00'
 related:
+- url: /2026/12/02/chris-casserly-returns-to-hastings-white-rock-as-panto-dame/
+  title: Chris Casserly returns to Hastings White Rock as panto dame
+  day: '2026-12-02'
 - url: /2026/11/23/penny-pincher-s-christmas-carol-returns-to-white-rock-hotel/
   title: Penny Pincher's Christmas Carol returns to White Rock Hotel
   day: '2026-11-23'

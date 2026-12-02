@@ -64,9 +64,9 @@ related:
 - url: /2026/11/12/former-bexhill-teacher-jailed-for-raping-and-sexually-assaulting-a/
   title: Former Bexhill teacher jailed for raping and sexually assaulting a child
   day: '2026-11-12'
-- url: /2026/11/18/hastings-man-found-guilty-of-multiple-rapes-police-say/
-  title: Hastings man found guilty of multiple rapes, police say
-  day: '2026-11-18'
+- url: /2026/12/02/st-leonards-man-jailed-for-assaulting-police-and-woman/
+  title: St Leonards man jailed for assaulting police and woman
+  day: '2026-12-02'
 ---
 {% raw %}
 Paul Savage, 50, of Carlton Terrace, Portslade, was sentenced to eight years' imprisonment at Lewes Crown Court, a Sussex Police spokesperson said.

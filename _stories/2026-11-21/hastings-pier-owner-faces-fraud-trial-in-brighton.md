@@ -66,15 +66,15 @@ image:
   default: false
 checked: '2026-11-21T07:29:05+00:00'
 related:
+- url: /2026/12/02/hastings-pier-owner-denies-fraud-in-160-000-water-bill-trial/
+  title: Hastings pier owner denies fraud in £160,000 water bill trial
+  day: '2026-12-02'
 - url: /2026/10/29/hastings-man-to-run-brighton-pier-to-hastings-pier-in-memory-of-dad/
   title: Hastings man to run Brighton Pier to Hastings Pier in memory of dad
   day: '2026-10-29'
 - url: /2026/11/05/man-pleads-guilty-to-shoplifting-across-hastings-and-rother/
   title: Man pleads guilty to shoplifting across Hastings and Rother
   day: '2026-11-05'
-- url: /2026/11/04/car-wash-owner-sentenced-over-illegal-workers/
-  title: Car wash owner sentenced over illegal workers
-  day: '2026-11-04'
 ---
 {% raw %}
 A trial by jury has opened for the owner of Hastings Pier over allegations of fraud, a court heard.

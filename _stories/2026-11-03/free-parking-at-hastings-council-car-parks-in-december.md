@@ -61,12 +61,12 @@ related:
 - url: /2026/11/17/hastings-council-to-freeze-most-parking-charges-in-2027-28/
   title: Hastings council to freeze most parking charges in 2027/28
   day: '2026-11-17'
+- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
+  title: Christmas crafts and market planned at Hastings Country Park
+  day: '2026-12-02'
 - url: /2026/11/20/christmas-parking-concessions-in-battle-bexhill-rye-and-little-common/
   title: Christmas parking concessions in Battle, Bexhill, Rye and Little Common
   day: '2026-11-20'
-- url: /2026/10/30/hastings-cabinet-to-discuss-fee-freeze-and-heritage-funding-on-9/
-  title: Hastings Cabinet to discuss fee freeze and heritage funding on 9 November
-  day: '2026-10-30'
 ---
 {% raw %}
 Hastings Borough Council has agreed plans to provide free parking at its council-owned car parks on specific dates in the run-up to Christmas.

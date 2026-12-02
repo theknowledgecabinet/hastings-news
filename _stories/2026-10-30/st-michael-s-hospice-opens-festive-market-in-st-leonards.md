@@ -62,9 +62,9 @@ related:
 - url: /2026/11/23/bohemia-christmas-free-evening-of-shopping-music-and-crafts-in-st/
   title: 'Bohemia Christmas: Free evening of shopping, music and crafts in St Leonards'
   day: '2026-11-23'
-- url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
-  title: Christmas Tree Festival returns to St Clements Church
-  day: '2026-11-19'
+- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
+  title: Christmas crafts and market planned at Hastings Country Park
+  day: '2026-12-02'
 ---
 {% raw %}
 St Michael's Hospice is holding a two-day Festive Market at its Upper Maze Hill site in St Leonards on Saturday, November 14, and Sunday, November 15.

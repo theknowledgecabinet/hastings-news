@@ -51,15 +51,15 @@ image:
   default: false
 checked: '2026-11-30T12:36:39+00:00'
 related:
+- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
+  title: Christmas crafts and market planned at Hastings Country Park
+  day: '2026-12-02'
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
 - url: /2026/11/19/hastings-museum-opens-sustainability-exhibition-with-natural-history/
   title: Hastings Museum opens sustainability exhibition with Natural History Museum and local students
   day: '2026-11-19'
-- url: /2026/12/01/sensory-soft-play-hosts-send-friendly-santa-grotto-in-hastings/
-  title: Sensory Soft Play hosts SEND-friendly Santa grotto in Hastings
-  day: '2026-12-01'
 ---
 {% raw %}
 The Refugee Buddy Project is holding its annual Winter Market at Hastings Museum and Art Gallery on Saturday 5 December.

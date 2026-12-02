@@ -59,6 +59,9 @@ related:
 - url: /2026/10/30/rye-farm-says-pumpkin-crop-ripened-despite-dry-summer/
   title: Rye farm says pumpkin crop ripened despite dry summer
   day: '2026-10-30'
+- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
+  title: Christmas crafts and market planned at Hastings Country Park
+  day: '2026-12-02'
 ---
 {% raw %}
 One of the Rye area's longest established Christmas tree growers is promising a top-quality harvest for the second year in a row.

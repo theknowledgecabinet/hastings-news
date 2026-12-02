@@ -60,6 +60,9 @@ related:
 - url: /2026/11/26/drawing-life-carers-exhibition-opens-at-electro-studios/
   title: Drawing Life carers exhibition opens at Electro Studios
   day: '2026-11-26'
+- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
+  title: Christmas crafts and market planned at Hastings Country Park
+  day: '2026-12-02'
 ---
 {% raw %}
 Bexhill Artists' Workspace is holding its Christmas Makers' Fair at The Studio, De La Warr Pavilion, Bexhill, on Saturday 7 November.
