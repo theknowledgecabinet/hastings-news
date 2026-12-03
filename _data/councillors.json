@@ -3386,7 +3386,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2802",
   "also": [],
   "ref_raw": "2802",
-  "summary": "Daniel Kendrick is a Reform UK councillor for Ashdown on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 3 meetings and attended 2 (67%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Reform UK councillors here. They sent apologies for 1 meeting. They sit on 1 committee or body."
+  "summary": "Daniel Kendrick is a Reform UK councillor for Ashdown on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 3 meetings and attended 2 (67%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Reform UK councillors here. They sent apologies for 1 meeting. They sit on 1 committee or body."
  },
  "hbc-1175": {
   "name": "Sorrell Marlow-Eastwood",
@@ -3762,7 +3762,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1175",
   "also": [],
   "ref_raw": "1175",
-  "summary": "Sorrell Marlow-Eastwood is a Conservative councillor for Ashdown on Hastings Borough Council. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 77% for its Conservative councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Sorrell Marlow-Eastwood is a Conservative councillor for Ashdown on Hastings Borough Council. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 74% for its Conservative councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
  },
  "hbc-2803": {
   "name": "Will Rumfitt",
@@ -3775,7 +3775,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Will.Rumfitt@hastings.gov.uk",
   "url": "/representatives/hastings-borough/will-rumfitt/",
-  "attendance_text": "11 of 15 meetings (73%)",
+  "attendance_text": "12 of 16 meetings (75%)",
   "committees": [
    {
     "id": "168",
@@ -3815,8 +3815,8 @@
    }
   ],
   "tally": {
-   "expected": 15,
-   "present": 11,
+   "expected": 16,
+   "present": 12,
    "apologies": 4,
    "absent": 0,
    "attended": 0,
@@ -3824,16 +3824,39 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 73,
+  "rate": 75,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -4143,7 +4166,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2803",
   "also": [],
   "ref_raw": "2803",
-  "summary": "Will Rumfitt is a Green Party councillor for Baird on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 15 meetings and attended 11 (73%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 4 meetings. They sit on 6 committees and bodies."
+  "summary": "Will Rumfitt is a Green Party councillor for Baird on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 16 meetings and attended 12 (75%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 4 meetings. They sit on 6 committees and bodies."
  },
  "hbc-2310": {
   "name": "Yunis Smith",
@@ -4156,7 +4179,7 @@
   "since": null,
   "email": "Cllr.Yunis.Smith@Hastings.gov.uk",
   "url": "/representatives/hastings-borough/yunis-smith/",
-  "attendance_text": "17 of 20 meetings (85%)",
+  "attendance_text": "18 of 21 meetings (86%)",
   "committees": [
    {
     "id": "168",
@@ -4178,8 +4201,8 @@
    }
   ],
   "tally": {
-   "expected": 20,
-   "present": 17,
+   "expected": 21,
+   "present": 18,
    "apologies": 3,
    "absent": 0,
    "attended": 0,
@@ -4187,7 +4210,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 85,
+  "rate": 86,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -4197,6 +4220,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-10-21",
     "items": [
@@ -4601,7 +4641,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2310",
   "also": [],
   "ref_raw": "2310",
-  "summary": "Yunis Smith is a Green Party councillor for Baird on Hastings Borough Council. Their posts: Migrant Champion. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 3 committees and bodies, chairing Planning Committee."
+  "summary": "Yunis Smith is a Green Party councillor for Baird on Hastings Borough Council. Their posts: Migrant Champion. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 3 committees and bodies, chairing Planning Committee."
  },
  "hbc-2804": {
   "name": "Archie Lauchlan",
@@ -4614,7 +4654,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Archie.Lauchlan@hastings.gov.uk",
   "url": "/representatives/hastings-borough/archie-lauchlan/",
-  "attendance_text": "13 of 16 meetings (81%)",
+  "attendance_text": "14 of 17 meetings (82%)",
   "committees": [
    {
     "id": "168",
@@ -4660,8 +4700,8 @@
    }
   ],
   "tally": {
-   "expected": 16,
-   "present": 13,
+   "expected": 17,
+   "present": 14,
    "apologies": 3,
    "absent": 0,
    "attended": 1,
@@ -4669,16 +4709,39 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 81,
+  "rate": 82,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-23",
     "items": [
@@ -5041,7 +5104,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2804",
   "also": [],
   "ref_raw": "2804",
-  "summary": "Archie Lauchlan is a Green Party councillor for Braybrooke on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 16 meetings and attended 13 (81%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 7 committees and bodies, chairing Regulatory Committee."
+  "summary": "Archie Lauchlan is a Green Party councillor for Braybrooke on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 17 meetings and attended 14 (82%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 7 committees and bodies, chairing Regulatory Committee."
  },
  "hbc-2311": {
   "name": "Mark Etherington",
@@ -5406,7 +5469,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2311",
   "also": [],
   "ref_raw": "2311",
-  "summary": "Mark Etherington is a Green Party councillor for Braybrooke on Hastings Borough Council. Their posts: Planning, Infrastructure & Regulatory Services Portfolio Holder; Armed Forces Champion. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 2 committees and bodies."
+  "summary": "Mark Etherington is a Green Party councillor for Braybrooke on Hastings Borough Council. Their posts: Planning, Infrastructure & Regulatory Services Portfolio Holder; Armed Forces Champion. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 2 committees and bodies."
  },
  "hbc-2312": {
   "name": "Becca Horn",
@@ -5784,7 +5847,7 @@
    }
   ],
   "ref_raw": "2312",
-  "summary": "Becca Horn is a Green Party councillor for Castle on Hastings Borough Council. Their posts: Community Safety and Environmental Services Portfolio Holder. In the last 12 months they were expected at 12 meetings and attended 12 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies."
+  "summary": "Becca Horn is a Green Party councillor for Castle on Hastings Borough Council. Their posts: Community Safety and Environmental Services Portfolio Holder. In the last 12 months they were expected at 12 meetings and attended 12 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies."
  },
  "hbc-2805": {
   "name": "Steph Fawbert",
@@ -5797,7 +5860,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Steph.Fawbert@hastings.gov.uk",
   "url": "/representatives/hastings-borough/steph-fawbert/",
-  "attendance_text": "12 of 14 meetings (86%)",
+  "attendance_text": "13 of 15 meetings (87%)",
   "committees": [
    {
     "id": "168",
@@ -5837,8 +5900,8 @@
    }
   ],
   "tally": {
-   "expected": 14,
-   "present": 12,
+   "expected": 15,
+   "present": 13,
    "apologies": 2,
    "absent": 0,
    "attended": 1,
@@ -5846,16 +5909,39 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 86,
+  "rate": 87,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -6168,7 +6254,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2805",
   "also": [],
   "ref_raw": "2805",
-  "summary": "Steph Fawbert is a Green Party councillor for Castle on Hastings Borough Council, a councillor since May 2026. Their posts: Heritage Champion. In the last 12 months they were expected at 14 meetings and attended 12 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Steph Fawbert is a Green Party councillor for Castle on Hastings Borough Council, a councillor since May 2026. Their posts: Heritage Champion. In the last 12 months they were expected at 15 meetings and attended 13 (87%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "hbc-2313": {
   "name": "Adele Bates",
@@ -6231,6 +6317,12 @@
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -6486,7 +6578,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2313",
   "also": [],
   "ref_raw": "2313",
-  "summary": "Adele Bates is a Green Party councillor for Central St Leonards on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 5 committees and bodies, chairing Council Appointments Committee."
+  "summary": "Adele Bates is a Green Party councillor for Central St Leonards on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 5 committees and bodies, chairing Council Appointments Committee."
  },
  "hbc-2806": {
   "name": "Solly Solamito",
@@ -6744,7 +6836,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2806",
   "also": [],
   "ref_raw": "2806",
-  "summary": "Solly Solamito is a Green Party councillor for Central St Leonards on Hastings Borough Council, a councillor since May 2026. Their posts: Corporate Services, Communities and Equalities Portfolio Holder. In the last 12 months they were expected at 7 meetings and attended 5 (71%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 4 committees and bodies."
+  "summary": "Solly Solamito is a Green Party councillor for Central St Leonards on Hastings Borough Council, a councillor since May 2026. Their posts: Corporate Services, Communities and Equalities Portfolio Holder. In the last 12 months they were expected at 7 meetings and attended 5 (71%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 4 committees and bodies."
  },
  "hbc-1173": {
   "name": "Paul Foster",
@@ -6757,7 +6849,7 @@
   "since": "2024-05-06",
   "email": "cllr.paul.foster@hastings.gov.uk",
   "url": "/representatives/hastings-borough/paul-foster/",
-  "attendance_text": "9 of 15 meetings (60%)",
+  "attendance_text": "9 of 16 meetings (56%)",
   "committees": [
    {
     "id": "168",
@@ -6791,25 +6883,48 @@
    }
   ],
   "tally": {
-   "expected": 15,
+   "expected": 16,
    "present": 9,
-   "apologies": 5,
+   "apologies": 6,
    "absent": 1,
    "attended": 1,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
   },
-  "rate": 60,
+  "rate": 56,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "apologies",
+      "role": "Vice-Chair",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -7119,7 +7234,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1173",
   "also": [],
   "ref_raw": "1173",
-  "summary": "Paul Foster is a Conservative councillor for Conquest on Hastings Borough Council, a councillor since May 2024. Their posts: Conservative Group Leader. In the last 12 months they were expected at 15 meetings and attended 9 (60%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 77% for its Conservative councillors here. They sent apologies for 5 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
+  "summary": "Paul Foster is a Conservative councillor for Conquest on Hastings Borough Council, a councillor since May 2024. Their posts: Conservative Group Leader. In the last 12 months they were expected at 16 meetings and attended 9 (56%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 74% for its Conservative councillors here. They sent apologies for 6 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
  },
  "hbc-2807": {
   "name": "Rob Drew",
@@ -7132,7 +7247,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Rob.Drew@hastings.gov.uk",
   "url": "/representatives/hastings-borough/rob-drew/",
-  "attendance_text": "5 of 6 meetings (83%)",
+  "attendance_text": "6 of 7 meetings (86%)",
   "committees": [
    {
     "id": "158",
@@ -7166,8 +7281,8 @@
    }
   ],
   "tally": {
-   "expected": 6,
-   "present": 5,
+   "expected": 7,
+   "present": 6,
    "apologies": 1,
    "absent": 0,
    "attended": 0,
@@ -7175,7 +7290,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 83,
+  "rate": 86,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -7188,9 +7303,32 @@
     "time": "6.00 pm",
     "committee": "Audit Committee",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=158&MId=5844"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-09-23",
     "items": [
@@ -7336,7 +7474,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2807",
   "also": [],
   "ref_raw": "2807",
-  "summary": "Rob Drew is a Reform UK councillor for Conquest on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
+  "summary": "Rob Drew is a Reform UK councillor for Conquest on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 6 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
  },
  "hbc-2158": {
   "name": "Amanda Jobson",
@@ -7399,6 +7537,12 @@
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -7762,7 +7906,7 @@
    }
   ],
   "ref_raw": "2158",
-  "summary": "Amanda Jobson is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Deputy Mayor and Older Persons Champion. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sit on 5 committees and bodies, chairing Licensing Committee."
+  "summary": "Amanda Jobson is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Deputy Mayor and Older Persons Champion. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sit on 5 committees and bodies, chairing Licensing Committee."
  },
  "hbc-2314": {
   "name": "Paula Warne",
@@ -7837,6 +7981,12 @@
     "time": "6.00 pm",
     "committee": "Audit Committee",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=158&MId=5844"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -8315,7 +8465,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2314",
   "also": [],
   "ref_raw": "2314",
-  "summary": "Paula Warne is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Mayor of the Borough of Hastings. In the last 12 months they were expected at 24 meetings and attended 22 (92%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 6 committees and bodies, chairing Full Council."
+  "summary": "Paula Warne is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Mayor of the Borough of Hastings. In the last 12 months they were expected at 24 meetings and attended 22 (92%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 6 committees and bodies, chairing Full Council."
  },
  "hbc-2315": {
   "name": "Danuta Kean",
@@ -8593,7 +8743,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2315",
   "also": [],
   "ref_raw": "2315",
-  "summary": "Danuta Kean is an Independent councillor for Hollington on Hastings Borough Council. In the last 12 months they were expected at 11 meetings and attended 8 (73%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 57% for its Independent councillors here. They sent apologies for 3 meetings. They sit on 2 committees and bodies, chairing Audit Committee."
+  "summary": "Danuta Kean is an Independent councillor for Hollington on Hastings Borough Council. In the last 12 months they were expected at 11 meetings and attended 8 (73%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 54% for its Independent councillors here. They sent apologies for 3 meetings. They sit on 2 committees and bodies, chairing Audit Committee."
  },
  "hbc-2808": {
   "name": "Will Chapman",
@@ -8740,7 +8890,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2808",
   "also": [],
   "ref_raw": "2808",
-  "summary": "Will Chapman is a Reform UK councillor for Hollington on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 4 meetings and attended 4 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Reform UK councillors here. They sit on 2 committees and bodies."
+  "summary": "Will Chapman is a Reform UK councillor for Hollington on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 4 meetings and attended 4 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Reform UK councillors here. They sit on 2 committees and bodies."
  },
  "hbc-2321": {
   "name": "Darren Mackenzie",
@@ -9149,7 +9299,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2321",
   "also": [],
   "ref_raw": "2321",
-  "summary": "Darren Mackenzie is a Green Party councillor for Maze Hill on Hastings Borough Council. Their posts: Finance, IT, Risk and Assets Portfolio Holder. In the last 12 months they were expected at 15 meetings and attended 15 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sit on 4 committees and bodies, chairing Standards Committee."
+  "summary": "Darren Mackenzie is a Green Party councillor for Maze Hill on Hastings Borough Council. Their posts: Finance, IT, Risk and Assets Portfolio Holder. In the last 12 months they were expected at 15 meetings and attended 15 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sit on 4 committees and bodies, chairing Standards Committee."
  },
  "hbc-2809": {
   "name": "Karen Simnett",
@@ -9162,7 +9312,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Karen.Simnett@hastings.gov.uk",
   "url": "/representatives/hastings-borough/karen-simnett/",
-  "attendance_text": "12 of 15 meetings (80%)",
+  "attendance_text": "13 of 16 meetings (81%)",
   "committees": [
    {
     "id": "168",
@@ -9202,8 +9352,8 @@
    }
   ],
   "tally": {
-   "expected": 15,
-   "present": 12,
+   "expected": 16,
+   "present": 13,
    "apologies": 3,
    "absent": 0,
    "attended": 1,
@@ -9211,16 +9361,39 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 80,
+  "rate": 81,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-16",
     "items": [
@@ -9571,7 +9744,7 @@
    }
   ],
   "ref_raw": "2809",
-  "summary": "Karen Simnett is a Green Party councillor for Maze Hill on Hastings Borough Council, a councillor since May 2026. Their posts: Mental Health Champion. In the last 12 months they were expected at 15 meetings and attended 12 (80%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Karen Simnett is a Green Party councillor for Maze Hill on Hastings Borough Council, a councillor since May 2026. Their posts: Mental Health Champion. In the last 12 months they were expected at 16 meetings and attended 13 (81%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "hbc-2041": {
   "name": "Julia Hilton",
@@ -10202,7 +10375,7 @@
    }
   ],
   "ref_raw": "2041",
-  "summary": "Julia Hilton is a Green Party councillor for Old Hastings on Hastings Borough Council, a councillor since May 2021. Their posts: Deputy Leader of the Council, Shaping Places, Regeneration and Community Wealth Building Portfolio Holder. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 7 committees and bodies, chairing Museum Committee."
+  "summary": "Julia Hilton is a Green Party councillor for Old Hastings on Hastings Borough Council, a councillor since May 2021. Their posts: Deputy Leader of the Council, Shaping Places, Regeneration and Community Wealth Building Portfolio Holder. In the last 12 months they were expected at 25 meetings and attended 22 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 7 committees and bodies, chairing Museum Committee."
  },
  "hbc-2810": {
   "name": "Mike Frith",
@@ -10265,6 +10438,12 @@
     "time": "6.00 pm",
     "committee": "Audit Committee",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=158&MId=5844"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -10420,7 +10599,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2810",
   "also": [],
   "ref_raw": "2810",
-  "summary": "Mike Frith is a Green Party councillor for Old Hastings on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 6 meetings and attended 6 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 4 committees and bodies."
+  "summary": "Mike Frith is a Green Party councillor for Old Hastings on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 6 meetings and attended 6 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 4 committees and bodies."
  },
  "hbc-2811": {
   "name": "Clem McCulloch",
@@ -10715,7 +10894,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2811",
   "also": [],
   "ref_raw": "2811",
-  "summary": "Clem McCulloch is a Green Party councillor for Ore on Hastings Borough Council, a councillor since May 2026. Their posts: Chair of the Charity Committee. In the last 12 months they were expected at 8 meetings and attended 7 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Charity Committee."
+  "summary": "Clem McCulloch is a Green Party councillor for Ore on Hastings Borough Council, a councillor since May 2026. Their posts: Chair of the Charity Committee. In the last 12 months they were expected at 8 meetings and attended 7 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Charity Committee."
  },
  "hbc-2316": {
   "name": "Jo Walker",
@@ -11240,7 +11419,7 @@
    }
   ],
   "ref_raw": "2316",
-  "summary": "Jo Walker is a Green Party councillor for Ore on Hastings Borough Council. Their posts: Climate, Nature and Green Spaces Portfolio Holder. In the last 12 months they were expected at 20 meetings and attended 19 (95%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Jo Walker is a Green Party councillor for Ore on Hastings Borough Council. Their posts: Climate, Nature and Green Spaces Portfolio Holder. In the last 12 months they were expected at 20 meetings and attended 19 (95%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
  },
  "hbc-2317": {
   "name": "Billie Barnes",
@@ -11417,7 +11596,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2317",
   "also": [],
   "ref_raw": "2317",
-  "summary": "Billie Barnes is a Labour councillor for Silverhill on Hastings Borough Council. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Labour councillors here. They were recorded absent without apologies at 1. They sit on 2 committees and bodies."
+  "summary": "Billie Barnes is a Labour councillor for Silverhill on Hastings Borough Council. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Labour councillors here. They were recorded absent without apologies at 1. They sit on 2 committees and bodies."
  },
  "hbc-2812": {
   "name": "Dulcie Reynolds",
@@ -11430,7 +11609,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Dulcie.Reynolds@hastings.gov.uk",
   "url": "/representatives/hastings-borough/dulcie-reynolds/",
-  "attendance_text": "6 of 7 meetings (86%)",
+  "attendance_text": "7 of 8 meetings (88%)",
   "committees": [
    {
     "id": "173",
@@ -11464,8 +11643,8 @@
    }
   ],
   "tally": {
-   "expected": 7,
-   "present": 6,
+   "expected": 8,
+   "present": 7,
    "apologies": 1,
    "absent": 0,
    "attended": 0,
@@ -11473,16 +11652,39 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 86,
+  "rate": 88,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-09-23",
     "items": [
@@ -11628,7 +11830,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2812",
   "also": [],
   "ref_raw": "2812",
-  "summary": "Dulcie Reynolds is a Green Party councillor for Silverhill on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 7 meetings and attended 6 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They sit on 5 committees and bodies."
+  "summary": "Dulcie Reynolds is a Green Party councillor for Silverhill on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 8 meetings and attended 7 (88%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 1 meeting. They sit on 5 committees and bodies."
  },
  "hbc-110": {
   "name": "Andy Batsford",
@@ -11641,7 +11843,7 @@
   "since": null,
   "email": "cllr.andy.batsford@hastings.gov.uk",
   "url": "/representatives/hastings-borough/andy-batsford/",
-  "attendance_text": "5 of 12 meetings (42%)",
+  "attendance_text": "5 of 13 meetings (38%)",
   "committees": [
    {
     "id": "168",
@@ -11657,16 +11859,16 @@
    }
   ],
   "tally": {
-   "expected": 12,
+   "expected": 13,
    "present": 5,
    "apologies": 7,
-   "absent": 0,
+   "absent": 1,
    "attended": 0,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
   },
-  "rate": 42,
+  "rate": 38,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -11676,6 +11878,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "absent",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-09-23",
     "items": [
@@ -11912,7 +12131,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=110",
   "also": [],
   "ref_raw": "110",
-  "summary": "Andy Batsford is an Independent councillor for St Helens on Hastings Borough Council. In the last 12 months they were expected at 12 meetings and attended 5 (42%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 57% for its Independent councillors here. They sent apologies for 7 meetings. They sit on 2 committees and bodies."
+  "summary": "Andy Batsford is an Independent councillor for St Helens on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 5 (38%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 54% for its Independent councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 1. They sit on 2 committees and bodies."
  },
  "hbc-2813": {
   "name": "Peter Clarke",
@@ -11981,6 +12200,12 @@
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -12207,7 +12432,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2813",
   "also": [],
   "ref_raw": "2813",
-  "summary": "Peter Clarke is a Reform UK councillor for St Helens on Hastings Borough Council, a councillor since May 2026. Their posts: Reform Group Deputy Leader. In the last 12 months they were expected at 9 meetings and attended 8 (89%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Peter Clarke is a Reform UK councillor for St Helens on Hastings Borough Council, a councillor since May 2026. Their posts: Reform Group Deputy Leader. In the last 12 months they were expected at 9 meetings and attended 8 (89%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
  },
  "hbc-2159": {
   "name": "Glenn Haffenden",
@@ -12703,7 +12928,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2159",
   "also": [],
   "ref_raw": "2159",
-  "summary": "Glenn Haffenden is a Green Party councillor for Tressell on Hastings Borough Council. Their posts: Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder. In the last 12 months they were expected at 18 meetings and attended 17 (94%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Cabinet and Employment Committee."
+  "summary": "Glenn Haffenden is a Green Party councillor for Tressell on Hastings Borough Council. Their posts: Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder. In the last 12 months they were expected at 18 meetings and attended 17 (94%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Cabinet and Employment Committee."
  },
  "hbc-2319": {
   "name": "Natalie Gaimster",
@@ -12772,6 +12997,12 @@
     "time": "6.00 pm",
     "committee": "Audit Committee",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=158&MId=5844"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -13075,7 +13306,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2319",
   "also": [],
   "ref_raw": "2319",
-  "summary": "Natalie Gaimster is a Green Party councillor for Tressell on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 87% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
+  "summary": "Natalie Gaimster is a Green Party councillor for Tressell on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
  },
  "hbc-2814": {
   "name": "Derek Lawrence",
@@ -13317,7 +13548,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2814",
   "also": [],
   "ref_raw": "2814",
-  "summary": "Derek Lawrence is a Reform UK councillor for West St Leonards on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 9 meetings and attended 6 (67%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Reform UK councillors here. They sent apologies for 3 meetings. They sit on 1 committee or body."
+  "summary": "Derek Lawrence is a Reform UK councillor for West St Leonards on Hastings Borough Council, a councillor since May 2026. In the last 12 months they were expected at 9 meetings and attended 6 (67%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Reform UK councillors here. They sent apologies for 3 meetings. They sit on 1 committee or body."
  },
  "hbc-142": {
   "name": "Trevor Webb",
@@ -13392,6 +13623,12 @@
     "time": "6.00 pm",
     "committee": "Audit Committee",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=158&MId=5844"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
@@ -13832,7 +14069,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=142",
   "also": [],
   "ref_raw": "142",
-  "summary": "Trevor Webb is a Labour councillor for West St Leonards on Hastings Borough Council. In the last 12 months they were expected at 19 meetings and attended 15 (79%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Labour councillors here. They sent apologies for 3 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Trevor Webb is a Labour councillor for West St Leonards on Hastings Borough Council. In the last 12 months they were expected at 19 meetings and attended 15 (79%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Labour councillors here. They sent apologies for 3 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings."
  },
  "hbc-2815": {
   "name": "Doreena Ross",
@@ -13845,7 +14082,7 @@
   "since": "2026-05-11",
   "email": "Cllr.Doreena.Ross@hastings.gov.uk",
   "url": "/representatives/hastings-borough/doreena-ross/",
-  "attendance_text": "11 of 13 meetings (85%)",
+  "attendance_text": "12 of 14 meetings (86%)",
   "committees": [
    {
     "id": "168",
@@ -13891,8 +14128,8 @@
    }
   ],
   "tally": {
-   "expected": 13,
-   "present": 11,
+   "expected": 14,
+   "present": 12,
    "apologies": 2,
    "absent": 0,
    "attended": 1,
@@ -13900,16 +14137,39 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 85,
+  "rate": 86,
   "upcoming": [
    {
     "day": "2026-12-09",
     "time": "6.00 pm",
     "committee": "Full Council",
     "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837"
+   },
+   {
+    "day": "2026-12-21",
+    "time": "3.00 pm",
+    "committee": "Licensing Sub Committee",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=164&MId=5948"
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-23",
     "items": [
@@ -14209,7 +14469,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2815",
   "also": [],
   "ref_raw": "2815",
-  "summary": "Doreena Ross is a Reform UK councillor for Wishing Tree on Hastings Borough Council, a councillor since May 2026. Their posts: Reform Group Leader. In the last 12 months they were expected at 13 meetings and attended 11 (85%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
+  "summary": "Doreena Ross is a Reform UK councillor for Wishing Tree on Hastings Borough Council, a councillor since May 2026. Their posts: Reform Group Leader. In the last 12 months they were expected at 14 meetings and attended 12 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Reform UK councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 7 committees and bodies."
  },
  "hbc-2320": {
   "name": "Helen Kay",
@@ -14222,7 +14482,7 @@
   "since": null,
   "email": "cllr.helen.kay@hastings.gov.uk",
   "url": "/representatives/hastings-borough/helen-kay/",
-  "attendance_text": "8 of 9 meetings (89%)",
+  "attendance_text": "9 of 10 meetings (90%)",
   "committees": [
    {
     "id": "173",
@@ -14244,8 +14504,8 @@
    }
   ],
   "tally": {
-   "expected": 9,
-   "present": 8,
+   "expected": 10,
+   "present": 9,
    "apologies": 1,
    "absent": 0,
    "attended": 1,
@@ -14253,7 +14513,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 89,
+  "rate": 90,
   "upcoming": [
    {
     "day": "2026-12-09",
@@ -14263,6 +14523,23 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-02",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Chair",
+      "committee": "Overview and Scrutiny Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+      "business": [
+       "Overview and Scrutiny Work Programme",
+       "Update on Twinning and International Friendship Scrutiny Review"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-11-09",
     "items": [
@@ -14475,6 +14752,6 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2320",
   "also": [],
   "ref_raw": "2320",
-  "summary": "Helen Kay is a Labour councillor for Wishing Tree on Hastings Borough Council. Their posts: Anti-Poverty Champion, Labour Group Leader. In the last 12 months they were expected at 9 meetings and attended 8 (89%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Overview and Scrutiny Committee."
+  "summary": "Helen Kay is a Labour councillor for Wishing Tree on Hastings Borough Council. Their posts: Anti-Poverty Champion, Labour Group Leader. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Overview and Scrutiny Committee."
  }
 }
