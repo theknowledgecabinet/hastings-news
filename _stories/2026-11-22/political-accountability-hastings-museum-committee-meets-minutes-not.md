@@ -69,9 +69,9 @@ related:
 - url: /2026/11/05/hastings-draft-local-plan-convent-site-open-for-comment-until-12/
   title: 'Hastings Draft Local Plan: Convent site open for comment until 12 November'
   day: '2026-11-05'
-- url: /2026/11/03/free-parking-at-hastings-council-car-parks-in-december/
-  title: Free parking at Hastings council car parks in December
-  day: '2026-11-03'
+- url: /2026/12/03/hastings-museum-association-marks-137-years-with-december-meeting/
+  title: Hastings Museum Association marks 137 years with December meeting
+  day: '2026-12-03'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/hastings-borough/

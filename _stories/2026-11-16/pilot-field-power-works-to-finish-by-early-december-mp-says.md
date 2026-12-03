@@ -57,15 +57,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/
+  title: A21 Whydown Hill roadworks cause delays and overnight closures
+  day: '2026-12-03'
 - url: /2026/11/21/hastings-water-supply-under-pressure-as-reservoir-stands-at-41-per/
   title: Hastings water supply under pressure as reservoir stands at 41 per cent
   day: '2026-11-21'
 - url: /2026/11/04/work-begins-on-27-luxury-flats-development-in-st-leonards/
   title: Work begins on 27 'luxury flats' development in St Leonards
   day: '2026-11-04'
-- url: /2026/11/26/line-side-fault-causes-incorrect-train-delays-on-hastings-ashford/
-  title: Line-side fault causes incorrect train delays on Hastings-Ashford route
-  day: '2026-11-26'
 ---
 {% raw %}
 UK Power Networks has been working on an underground electrical main in the Pilot Field area of Hastings, and the works have caused a number of power cuts and noisy temporary generators in the neighbourhood in recent months.

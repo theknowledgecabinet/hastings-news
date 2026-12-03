@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/traffic.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:41:50 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 12:43:24 +0000</lastBuildDate>
+  <item>
+    <title>A21 Whydown Hill roadworks cause delays and overnight closures</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/</link>
+    <guid isPermaLink="false">story-337</guid>
+    <pubDate>Thu, 03 Dec 2026 12:43:24 +0000</pubDate>
+    <category>Traffic &amp; roadworks</category>
+    <description>Motorists on the A21 near Hastings are facing delays due to temporary traffic lights and overnight carriageway closures. Southern Water is carrying out water main repair and maintenance works on Whydown Hill, between Bluemans Lane and New England Lane. The AA reported queueing traffic in both directions at Kent Street during the morning rush hour on Thursday, December 3.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/337/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Queensway blocked both ways after head-on collision</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/01/queensway-blocked-both-ways-after-head-on-collision/</link>

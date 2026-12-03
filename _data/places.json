@@ -3,14 +3,14 @@
   "name": "Hastings",
   "slug": "hastings",
   "url": "/place/hastings/",
-  "count": 205,
+  "count": 211,
   "own": true
  },
  {
   "name": "St Leonards",
   "slug": "st-leonards",
   "url": "/place/st-leonards/",
-  "count": 60,
+  "count": 64,
   "own": true
  },
  {
@@ -45,7 +45,7 @@
   "name": "East Sussex",
   "slug": "east-sussex",
   "url": "/place/east-sussex/",
-  "count": 47,
+  "count": 49,
   "own": true
  }
 ]

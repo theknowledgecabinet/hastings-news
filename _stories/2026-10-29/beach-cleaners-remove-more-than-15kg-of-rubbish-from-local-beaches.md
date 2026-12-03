@@ -65,9 +65,9 @@ related:
 - url: /2026/11/11/hastings-mp-marks-one-year-anniversary-of-the-beach-beads-pollution/
   title: Hastings MP marks one-year anniversary of the beach 'beads' pollution incident
   day: '2026-11-11'
-- url: /2026/10/27/appeal-for-information-after-quad-bikes-stolen-from-nurdle-charity/
-  title: Appeal for information after quad bikes stolen from Nurdle charity
-  day: '2026-10-27'
+- url: /2026/12/03/hastings-recycling-rate-hits-lowest-since-2015/
+  title: Hastings recycling rate hits lowest since 2015
+  day: '2026-12-03'
 ---
 {% raw %}
 The Strandliners ecology group has collected more than 15 kilogrammes of plastic and rubbish from beaches at Hastings, Bexhill and Pett Level this year.

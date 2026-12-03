@@ -25,20 +25,20 @@
   "label": "Community & people",
   "colour": "#c0742a",
   "url": "/section/community/",
-  "count": 160
+  "count": 165
  },
  {
   "key": "business",
   "label": "Business",
   "colour": "#2e7d4f",
   "url": "/section/business/",
-  "count": 24
+  "count": 25
  },
  {
   "key": "traffic",
   "label": "Traffic & roadworks",
   "colour": "#9a7b12",
   "url": "/section/traffic/",
-  "count": 10
+  "count": 11
  }
 ]

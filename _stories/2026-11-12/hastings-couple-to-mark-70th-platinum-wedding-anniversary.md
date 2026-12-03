@@ -63,9 +63,9 @@ related:
 - url: /2026/11/27/hastings-pub-wins-platinum-grading-in-loo-of-the-year-awards/
   title: Hastings pub wins platinum grading in Loo of the Year Awards
   day: '2026-11-27'
-- url: /2026/11/23/hastings-rowing-club-names-new-chair-and-celebrates-2026-awards/
-  title: Hastings Rowing Club names new chair and celebrates 2026 awards
-  day: '2026-11-23'
+- url: /2026/12/03/hastings-museum-association-marks-137-years-with-december-meeting/
+  title: Hastings Museum Association marks 137 years with December meeting
+  day: '2026-12-03'
 ---
 {% raw %}
 A Hastings couple is to celebrate its 70th, or Platinum, wedding anniversary next month.

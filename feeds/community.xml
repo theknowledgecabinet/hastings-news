@@ -6,7 +6,61 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 07:09:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 12:42:01 +0000</lastBuildDate>
+  <item>
+    <title>Seaview showcases High Banks progress</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/seaview-showcases-high-banks-progress/</link>
+    <guid isPermaLink="false">story-335</guid>
+    <pubDate>Thu, 03 Dec 2026 12:42:01 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>The Seaview Project hosted an open day on 25 November to showcase progress on converting a house on Gresham Way, St Leonards, into a home for vulnerable people experiencing homelessness.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/335/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Hastings Museum Association marks 137 years with December meeting</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/hastings-museum-association-marks-137-years-with-december-meeting/</link>
+    <guid isPermaLink="false">story-334</guid>
+    <pubDate>Thu, 03 Dec 2026 12:41:57 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>The Hastings &amp; St Leonards’ Museum Association is holding its annual general meeting on Sunday 6 December to mark 137 years of activity. Established in October 1889 by sixteen men and one woman, the group was created to support a museum founded by former MP Thomas Brassey.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/334/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
+  <item>
+    <title>Hastings mourns two rough sleepers as funding arrives</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/hastings-mourns-two-rough-sleepers-as-funding-arrives/</link>
+    <guid isPermaLink="false">story-333</guid>
+    <pubDate>Thu, 03 Dec 2026 12:41:54 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Two well-known rough sleepers in Hastings and St Leonards have died this autumn, according to the Hastings Independent Press. Steve, known locally as Smiler, was a familiar face in the town. The newspaper reports that he had been held for 26 years as a victim of modern slavery, and his testimony helped jail the perpetrators. He is due to be cremated on 4 December.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/333/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Warming up The Homeless sees demand rise 25-30% yearly</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/warming-up-the-homeless-sees-demand-rise-25-30-yearly/</link>
+    <guid isPermaLink="false">story-332</guid>
+    <pubDate>Thu, 03 Dec 2026 12:40:21 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Warming up The Homeless (WuTH) reports that demand for its services is growing by 25 to 30 per cent each year. The charity, set up ten years ago, runs a night shelter and day centre from Gizmo House on Priory Street in Hastings. It also operates a distribution centre in Bexhill that cooks hot meals for over 1,000 people weekly.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/332/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Hastings recycling rate hits lowest since 2015</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/hastings-recycling-rate-hits-lowest-since-2015/</link>
+    <guid isPermaLink="false">story-331</guid>
+    <pubDate>Thu, 03 Dec 2026 12:39:22 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Hastings Borough Council’s recycling rate has fallen to its lowest level since 2015, according to government statistics. In 2025, the borough recycled 29.5% of its household waste, down from 32.2% two years prior. This figure sits well below the national average of 41.5%.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/331/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Residents picket General Dynamics over weapons role</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/residents-picket-general-dynamics-over-weapons-role/</link>
@@ -482,61 +536,6 @@
     <category>Community &amp; people</category>
     <description>A local Christmas comedy tradition is back in Hastings for its ninth year. Penny Pincher’s Christmas Carol, performed by local theatre duo Kate Tym and John Knowles, returns to the White Rock Hotel this December.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/267/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Bexhill unit gets first portable ultrasound in trust</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/bexhill-unit-gets-first-portable-ultrasound-in-trust/</link>
-    <guid isPermaLink="false">story-266</guid>
-    <pubDate>Mon, 23 Nov 2026 18:39:38 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The Bexhill Irvine Unit has received the trust’s first SonoSite MT Ultrasound System. East Sussex Healthcare NHS Trust says the new equipment supports specialist rehabilitation and injection services for patients with complex needs.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/266/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Council leader joins Active Hastings for 20th anniversary</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/council-leader-joins-active-hastings-for-20th-anniversary/</link>
-    <guid isPermaLink="false">story-265</guid>
-    <pubDate>Mon, 23 Nov 2026 12:40:03 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Councillor Glenn Haffenden, leader of Hastings Borough Council, is visiting Active Hastings sessions to mark the organisation&#x27;s 20th anniversary. The council leader, who is also the lead councillor for sport and leisure, will meet participants at various venues across the town to hear about the impact of the activities on their health and wellbeing.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/265/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Bohemia Christmas: Free evening of shopping, music and crafts in St Leonards</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/bohemia-christmas-free-evening-of-shopping-music-and-crafts-in-st/</link>
-    <guid isPermaLink="false">story-264</guid>
-    <pubDate>Mon, 23 Nov 2026 12:39:26 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A free community celebration is set for the Bohemia area of St Leonards on Thursday 3 December. From 4pm to 7pm, residents can enjoy late-night shopping, live music, Santa, and drop-in craft workshops.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/264/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Jud Charlton performs one-man Christmas Carol in St Leonards</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/jud-charlton-performs-one-man-christmas-carol-in-st-leonards/</link>
-    <guid isPermaLink="false">story-263</guid>
-    <pubDate>Mon, 23 Nov 2026 07:11:31 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Actor Jud Charlton is set to perform a one-man adaptation of Charles Dickens’s A Christmas Carol at the Old Church in St Leonards. The production runs from 8 to 17 December, with two shows daily: a matinee for local schools and an evening performance for families.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/263/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings Arts Forum opens Made for Giving popup shop</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/hastings-arts-forum-opens-made-for-giving-popup-shop/</link>
-    <guid isPermaLink="false">story-261</guid>
-    <pubDate>Mon, 23 Nov 2026 07:07:44 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A popup shop called Made for Giving opens at the Hastings Arts Forum in Marine Court on Wednesday 25 November. The exhibition features original gifts from 20 local artists, makers, and designers, including paintings, ceramics, textiles, and jewellery.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/261/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

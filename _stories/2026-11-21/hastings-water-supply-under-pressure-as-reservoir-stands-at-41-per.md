@@ -62,9 +62,9 @@ related:
 - url: /2026/11/18/hastings-asking-rents-up-to-23-above-ons-average-housing-data-shows/
   title: Hastings asking rents up to 23% above ONS average, housing data shows
   day: '2026-11-18'
-- url: /2026/10/28/residents-call-for-action-over-former-hastings-public-toilets-site/
-  title: Residents call for action over former Hastings public toilets site
-  day: '2026-10-28'
+- url: /2026/12/03/hastings-recycling-rate-hits-lowest-since-2015/
+  title: Hastings recycling rate hits lowest since 2015
+  day: '2026-12-03'
 ---
 {% raw %}
 Hastings households are being told the area's water supply is running well below normal levels, and that winter rain is now needed to top up reservoirs, rivers and groundwater.

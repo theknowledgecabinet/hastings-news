@@ -58,9 +58,9 @@ related:
 - url: /2026/10/23/police-secure-closure-order-for-hastings-property/
   title: Police secure closure order for Hastings property
   day: '2026-10-23'
-- url: /2026/11/16/pilot-field-power-works-to-finish-by-early-december-mp-says/
-  title: Pilot Field power works to finish by early December, MP says
-  day: '2026-11-16'
+- url: /2026/12/03/hastings-residents-report-two-week-postal-delays/
+  title: Hastings residents report two-week postal delays
+  day: '2026-12-03'
 ---
 {% raw %}
 Two water supply works serving the Hastings area shut down over the weekend after the storms knocked out local power, though taps kept running.

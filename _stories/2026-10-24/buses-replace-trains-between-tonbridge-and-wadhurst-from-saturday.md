@@ -60,15 +60,15 @@ image:
   default: false
 checked: '2026-10-26T18:36:00+00:00'
 related:
+- url: /2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/
+  title: A21 Whydown Hill roadworks cause delays and overnight closures
+  day: '2026-12-03'
 - url: /2026/11/11/southern-services-delayed-between-eastbourne-and-hastings-after/
   title: Southern services delayed between Eastbourne and Hastings after trespassers
   day: '2026-11-11'
 - url: /2026/11/26/line-side-fault-causes-incorrect-train-delays-on-hastings-ashford/
   title: Line-side fault causes incorrect train delays on Hastings-Ashford route
   day: '2026-11-26'
-- url: /2026/10/26/storm-power-cuts-threatened-water-supply-to-the-hastings-area/
-  title: Storm power cuts threatened water supply to the Hastings area
-  day: '2026-10-26'
 ---
 {% raw %}
 No trains will run between Tonbridge and Wadhurst from Saturday 24 October until Sunday 1 November, as Network Rail carries out major work on the Hastings line. Rail replacement buses will operate throughout, and the closure extends to Battle on the final day.

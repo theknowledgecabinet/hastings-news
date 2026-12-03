@@ -64,9 +64,9 @@ related:
 - url: /2026/10/23/police-secure-closure-order-for-hastings-property/
   title: Police secure closure order for Hastings property
   day: '2026-10-23'
-- url: /2026/11/21/hastings-water-supply-under-pressure-as-reservoir-stands-at-41-per/
-  title: Hastings water supply under pressure as reservoir stands at 41 per cent
-  day: '2026-11-21'
+- url: /2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/
+  title: A21 Whydown Hill roadworks cause delays and overnight closures
+  day: '2026-12-03'
 ---
 {% raw %}
 The West Hill Lift has been closed for essential surveys and repairs, according to the Hastings Independent Press.

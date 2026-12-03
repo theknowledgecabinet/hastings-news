@@ -64,9 +64,9 @@ related:
 - url: /2026/11/14/trains-between-bexhill-and-eastbourne-cut-short-by-signalling-fault/
   title: Trains between Bexhill and Eastbourne cut short by signalling fault
   day: '2026-11-14'
-- url: /2026/10/24/buses-replace-trains-between-tonbridge-and-wadhurst-from-saturday/
-  title: Buses replace trains between Tonbridge and Wadhurst from Saturday
-  day: '2026-10-24'
+- url: /2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/
+  title: A21 Whydown Hill roadworks cause delays and overnight closures
+  day: '2026-12-03'
 ---
 {% raw %}
 Trains between Hastings and Ashford International are showing as delayed on journey planners this morning, Wednesday 25 November, due to a line-side equipment fault.

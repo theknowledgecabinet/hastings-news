@@ -55,15 +55,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/
+  title: A21 Whydown Hill roadworks cause delays and overnight closures
+  day: '2026-12-03'
 - url: /2026/11/18/a259-little-common-road-bexhill-blocked-after-multi-vehicle-collision/
   title: A259 Little Common Road, Bexhill, blocked after multi-vehicle collision
   day: '2026-11-18'
 - url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
   title: Vehicle seized in Whitefriars Road after drug reports
   day: '2026-11-28'
-- url: /2026/11/29/driver-75-reported-after-police-stop-on-bexhill-road/
-  title: Driver, 75, reported after police stop on Bexhill Road
-  day: '2026-11-29'
 ---
 {% raw %}
 Queensway is blocked in both directions following a head-on collision between two cars. The incident is located just outside Hastings. The Argus reported the road is currently closed, causing queuing traffic.

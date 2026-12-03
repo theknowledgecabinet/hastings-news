@@ -62,9 +62,9 @@ related:
 - url: /2026/11/26/line-side-fault-causes-incorrect-train-delays-on-hastings-ashford/
   title: Line-side fault causes incorrect train delays on Hastings-Ashford route
   day: '2026-11-26'
-- url: /2026/10/24/buses-replace-trains-between-tonbridge-and-wadhurst-from-saturday/
-  title: Buses replace trains between Tonbridge and Wadhurst from Saturday
-  day: '2026-10-24'
+- url: /2026/12/03/hastings-residents-report-two-week-postal-delays/
+  title: Hastings residents report two-week postal delays
+  day: '2026-12-03'
 ---
 {% raw %}
 Travellers between Eastbourne and Hastings faced delays on Wednesday afternoon after trespassers were found on the railway.

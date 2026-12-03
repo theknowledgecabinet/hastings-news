@@ -57,6 +57,10 @@ image:
   page: ''
   default: false
 checked: '2026-10-28T19:04:32+00:00'
+related:
+- url: /2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/
+  title: A21 Whydown Hill roadworks cause delays and overnight closures
+  day: '2026-12-03'
 ---
 {% raw %}
 The A2690 Combe Valley Way will close to traffic between 8pm and 6am on Wednesday 18 November and Thursday 19 November, ending at 6am on Friday 20 November, East Sussex Highways has said.
