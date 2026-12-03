@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 02 Dec 2026 18:44:43 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:09:54 +0000</lastBuildDate>
+  <item>
+    <title>Residents picket General Dynamics over weapons role</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/residents-picket-general-dynamics-over-weapons-role/</link>
+    <guid isPermaLink="false">story-330</guid>
+    <pubDate>Thu, 03 Dec 2026 07:09:54 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Local residents gathered outside General Dynamics on the Castleham Industrial Estate on 27 November to protest the company&#x27;s role in the conflict in Gaza. The demonstration was organised by the Hastings and District Palestine Solidarity Campaign, with support from Hastings Jews for Justice.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/330/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Sir Michael Caine dies aged 93</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/02/sir-michael-caine-dies-aged-93/</link>
@@ -526,17 +537,6 @@
     <category>Community &amp; people</category>
     <description>A popup shop called Made for Giving opens at the Hastings Arts Forum in Marine Court on Wednesday 25 November. The exhibition features original gifts from 20 local artists, makers, and designers, including paintings, ceramics, textiles, and jewellery.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/261/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Marianne North Centre hosts Victorian orchid talk in Hastings</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/marianne-north-centre-hosts-victorian-orchid-talk-in-hastings/</link>
-    <guid isPermaLink="false">story-260</guid>
-    <pubDate>Mon, 23 Nov 2026 07:07:41 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The Marianne North Centre is hosting a talk and Q&amp;A session with author Professor Sarah Bilston on Sunday 6 December.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/260/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
