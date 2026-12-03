@@ -11,7 +11,7 @@
    "contact": "https://members.parliament.uk/member/5192/contact",
    "parliament": "https://members.parliament.uk/member/5192",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "last30_text": "40 votes, 8 votes missed, 3 contributions, 5 written questions, 3 answers received"
+   "last30_text": "40 votes, 8 votes missed, 3 contributions, 4 written questions, 3 answers received"
   }
  ],
  "councils": [],
@@ -48,7 +48,7 @@
     "contact": "https://members.parliament.uk/member/5192/contact",
     "parliament": "https://members.parliament.uk/member/5192",
     "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-    "last30_text": "40 votes, 8 votes missed, 3 contributions, 5 written questions, 3 answers received"
+    "last30_text": "40 votes, 8 votes missed, 3 contributions, 4 written questions, 3 answers received"
    },
    "sections": [
     {
@@ -577,7 +577,7 @@
          "since": "2025-11-20",
          "email": "cllr.aidan.fisher@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/aidan-fisher/",
-         "attendance_text": "13 of 16 meetings (81%)"
+         "attendance_text": "13 of 15 meetings (87%)"
         }
        ]
       },
@@ -685,7 +685,7 @@
          "since": "2021-05-06",
          "email": "cllr.julia.hilton@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/julia-hilton/",
-         "attendance_text": "8 of 13 meetings (62%)"
+         "attendance_text": "8 of 12 meetings (67%)"
         }
        ]
       },
@@ -736,7 +736,7 @@
          "since": "2025-11-20",
          "email": "cllr.aidan.fisher@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/aidan-fisher/",
-         "attendance_text": "13 of 16 meetings (81%)"
+         "attendance_text": "13 of 15 meetings (87%)"
         }
        ]
       },
@@ -844,7 +844,7 @@
          "since": "2021-05-06",
          "email": "cllr.julia.hilton@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/julia-hilton/",
-         "attendance_text": "8 of 13 meetings (62%)"
+         "attendance_text": "8 of 12 meetings (67%)"
         }
        ]
       },
