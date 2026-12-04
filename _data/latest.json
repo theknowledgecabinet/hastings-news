@@ -9,7 +9,7 @@
    "code": 51,
    "words": "light drizzle",
    "icon": "🌦️",
-   "high": 12,
+   "high": 11,
    "low": 10,
    "rain_chance": 8,
    "rain_mm": 0.1,
@@ -18,7 +18,7 @@
    "direction": "south-easterly",
    "sunrise": "07:42",
    "sunset": "15:53",
-   "summary": "Light drizzle possible (8% chance). A high of 12°C and a low of 10°C, light winds from the south-east. Sunrise 07:42, sunset 15:53.",
+   "summary": "Light drizzle possible (8% chance). A high of 11°C and a low of 10°C, light winds from the south-east. Sunrise 07:42, sunset 15:53.",
    "label": "Today",
    "weekday": "Fri 4 Dec",
    "long": "Friday 4 December"
@@ -131,10 +131,10 @@
   "length": "12 min"
  },
  "video": {
-  "id": "2jo2IdzWOjM",
-  "day": "2026-12-03",
-  "title": "Hastings Daily evening briefing, Thursday 3 December",
-  "thumb": "/assets/video/2026-12-03.jpg"
+  "id": "jGTCKMaSH-w",
+  "day": "2026-12-04",
+  "title": "Hastings Daily evening briefing, Friday 4 December",
+  "thumb": "/assets/video/2026-12-04.jpg"
  },
  "otd": {
   "day": "2026-11-26",

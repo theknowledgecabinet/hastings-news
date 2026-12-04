@@ -2205,7 +2205,7 @@
   "since": "2021-05-06",
   "email": "cllr.julia.hilton@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/julia-hilton/",
-  "attendance_text": "8 of 12 meetings (67%)",
+  "attendance_text": "9 of 13 meetings (69%)",
   "committees": [
    {
     "id": "150",
@@ -2227,8 +2227,8 @@
    }
   ],
   "tally": {
-   "expected": 12,
-   "present": 8,
+   "expected": 13,
+   "present": 9,
    "apologies": 4,
    "absent": 0,
    "attended": 11,
@@ -2236,9 +2236,26 @@
    "declarations": 0,
    "votes": 3
   },
-  "rate": 67,
+  "rate": 69,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-03",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Vice Chair",
+      "committee": "SBSA - Overview and Scrutiny Committee",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=658&MId=7198",
+      "business": [
+       "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+       "Progress on final Prosperity Strategy products"
+      ],
+      "decided": []
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -2789,7 +2806,7 @@
    }
   ],
   "ref_raw": "2302",
-  "summary": "Julia Hilton is a Green Party councillor for Hastings - Old Hastings and Tressell on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Green Party Group and Chair of Place Scrutiny Committee. In the last 12 months they were expected at 12 meetings and attended 8 (67%). The comparable figure is 83% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 4 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Place Scrutiny Committee. They took part in 3 named votes, voting the same way as most of their party group in 3."
+  "summary": "Julia Hilton is a Green Party councillor for Hastings - Old Hastings and Tressell on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Green Party Group and Chair of Place Scrutiny Committee. In the last 12 months they were expected at 13 meetings and attended 9 (69%). The comparable figure is 83% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 4 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Place Scrutiny Committee. They took part in 3 named votes, voting the same way as most of their party group in 3."
  },
  "escc-5316": {
   "name": "Shaun Dowling",
