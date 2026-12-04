@@ -6,7 +6,17 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:42:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:34:56 +0000</lastBuildDate>
+  <item>
+    <title>Hastings cleaning firm donates essentials to Surviving the Streets</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/hastings-cleaning-firm-donates-essentials-to-surviving-the-streets/</link>
+    <guid isPermaLink="false">story-338</guid>
+    <pubDate>Fri, 04 Dec 2026 08:34:56 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Hastings-based specialist cleaning company DC Group has donated essential items to the local charity Surviving the Streets. The charity’s food bank was running low on supplies, prompting the donation.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/abstract/story-338/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
   <item>
     <title>Seaview showcases High Banks progress</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/seaview-showcases-high-banks-progress/</link>
@@ -525,17 +535,6 @@
     <category>Community &amp; people</category>
     <description>Hastings Rowing Club has marked the end of a successful year at its annual general meeting and awards night. The event brought together members to recognise the contributions of rowers, coaches, and volunteers throughout 2026.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/268/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Penny Pincher&#x27;s Christmas Carol returns to White Rock Hotel</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/penny-pincher-s-christmas-carol-returns-to-white-rock-hotel/</link>
-    <guid isPermaLink="false">story-267</guid>
-    <pubDate>Mon, 23 Nov 2026 18:41:20 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A local Christmas comedy tradition is back in Hastings for its ninth year. Penny Pincher’s Christmas Carol, performed by local theatre duo Kate Tym and John Knowles, returns to the White Rock Hotel this December.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/267/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

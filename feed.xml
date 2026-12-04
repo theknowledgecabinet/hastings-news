@@ -6,7 +6,17 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:43:24 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:34:56 +0000</lastBuildDate>
+  <item>
+    <title>Hastings cleaning firm donates essentials to Surviving the Streets</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/hastings-cleaning-firm-donates-essentials-to-surviving-the-streets/</link>
+    <guid isPermaLink="false">story-338</guid>
+    <pubDate>Fri, 04 Dec 2026 08:34:56 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Hastings-based specialist cleaning company DC Group has donated essential items to the local charity Surviving the Streets. The charity’s food bank was running low on supplies, prompting the donation.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/abstract/story-338/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
   <item>
     <title>A21 Whydown Hill roadworks cause delays and overnight closures</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/</link>
@@ -844,17 +854,6 @@
     <category>Community &amp; people</category>
     <description>A local Christmas comedy tradition is back in Hastings for its ninth year. Penny Pincher’s Christmas Carol, performed by local theatre duo Kate Tym and John Knowles, returns to the White Rock Hotel this December.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/267/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Bexhill unit gets first portable ultrasound in trust</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/23/bexhill-unit-gets-first-portable-ultrasound-in-trust/</link>
-    <guid isPermaLink="false">story-266</guid>
-    <pubDate>Mon, 23 Nov 2026 18:39:38 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The Bexhill Irvine Unit has received the trust’s first SonoSite MT Ultrasound System. East Sussex Healthcare NHS Trust says the new equipment supports specialist rehabilitation and injection services for patients with complex needs.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/266/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

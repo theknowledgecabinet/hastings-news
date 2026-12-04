@@ -64,15 +64,15 @@ image:
   default: false
 checked: '2026-11-24T12:38:47+00:00'
 related:
+- url: /2026/12/04/hastings-cleaning-firm-donates-essentials-to-surviving-the-streets/
+  title: Hastings cleaning firm donates essentials to Surviving the Streets
+  day: '2026-12-04'
 - url: /2026/11/21/county-council-protects-payments-to-ukrainian-family-hosts/
   title: County council protects payments to Ukrainian family hosts
   day: '2026-11-21'
 - url: /2026/10/29/hastings-butcher-releases-calendar-of-12-butchers-for-mental-health-uk/
   title: Hastings butcher releases calendar of 12 butchers for Mental Health UK
   day: '2026-10-29'
-- url: /2026/11/21/hastings-water-supply-under-pressure-as-reservoir-stands-at-41-per/
-  title: Hastings water supply under pressure as reservoir stands at 41 per cent
-  day: '2026-11-21'
 ---
 {% raw %}
 Hastings charity Surviving Christmas has reduced the number of festive food hampers it distributes this year, citing the impact of rising costs.
