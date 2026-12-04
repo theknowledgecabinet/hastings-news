@@ -6,7 +6,29 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/business.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:43:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:40:24 +0000</lastBuildDate>
+  <item>
+    <title>Hastings Poundland cuts hours, stops refunds amid administration</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/hastings-poundland-cuts-hours-stops-refunds-amid-administration/</link>
+    <guid isPermaLink="false">story-348</guid>
+    <pubDate>Fri, 04 Dec 2026 18:40:24 +0000</pubDate>
+    <category>Business</category>
+    <description>The Poundland store in Priory Meadow, Hastings, is still trading but has reduced its opening hours and stopped offering refunds for items bought after 26 November. A notice in the window confirms the change from the previous 28-day returns policy, though the store will still accept exchanges.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/348/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Lightning Fibre expands to 1,900 Hastings and St Leonards properties</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/lightning-fibre-expands-to-1-900-hastings-and-st-leonards-properties/</link>
+    <guid isPermaLink="false">story-345</guid>
+    <pubDate>Fri, 04 Dec 2026 18:37:20 +0000</pubDate>
+    <category>Business</category>
+    <description>Lightning Fibre has announced that almost 2,000 additional homes and businesses in Hastings and St Leonards can now access full fibre broadband. The East Sussex-based provider stated that around 2,500 more properties across East Sussex and Kent are ready to connect, with 1,900 of these located in the two towns.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/345/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Hastings residents report two-week postal delays</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/hastings-residents-report-two-week-postal-delays/</link>

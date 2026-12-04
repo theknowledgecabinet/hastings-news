@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "35 votes, 8 votes missed, 3 contributions, 4 written questions, 3 answers received",
+  "last30_text": "35 votes, 8 votes missed, 3 contributions, 4 written questions, 4 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,18 +75,43 @@
     ]
    }
   ],
-  "checked": "2026-12-04T17:58:42+00:00",
+  "checked": "2026-12-04T18:38:53+00:00",
   "last30": {
    "vote": 35,
    "speech": 3,
    "question": 4,
-   "answer": 3,
+   "answer": 4,
    "edm": 0,
    "interest": 0,
    "missed": 8,
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-04",
+    "items": [
+     {
+      "kind": "answer",
+      "title": "Answer from Restoration and Renewal Client Board",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48414",
+      "line": "Answer from Restoration and Renewal Client Board to their question \"To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consid\": \"The House of Commons nursery is currently based in 1 Parliament Street and is therefore not within the scope of the Restoration and Renewal (R&R) Programme, which is responsible for the long-term restoration of the Palac\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "The House of Commons nursery is currently based in 1 Parliament Street and is therefore not within the scope of the Restoration and Renewal (R&R) Programme, which is responsible for the long-term restoration of the Palace of Westminster.The Commons Bu...",
+      "question": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     }
+    ]
+   },
    {
     "day": "2026-12-03",
     "items": [

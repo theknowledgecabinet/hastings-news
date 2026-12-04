@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/traffic.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:43:24 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:38:56 +0000</lastBuildDate>
+  <item>
+    <title>A21 near Hastings reopens after two-lorry collision</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/a21-near-hastings-reopens-after-two-lorry-collision/</link>
+    <guid isPermaLink="false">story-347</guid>
+    <pubDate>Fri, 04 Dec 2026 18:38:56 +0000</pubDate>
+    <category>Traffic &amp; roadworks</category>
+    <description>The A21 near Hastings has reopened in both directions following a major recovery operation after a collision involving two lorries on Friday, December 4.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/347/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>A21 Whydown Hill roadworks cause delays and overnight closures</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/03/a21-whydown-hill-roadworks-cause-delays-and-overnight-closures/</link>

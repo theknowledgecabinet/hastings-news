@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 04 Dec 2026 12:41:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:40:27 +0000</lastBuildDate>
+  <item>
+    <title>St Michael&#x27;s Hospice seeks new gardens for 2027 Open Gardens</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/st-michael-s-hospice-seeks-new-gardens-for-2027-open-gardens/</link>
+    <guid isPermaLink="false">story-349</guid>
+    <pubDate>Fri, 04 Dec 2026 18:40:27 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>St Michael&#x27;s Hospice is recruiting new gardens across Hastings and Rother to join its Open Gardens programme in 2027. The initiative aims to raise vital funds for local hospice care while allowing residents to share their outdoor spaces with visitors.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/349/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Mulberry Academy St Leonards to hold first winter fayre</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/mulberry-academy-st-leonards-to-hold-first-winter-fayre/</link>
@@ -527,17 +538,6 @@
     <category>Community &amp; people</category>
     <description>East Sussex Libraries are holding a series of workshops and events about grief throughout December. The programme includes sessions in Hastings, Bexhill, Battle, Rye, and Newhaven, designed for those dealing with personal loss or interested in learning more about bereavement.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/275/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Christmas Sussex Belle steam train arrives in Hastings tomorrow</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/24/christmas-sussex-belle-steam-train-arrives-in-hastings-tomorrow/</link>
-    <guid isPermaLink="false">story-273</guid>
-    <pubDate>Tue, 24 Nov 2026 18:43:50 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The Christmas Sussex Belle, a historic steam train operated by The Railway Touring Company, is due to visit Hastings tomorrow, November 25. The train will arrive at Hastings station at 3:53pm, hauled by a diesel locomotive from Eastbourne.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/273/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

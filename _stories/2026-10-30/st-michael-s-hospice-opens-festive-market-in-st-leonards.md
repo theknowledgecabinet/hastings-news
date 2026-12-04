@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-10-30T13:07:59+00:00'
 related:
+- url: /2026/12/04/st-michael-s-hospice-seeks-new-gardens-for-2027-open-gardens/
+  title: St Michael's Hospice seeks new gardens for 2027 Open Gardens
+  day: '2026-12-04'
 - url: /2026/11/03/former-st-leonards-church-becomes-community-hub-with-weekly-market/
   title: Former St Leonards church becomes community hub with weekly market
   day: '2026-11-03'
 - url: /2026/12/04/mulberry-academy-st-leonards-to-hold-first-winter-fayre/
   title: Mulberry Academy St Leonards to hold first winter fayre
   day: '2026-12-04'
-- url: /2026/11/23/bohemia-christmas-free-evening-of-shopping-music-and-crafts-in-st/
-  title: 'Bohemia Christmas: Free evening of shopping, music and crafts in St Leonards'
-  day: '2026-11-23'
 ---
 {% raw %}
 St Michael's Hospice is holding a two-day Festive Market at its Upper Maze Hill site in St Leonards on Saturday, November 14, and Sunday, November 15.

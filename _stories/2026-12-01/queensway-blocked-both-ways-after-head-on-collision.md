@@ -61,9 +61,9 @@ related:
 - url: /2026/11/18/a259-little-common-road-bexhill-blocked-after-multi-vehicle-collision/
   title: A259 Little Common Road, Bexhill, blocked after multi-vehicle collision
   day: '2026-11-18'
-- url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
-  title: Vehicle seized in Whitefriars Road after drug reports
-  day: '2026-11-28'
+- url: /2026/12/04/a21-near-hastings-reopens-after-two-lorry-collision/
+  title: A21 near Hastings reopens after two-lorry collision
+  day: '2026-12-04'
 ---
 {% raw %}
 Queensway is blocked in both directions following a head-on collision between two cars. The incident is located just outside Hastings. The Argus reported the road is currently closed, causing queuing traffic.

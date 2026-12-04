@@ -56,6 +56,9 @@ related:
 - url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
   title: Vehicle seized in Whitefriars Road after drug reports
   day: '2026-11-28'
+- url: /2026/12/04/a21-near-hastings-reopens-after-two-lorry-collision/
+  title: A21 near Hastings reopens after two-lorry collision
+  day: '2026-12-04'
 ---
 {% raw %}
 Royal Navy aircraft carrier HMS Prince of Wales passed the Hastings coast on the morning of Monday 16 November, according to local photographer Marie Richardson, who captured the picture.

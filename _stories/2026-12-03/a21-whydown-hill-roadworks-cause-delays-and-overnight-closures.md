@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-12-03T12:43:25+00:00'
 related:
+- url: /2026/12/04/a21-near-hastings-reopens-after-two-lorry-collision/
+  title: A21 near Hastings reopens after two-lorry collision
+  day: '2026-12-04'
 - url: /2026/11/26/line-side-fault-causes-incorrect-train-delays-on-hastings-ashford/
   title: Line-side fault causes incorrect train delays on Hastings-Ashford route
   day: '2026-11-26'
 - url: /2026/12/01/queensway-blocked-both-ways-after-head-on-collision/
   title: Queensway blocked both ways after head-on collision
   day: '2026-12-01'
-- url: /2026/11/11/southern-services-delayed-between-eastbourne-and-hastings-after/
-  title: Southern services delayed between Eastbourne and Hastings after trespassers
-  day: '2026-11-11'
 ---
 {% raw %}
 Motorists on the A21 near Hastings are facing delays due to temporary traffic lights and overnight carriageway closures. Southern Water is carrying out water main repair and maintenance works on Whydown Hill, between Bluemans Lane and New England Lane. The AA reported queueing traffic in both directions at Kent Street during the morning rush hour on Thursday, December 3.
