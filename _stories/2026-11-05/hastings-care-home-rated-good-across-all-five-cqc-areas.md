@@ -58,12 +58,12 @@ related:
 - url: /2026/11/02/bexhill-care-home-wins-pet-friendly-care-home-award/
   title: Bexhill care home wins Pet Friendly Care Home Award
   day: '2026-11-02'
+- url: /2026/12/04/east-sussex-healthcare-trust-confirms-eastbourne-maternity-unit-rated/
+  title: East Sussex Healthcare Trust confirms Eastbourne maternity unit rated Good by CQC
+  day: '2026-12-04'
 - url: /2026/10/27/new-crossings-and-lighting-completed-around-hastings-station/
   title: New crossings and lighting completed around Hastings station
   day: '2026-10-27'
-- url: /2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/
-  title: Hastings care home residents to be re-housed after funding dispute
-  day: '2026-11-27'
 ---
 {% raw %}
 Mountside Care Home in Hastings has been rated 'Good' in all five areas assessed by the Care Quality Commission.

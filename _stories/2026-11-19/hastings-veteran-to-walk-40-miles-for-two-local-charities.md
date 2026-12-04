@@ -52,15 +52,15 @@ image:
   default: false
 checked: '2026-11-19T19:10:34+00:00'
 related:
+- url: /2026/12/04/sara-lee-trust-invites-runners-to-hastings-half-marathon/
+  title: Sara Lee Trust invites runners to Hastings Half Marathon
+  day: '2026-12-04'
 - url: /2026/11/07/hastings-runner-to-take-on-55-mile-ultramarathon-in-jeans/
   title: Hastings runner to take on 55-mile ultramarathon in jeans
   day: '2026-11-07'
 - url: /2026/11/09/hastings-brothers-set-for-nepal-peaks-for-veterans-charity/
   title: Hastings brothers set for Nepal peaks for veterans' charity
   day: '2026-11-09'
-- url: /2026/10/29/hastings-man-to-run-brighton-pier-to-hastings-pier-in-memory-of-dad/
-  title: Hastings man to run Brighton Pier to Hastings Pier in memory of dad
-  day: '2026-10-29'
 ---
 {% raw %}
 John Holland-Hobbs from Hastings will walk 40 miles in 12 hours on Saturday 28 November to raise funds for the East Sussex Veterans Hub and the Hastings and Rother Ukrainian Branch.

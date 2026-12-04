@@ -55,6 +55,10 @@ image:
   page: ''
   default: false
 checked: '2026-12-02T18:43:20+00:00'
+related:
+- url: /2026/12/04/sara-lee-trust-invites-runners-to-hastings-half-marathon/
+  title: Sara Lee Trust invites runners to Hastings Half Marathon
+  day: '2026-12-04'
 ---
 {% raw %}
 Paul Fielder has shared a tribute to his wife, Jules, as part of St Michael's Hospice's Christmas appeal. Jules, a Hastings mother who died in May aged 42, became a nationally recognised campaigner for lung cancer awareness after her diagnosis in 2021.

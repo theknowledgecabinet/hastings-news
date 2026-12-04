@@ -61,9 +61,9 @@ related:
 - url: /2026/12/02/chris-casserly-returns-to-hastings-white-rock-as-panto-dame/
   title: Chris Casserly returns to Hastings White Rock as panto dame
   day: '2026-12-02'
-- url: /2026/11/22/amuse-bouche-brings-comedy-and-writing-day-to-hastings/
-  title: Amuse Bouche brings comedy and writing day to Hastings
-  day: '2026-11-22'
+- url: /2026/12/04/russell-hicks-to-record-festive-show-at-stade-hall/
+  title: Russell Hicks to record festive show at Stade Hall
+  day: '2026-12-04'
 ---
 {% raw %}
 A local Christmas comedy tradition is back in Hastings for its ninth year. Penny Pincher’s Christmas Carol, performed by local theatre duo Kate Tym and John Knowles, returns to the White Rock Hotel this December.

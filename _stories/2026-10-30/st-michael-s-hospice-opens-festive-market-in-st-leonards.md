@@ -59,12 +59,12 @@ related:
 - url: /2026/11/03/former-st-leonards-church-becomes-community-hub-with-weekly-market/
   title: Former St Leonards church becomes community hub with weekly market
   day: '2026-11-03'
+- url: /2026/12/04/mulberry-academy-st-leonards-to-hold-first-winter-fayre/
+  title: Mulberry Academy St Leonards to hold first winter fayre
+  day: '2026-12-04'
 - url: /2026/11/23/bohemia-christmas-free-evening-of-shopping-music-and-crafts-in-st/
   title: 'Bohemia Christmas: Free evening of shopping, music and crafts in St Leonards'
   day: '2026-11-23'
-- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
-  title: Christmas crafts and market planned at Hastings Country Park
-  day: '2026-12-02'
 ---
 {% raw %}
 St Michael's Hospice is holding a two-day Festive Market at its Upper Maze Hill site in St Leonards on Saturday, November 14, and Sunday, November 15.

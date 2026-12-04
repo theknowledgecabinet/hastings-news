@@ -61,12 +61,12 @@ related:
 - url: /2026/11/21/hastings-women-take-to-seafront-to-support-lift-the-curfew-campaign/
   title: Hastings women take to seafront to support 'Lift the Curfew' campaign
   day: '2026-11-21'
+- url: /2026/12/04/sara-lee-trust-invites-runners-to-hastings-half-marathon/
+  title: Sara Lee Trust invites runners to Hastings Half Marathon
+  day: '2026-12-04'
 - url: /2026/11/12/new-wheelchair-and-mobility-scooter-support-group-launched-in-hastings/
   title: New wheelchair and mobility scooter support group launched in Hastings
   day: '2026-11-12'
-- url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
-  title: Hastings council to consider Age Friendly strategy for older residents
-  day: '2026-11-04'
 ---
 {% raw %}
 Hastings & Bexhill Harriers have introduced a new Monday evening initiative for women across the local community. The group aims to create a welcoming environment where participants can enjoy running in company, build confidence and feel safer.

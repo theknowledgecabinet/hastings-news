@@ -59,12 +59,12 @@ related:
 - url: /2026/11/03/charity-raises-4-000-to-save-bexhill-hospital-stroke-rehabilitation/
   title: Charity raises £4,000 to save Bexhill Hospital stroke rehabilitation service
   day: '2026-11-03'
+- url: /2026/12/04/east-sussex-healthcare-trust-confirms-eastbourne-maternity-unit-rated/
+  title: East Sussex Healthcare Trust confirms Eastbourne maternity unit rated Good by CQC
+  day: '2026-12-04'
 - url: /2026/11/27/east-sussex-healthcare-nhs-trust-asks-visitors-to-wear-masks-amid/
   title: East Sussex Healthcare NHS Trust asks visitors to wear masks amid respiratory rise
   day: '2026-11-27'
-- url: /2026/11/25/new-cancer-support-hub-to-open-at-eastbourne-dgh/
-  title: New cancer support hub to open at Eastbourne DGH
-  day: '2026-11-25'
 ---
 {% raw %}
 The Bexhill Irvine Unit has received the trust’s first SonoSite MT Ultrasound System. East Sussex Healthcare NHS Trust says the new equipment supports specialist rehabilitation and injection services for patients with complex needs.

@@ -51,15 +51,15 @@ image:
   default: false
 checked: '2026-11-11T19:21:32+00:00'
 related:
+- url: /2026/12/04/sara-lee-trust-invites-runners-to-hastings-half-marathon/
+  title: Sara Lee Trust invites runners to Hastings Half Marathon
+  day: '2026-12-04'
 - url: /2026/12/01/st-leonards-wine-tasting-to-fund-hastings-sierra-leone-friendship-link/
   title: St Leonards wine tasting to fund Hastings Sierra Leone Friendship Link
   day: '2026-12-01'
 - url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
   title: Christmas Tree Festival returns to St Clements Church
   day: '2026-11-19'
-- url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
-  title: Arts on Prescription moves Snowflake Ball to St Leonards Church
-  day: '2026-12-01'
 ---
 {% raw %}
 Award-winning jazz artist Liane Carroll is to give a Christmas concert in Hastings to raise vital funds for the Sara Lee Trust, the local cancer charity.

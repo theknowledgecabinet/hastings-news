@@ -59,12 +59,12 @@ related:
 - url: /2026/11/19/hastings-veteran-to-walk-40-miles-for-two-local-charities/
   title: Hastings veteran to walk 40 miles for two local charities
   day: '2026-11-19'
+- url: /2026/12/04/sara-lee-trust-invites-runners-to-hastings-half-marathon/
+  title: Sara Lee Trust invites runners to Hastings Half Marathon
+  day: '2026-12-04'
 - url: /2026/11/17/battle-duo-take-on-south-downs-trail-run-to-fund-hastings-girl-s/
   title: Battle duo take on South Downs Trail Run to fund Hastings girl's therapy
   day: '2026-11-17'
-- url: /2026/10/29/hastings-man-to-run-brighton-pier-to-hastings-pier-in-memory-of-dad/
-  title: Hastings man to run Brighton Pier to Hastings Pier in memory of dad
-  day: '2026-10-29'
 ---
 {% raw %}
 A 21-year-old from Hastings is about to take on one of the country's toughest challenges, and he is doing it in denim.

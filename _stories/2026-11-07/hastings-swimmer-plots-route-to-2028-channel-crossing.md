@@ -54,6 +54,9 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/04/sara-lee-trust-invites-runners-to-hastings-half-marathon/
+  title: Sara Lee Trust invites runners to Hastings Half Marathon
+  day: '2026-12-04'
 - url: /2026/11/17/battle-duo-take-on-south-downs-trail-run-to-fund-hastings-girl-s/
   title: Battle duo take on South Downs Trail Run to fund Hastings girl's therapy
   day: '2026-11-17'

@@ -51,15 +51,15 @@ image:
   default: false
 checked: '2026-12-02T18:42:31+00:00'
 related:
+- url: /2026/12/04/russell-hicks-to-record-festive-show-at-stade-hall/
+  title: Russell Hicks to record festive show at Stade Hall
+  day: '2026-12-04'
 - url: /2026/12/01/sensory-soft-play-hosts-send-friendly-santa-grotto-in-hastings/
   title: Sensory Soft Play hosts SEND-friendly Santa grotto in Hastings
   day: '2026-12-01'
 - url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
   title: Arts on Prescription moves Snowflake Ball to St Leonards Church
   day: '2026-12-01'
-- url: /2026/10/25/gruffalo-parade-to-close-hastings-storytelling-festival-on-the-stade/
-  title: Gruffalo parade to close Hastings Storytelling Festival on the Stade
-  day: '2026-10-25'
 ---
 {% raw %}
 Spun Glass Theatre is staging the final instalment of its Pizza and Plays series at Stade Hall in Hastings on 5 December. The event combines a new short play with pizza from Sustenance and a post-show party hosted by Hidden Beach, aiming to make theatre feel social and relaxed.
