@@ -63,9 +63,9 @@ related:
 - url: /2026/10/21/warm-homes-plan-cuts-would-be-terrible-blunder-local-energy-service/
   title: Warm Homes Plan cuts would be 'terrible blunder', local energy service warns
   day: '2026-10-21'
-- url: /2026/11/02/free-off-grid-solar-workshops-coming-to-hastings-and-battle/
-  title: Free off-grid solar workshops coming to Hastings and Battle
-  day: '2026-11-02'
+- url: /2026/12/05/age-uk-east-sussex-launches-christmas-appeal-for-older-people/
+  title: Age UK East Sussex launches Christmas appeal for older people
+  day: '2026-12-05'
 ---
 {% raw %}
 Energise Sussex Coast, the local energy advice service, is urging East Sussex residents to sign a national petition to save Radio 4's consumer programme You and Yours, according to the Hastings Online Times.

@@ -58,9 +58,9 @@ related:
 - url: /2026/11/14/sussex-police-warn-against-uninsured-drivers-with-roadside-checks/
   title: Sussex Police warn against uninsured drivers with roadside checks
   day: '2026-11-14'
-- url: /2026/11/19/police-appeal-for-witnesses-after-alleged-assault-in-hastings-town/
-  title: Police appeal for witnesses after alleged assault in Hastings town centre
-  day: '2026-11-19'
+- url: /2026/12/05/age-uk-east-sussex-launches-christmas-appeal-for-older-people/
+  title: Age UK East Sussex launches Christmas appeal for older people
+  day: '2026-12-05'
 ---
 {% raw %}
 East Sussex Healthcare NHS Trust has asked people to wear face masks in some areas of its hospitals.

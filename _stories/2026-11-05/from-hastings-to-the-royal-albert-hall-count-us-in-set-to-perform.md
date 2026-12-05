@@ -65,9 +65,9 @@ related:
 - url: /2026/10/22/alabama-3-acoustic-show-at-st-leonard-s-church/
   title: Alabama 3 acoustic show at St Leonard's Church
   day: '2026-10-22'
-- url: /2026/12/01/statue-of-liberty-and-ron-geesin-return-to-henry-ward-hall/
-  title: Statue of Liberty and Ron Geesin return to Henry Ward Hall
-  day: '2026-12-01'
+- url: /2026/12/05/stables-theatre-stages-it-s-a-wonderful-life-for-80th-anniversary/
+  title: Stables Theatre stages It's a Wonderful Life for 80th anniversary
+  day: '2026-12-05'
 ---
 {% raw %}
 Fifty-one young musicians from Hastings and St Leonards will take the stage at the Royal Albert Hall on 10 November as part of the Music for Youth Proms.
