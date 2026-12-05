@@ -2,7 +2,7 @@
  "day": "2026-12-05",
  "label": "Saturday 5 December 2026",
  "issue": 46,
- "edition_label": "Midday edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-12-05",
@@ -85,10 +85,30 @@
     "sunset": "15:53",
     "summary": "Cloudy. A high of 9°C and a low of 8°C, light winds from the north east. Sunrise 07:43, sunset 15:53."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": {
+    "day": "2026-12-06",
+    "code": 3,
+    "words": "cloudy",
+    "icon": "☁️",
+    "high": 9,
+    "low": 8,
+    "rain_chance": 0,
+    "rain_mm": 0.0,
+    "wind": 10,
+    "gusts": 21,
+    "direction": "north-easterly",
+    "sunrise": "07:44",
+    "sunset": "15:52",
+    "summary": "Cloudy. A high of 9°C and a low of 8°C, a moderate breeze from the north east. Sunrise 07:44, sunset 15:52."
+   }
   }
  ],
  "weather": {
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "code": 3,
   "words": "cloudy",
   "icon": "☁️",
@@ -96,12 +116,12 @@
   "low": 8,
   "rain_chance": 0,
   "rain_mm": 0.0,
-  "wind": 5,
-  "gusts": 11,
+  "wind": 10,
+  "gusts": 21,
   "direction": "north-easterly",
-  "sunrise": "07:43",
-  "sunset": "15:53",
-  "summary": "Cloudy. A high of 9°C and a low of 8°C, light winds from the north east. Sunrise 07:43, sunset 15:53."
+  "sunrise": "07:44",
+  "sunset": "15:52",
+  "summary": "Cloudy. A high of 9°C and a low of 8°C, a moderate breeze from the north east. Sunrise 07:44, sunset 15:52."
  },
  "briefing": {
   "day": "2026-12-04",

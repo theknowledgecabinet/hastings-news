@@ -55,6 +55,17 @@
   "when": "Sat 5 Dec"
  },
  {
+  "starts": "2026-12-06",
+  "ends": null,
+  "title": "Greg Heath Jazz Quartet",
+  "time": "1:30pm – 3:30pm",
+  "venue": "Barnaby's Lounge, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/live-music/greg-heath-jazz-quartet/",
+  "summary": "Saxophonist Greg Heath is joined by John Donaldson on piano, Simon Thorpe on double bass and Joe Edwards on drums for Sunday Jazz Lunch.",
+  "when": "Sun 6 Dec"
+ },
+ {
   "starts": "2026-12-09",
   "ends": null,
   "title": "The Redcatz",
@@ -64,5 +75,27 @@
   "url": "https://hastingssussex.uk/events/live-music/the-redcatz/",
   "summary": "The Redcatz is a vintage rock 'n' roll trio from East Sussex comprising guitar, double bass & drums. Come along for some rockin' good music.",
   "when": "Wed 9 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": "2027-01-03",
+  "title": "Snow White – A Wickedly Fun Family Pantomime",
+  "time": "",
+  "venue": "White Rock Theatre, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/theatre-productions/snow-white-a-wickedly-fun-family-pantomime/",
+  "summary": "A family pantomime starring Shona McGarty and Matt Terry, presented as a magical Christmas extravaganza at the White Rock Theatre.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Makers' Market",
+  "time": "11:00am – 4:00pm",
+  "venue": "The Yard, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/shopping-fairs-markets/makers-market-6/",
+  "summary": "The Hastings Makers Market features almost 50 independent stalls and open studios, offering a selection of small and local businesses, craftspeople and artists.",
+  "when": "Sat 12 Dec"
  }
 ]
