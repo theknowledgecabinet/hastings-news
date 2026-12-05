@@ -5,25 +5,6 @@
  "edition_label": "Evening edition",
  "forecast": [
   {
-   "day": "2026-12-04",
-   "code": 51,
-   "words": "light drizzle",
-   "icon": "🌦️",
-   "high": 11,
-   "low": 10,
-   "rain_chance": 8,
-   "rain_mm": 0.1,
-   "wind": 7,
-   "gusts": 14,
-   "direction": "south-easterly",
-   "sunrise": "07:42",
-   "sunset": "15:53",
-   "summary": "Light drizzle possible (8% chance). A high of 11°C and a low of 10°C, light winds from the south-east. Sunrise 07:42, sunset 15:53.",
-   "label": "Today",
-   "weekday": "Fri 4 Dec",
-   "long": "Friday 4 December"
-  },
-  {
    "day": "2026-12-05",
    "code": 3,
    "words": "cloudy",
@@ -38,13 +19,32 @@
    "sunrise": "07:43",
    "sunset": "15:53",
    "summary": "Cloudy. A high of 10°C and a low of 8°C, light winds from the north east. Sunrise 07:43, sunset 15:53.",
-   "label": "Tomorrow",
+   "label": "Today",
    "weekday": "Sat 5 Dec",
    "long": "Saturday 5 December"
+  },
+  {
+   "day": "2026-12-06",
+   "code": 3,
+   "words": "cloudy",
+   "icon": "☁️",
+   "high": 9,
+   "low": 8,
+   "rain_chance": 2,
+   "rain_mm": 0.0,
+   "wind": 8,
+   "gusts": 17,
+   "direction": "north-easterly",
+   "sunrise": "07:44",
+   "sunset": "15:52",
+   "summary": "Cloudy. A high of 9°C and a low of 8°C, a moderate breeze from the north east. Sunrise 07:44, sunset 15:52.",
+   "label": "Tomorrow",
+   "weekday": "Sun 6 Dec",
+   "long": "Sunday 6 December"
   }
  ],
- "today_label": "Friday 4 December 2026",
- "today_short": "Fri 4 Dec",
+ "today_label": "Saturday 5 December 2026",
+ "today_short": "Sat 5 Dec",
  "editions": [
   {
    "name": "morning",
