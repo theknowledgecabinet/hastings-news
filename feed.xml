@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:38:39 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:36:52 +0000</lastBuildDate>
+  <item>
+    <title>St Leonards gallery hosts retrospective of Welsh artist George Poole</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/05/st-leonards-gallery-hosts-retrospective-of-welsh-artist-george-poole/</link>
+    <guid isPermaLink="false">story-352</guid>
+    <pubDate>Sat, 05 Dec 2026 18:36:52 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Kino-Teatr in St Leonards is hosting a major retrospective of Welsh artist George Poole (1915-2000). The exhibition, titled &#x27;George Poole: A Welsh Modernist&#x27;, opens on Saturday, 5 December.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/352/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Stables Theatre stages It&#x27;s a Wonderful Life for 80th anniversary</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/05/stables-theatre-stages-it-s-a-wonderful-life-for-80th-anniversary/</link>
@@ -850,17 +861,6 @@
     <category>Community &amp; people</category>
     <description>The White Rock in Hastings is set to host its Christmas panto, Snow White, from Saturday 12 December 2026 to Sunday 3 January 2027. The production features a cast led by Shona McGarty, who plays Snow White, and Matt Terry, who takes the role of Prince Henry.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/278/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-    </media:content>
-  </item>
-  <item>
-    <title>Stonehouse View named for Four Courts redevelopment</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/25/stonehouse-view-named-for-four-courts-redevelopment/</link>
-    <guid isPermaLink="false">story-277</guid>
-    <pubDate>Wed, 25 Nov 2026 12:37:08 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Southern Housing has chosen a new name for its proposed major redevelopment of the Four Courts tower blocks in St Leonards. The 1960s social housing scheme, comprising Bevin, Roosevelt, Kennedy, and Churchill Courts, is set to be demolished and rebuilt.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/277/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
 </channel>
