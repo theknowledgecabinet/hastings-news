@@ -44,6 +44,28 @@
   "when": "Sun 6 Dec"
  },
  {
+  "starts": "2026-12-07",
+  "ends": null,
+  "title": "Jenny Lind Open Mic: Plugged In Mondays",
+  "time": "7:00pm – 10:00pm",
+  "venue": "The Jenny Lind, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/live-music/jenny-lind-open-mic-plugged-in-mondays/",
+  "summary": "Open mic nights hosted by James Friis-Lawrence and Josh Gentle, welcoming seasoned performers and first-timers to share music with a friendly crowd.",
+  "when": "Mon 7 Dec"
+ },
+ {
+  "starts": "2026-12-07",
+  "ends": null,
+  "title": "Called to Create",
+  "time": "10:30am",
+  "venue": "Halton Baptist Church, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/community-social/called-to-create/",
+  "summary": "An informal drop-in session at Halton Baptist Church where you can express yourself with art and creative activities. Bring your own materials or use those provided in a space with no formality or enforced structure.",
+  "when": "Mon 7 Dec"
+ },
+ {
   "starts": "2026-12-09",
   "ends": null,
   "title": "The Redcatz",
@@ -75,5 +97,38 @@
   "url": "https://hastingssussex.uk/events/shopping-fairs-markets/makers-market-6/",
   "summary": "The Hastings Makers Market features almost 50 independent stalls and open studios, offering a selection of small and local businesses, craftspeople and artists.",
   "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "Gather ‘Round with Danny Horn",
+  "time": "7:30pm – 9:00pm",
+  "venue": "Mike's Shop, St Leonards-on-Sea",
+  "places": "St Leonards",
+  "url": "https://tourist.org.uk/east-sussex/st-leonards-on-sea/events/live-music/gather-round-with-danny-horn/",
+  "summary": "Danny Horn is the featured guest at Gather ‘Round the Piano, an intimate fundraising concert featuring songs, a performance, Q&A and a Christmas singalong.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-12",
+  "ends": null,
+  "title": "The Seadog Christmas Party",
+  "time": "6:00pm",
+  "venue": "The Seadog, Hastings",
+  "places": "Hastings",
+  "url": "https://hastingssussex.uk/events/live-music/the-seadog-christmas-party/",
+  "summary": "The annual Christmas party features a charity auction for St Michael’s Hospice, followed by karaoke and dancing. Becci is master of ceremonies, and a raffle is also advertised.",
+  "when": "Sat 12 Dec"
+ },
+ {
+  "starts": "2026-12-13",
+  "ends": null,
+  "title": "RNLI Hastings December Dip 2026",
+  "time": "11 am",
+  "venue": "Hastings Lifeboat Station, Hastings",
+  "places": "Hastings",
+  "url": "https://whatshappeninghastings.co.uk/event/rnli-hastings-december-dip-2026/",
+  "summary": "Hastings RNLI’s third December Dip raises money for its volunteer crew. Participants sign in between 9:30 am and 10:30 am for the 11 am dip, with hot drinks and Christmas music for spectators.",
+  "when": "Sun 13 Dec"
  }
 ]
