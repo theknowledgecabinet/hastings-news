@@ -1,4 +1,1960 @@
 {
+ "2026-12-05/east-sussex-county": {
+  "subject": "east-sussex-county",
+  "kind": "council",
+  "council_key": "escc",
+  "name": "East Sussex County Council",
+  "title": "East Sussex County Council",
+  "area_only": true,
+  "blocks": {
+   "seats": [
+    {
+     "party": "Reform UK",
+     "seats": 20
+    },
+    {
+     "party": "Liberal Democrats",
+     "seats": 14
+    },
+    {
+     "party": "Green Party",
+     "seats": 10
+    },
+    {
+     "party": "Conservative",
+     "seats": 4
+    },
+    {
+     "party": "Independent",
+     "seats": 2
+    }
+   ],
+   "total": 50,
+   "majority": 26,
+   "leaders": [
+    {
+     "name": "Kathryn Field",
+     "party": "Liberal Democrats",
+     "posts": "Leader of the Liberal Democrat Group"
+    },
+    {
+     "name": "Julia Hilton",
+     "party": "Green Party",
+     "posts": "Leader of the Green Party Group and Chair of Place Scrutiny Committee"
+    },
+    {
+     "name": "Paul Redstone",
+     "party": "Conservative",
+     "posts": "Leader of the Conservative Group"
+    },
+    {
+     "name": "Johnny Denis",
+     "party": "Green Party",
+     "posts": "Deputy Leader of the Green Party Group and Chair of HOSC"
+    },
+    {
+     "name": "Andy Woolley",
+     "party": "Reform UK",
+     "posts": "Leader of the Council and Lead Member for Strategic Management"
+    },
+    {
+     "name": "Peter Griffiths",
+     "party": "Reform UK",
+     "posts": "Lead Member for Transport and Environment"
+    },
+    {
+     "name": "Paul Soane",
+     "party": "Reform UK",
+     "posts": "Lead Member for Education and Inclusion, Special Educational Needs and Disability"
+    },
+    {
+     "name": "Pete Morley",
+     "party": "Reform UK",
+     "posts": "Deputy Leader of the Council and Lead Member for Economy"
+    },
+    {
+     "name": "Victoria Carson",
+     "party": "Reform UK",
+     "posts": "Lead Member for Children and Families"
+    },
+    {
+     "name": "Stephen Chapman",
+     "party": "Reform UK",
+     "posts": "Lead Member for Resources and Climate Resilience"
+    },
+    {
+     "name": "Mark Estcourt",
+     "party": "Reform UK",
+     "posts": "Lead Member for Adult Social Care and Health"
+    },
+    {
+     "name": "Sarah Osborne",
+     "party": "Liberal Democrats",
+     "posts": "Deputy Leader of the Liberal Democrat Group"
+    }
+   ]
+  },
+  "meetings": [
+   {
+    "committee": "Place Scrutiny Committee",
+    "day": "2026-11-30",
+    "time": "10.30 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=516&MId=6827",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "ESCC Strategic Asset Plan 2026-2029 and related Property service updates",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Queensway Gateway Road - Post Project Appraisal",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Scrutiny Review of the Household Waste Recycling Site booking system",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 1,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Independent",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 2,
+      "apologies": 0,
+      "absent": 1
+     },
+     {
+      "party": "Reform UK",
+      "present": 3,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Julia Hilton",
+      "party": "Green Party",
+      "ref": "2302",
+      "url": "/representatives/east-sussex-county/julia-hilton/"
+     },
+     {
+      "name": "Mark Ashdown",
+      "party": "Reform UK",
+      "ref": "5312",
+      "url": null
+     },
+     {
+      "name": "Becca Horn",
+      "party": "Green Party",
+      "ref": "5301",
+      "url": "/representatives/east-sussex-county/becca-horn/"
+     },
+     {
+      "name": "Sarah Jury",
+      "party": "Reform UK",
+      "ref": "5314",
+      "url": null
+     },
+     {
+      "name": "Michael Lunn",
+      "party": "Conservative",
+      "ref": "5324",
+      "url": null
+     },
+     {
+      "name": "Jack Morrell",
+      "party": "Liberal Democrats",
+      "ref": "5328",
+      "url": null
+     },
+     {
+      "name": "Hugh Parker",
+      "party": "Liberal Democrats",
+      "ref": "5325",
+      "url": null
+     },
+     {
+      "name": "Roy Peché",
+      "party": "Reform UK",
+      "ref": "5302",
+      "url": null
+     },
+     {
+      "name": "Stephen Shing",
+      "party": "Independent",
+      "ref": "43",
+      "url": null
+     }
+    ],
+    "apologies": [
+     "Donald Walmsley (Conservative)"
+    ],
+    "absent": [
+     "Stephen Holt (Liberal Democrats)"
+    ],
+    "area_councillors": [
+     "Becca Horn",
+     "Julia Hilton"
+    ],
+    "declarations": [],
+    "votes": []
+   },
+   {
+    "committee": "Full Council",
+    "day": "2026-12-01",
+    "time": "10.00 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=150&MId=6775",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Allocation of Places on and Appointments to Committees, Sub-Committees, Panels and Other Bodies",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Questions from County Councillors",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 4,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 8,
+      "apologies": 2,
+      "absent": 0
+     },
+     {
+      "party": "Independent",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 12,
+      "apologies": 2,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 20,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Mark Ashdown",
+      "party": "Reform UK",
+      "ref": "5312",
+      "url": null
+     },
+     {
+      "name": "Kathy Ballard",
+      "party": "Liberal Democrats",
+      "ref": "5321",
+      "url": null
+     },
+     {
+      "name": "Colin Belsey",
+      "party": "Conservative",
+      "ref": "53",
+      "url": null
+     },
+     {
+      "name": "Lesley Boniface",
+      "party": "Liberal Democrats",
+      "ref": "5315",
+      "url": null
+     },
+     {
+      "name": "William Boone",
+      "party": "Reform UK",
+      "ref": "5296",
+      "url": null
+     },
+     {
+      "name": "Daniel Bradley",
+      "party": "Independent",
+      "ref": "5308",
+      "url": null
+     },
+     {
+      "name": "Mickey Caira",
+      "party": "Reform UK",
+      "ref": "5323",
+      "url": null
+     },
+     {
+      "name": "Victoria Carson",
+      "party": "Reform UK",
+      "ref": "5310",
+      "url": null
+     },
+     {
+      "name": "Stephen Chapman",
+      "party": "Reform UK",
+      "ref": "5320",
+      "url": null
+     },
+     {
+      "name": "Neil Cleaver",
+      "party": "Reform UK",
+      "ref": "5319",
+      "url": null
+     },
+     {
+      "name": "Christina Coleman",
+      "party": "Liberal Democrats",
+      "ref": "5306",
+      "url": null
+     },
+     {
+      "name": "Johnny Denis",
+      "party": "Green Party",
+      "ref": "2313",
+      "url": null
+     },
+     {
+      "name": "Mark Estcourt",
+      "party": "Reform UK",
+      "ref": "5322",
+      "url": "/representatives/east-sussex-county/mark-estcourt/"
+     },
+     {
+      "name": "Kathryn Field",
+      "party": "Liberal Democrats",
+      "ref": "22",
+      "url": null
+     },
+     {
+      "name": "Catherine Fielding",
+      "party": "Reform UK",
+      "ref": "5311",
+      "url": null
+     },
+     {
+      "name": "Aidan Fisher",
+      "party": "Reform UK",
+      "ref": "5130",
+      "url": "/representatives/east-sussex-county/aidan-fisher/"
+     },
+     {
+      "name": "Peter Griffiths",
+      "party": "Reform UK",
+      "ref": "5303",
+      "url": null
+     },
+     {
+      "name": "Stephen Holt",
+      "party": "Liberal Democrats",
+      "ref": "2309",
+      "url": null
+     },
+     {
+      "name": "Becca Horn",
+      "party": "Green Party",
+      "ref": "5301",
+      "url": "/representatives/east-sussex-county/becca-horn/"
+     },
+     {
+      "name": "Amanda Jobson",
+      "party": "Green Party",
+      "ref": "5327",
+      "url": "/representatives/east-sussex-county/amanda-jobson/"
+     },
+     {
+      "name": "Sarah Jury",
+      "party": "Reform UK",
+      "ref": "5314",
+      "url": null
+     },
+     {
+      "name": "Charlotte Keenan",
+      "party": "Green Party",
+      "ref": "5318",
+      "url": null
+     },
+     {
+      "name": "Martin Kenward",
+      "party": "Reform UK",
+      "ref": "5298",
+      "url": null
+     },
+     {
+      "name": "Daniel Lach",
+      "party": "Reform UK",
+      "ref": "5317",
+      "url": null
+     },
+     {
+      "name": "Carolyn Lambert",
+      "party": "Liberal Democrats",
+      "ref": "24",
+      "url": null
+     },
+     {
+      "name": "Roger Lincoln",
+      "party": "Reform UK",
+      "ref": "5313",
+      "url": null
+     },
+     {
+      "name": "Michael Lunn",
+      "party": "Conservative",
+      "ref": "5324",
+      "url": null
+     },
+     {
+      "name": "Wendy Maples",
+      "party": "Green Party",
+      "ref": "2311",
+      "url": null
+     },
+     {
+      "name": "Pete Morley",
+      "party": "Reform UK",
+      "ref": "5307",
+      "url": null
+     },
+     {
+      "name": "Jack Morrell",
+      "party": "Liberal Democrats",
+      "ref": "5328",
+      "url": null
+     },
+     {
+      "name": "Sarah Osborne",
+      "party": "Liberal Democrats",
+      "ref": "857",
+      "url": null
+     },
+     {
+      "name": "Hugh Parker",
+      "party": "Liberal Democrats",
+      "ref": "5325",
+      "url": null
+     },
+     {
+      "name": "Roy Peché",
+      "party": "Reform UK",
+      "ref": "5302",
+      "url": null
+     },
+     {
+      "name": "Tracy Pedro",
+      "party": "Reform UK",
+      "ref": "5299",
+      "url": null
+     },
+     {
+      "name": "Stephen Potts",
+      "party": "Reform UK",
+      "ref": "5297",
+      "url": null
+     },
+     {
+      "name": "Paul Redstone",
+      "party": "Conservative",
+      "ref": "2304",
+      "url": null
+     },
+     {
+      "name": "Stephen Shing",
+      "party": "Independent",
+      "ref": "43",
+      "url": null
+     },
+     {
+      "name": "Alan Shuttleworth",
+      "party": "Liberal Democrats",
+      "ref": "45",
+      "url": null
+     },
+     {
+      "name": "Karen Simnett",
+      "party": "Green Party",
+      "ref": "5295",
+      "url": "/representatives/east-sussex-county/karen-simnett/"
+     },
+     {
+      "name": "Paul Soane",
+      "party": "Reform UK",
+      "ref": "5305",
+      "url": null
+     },
+     {
+      "name": "Colin Swansborough",
+      "party": "Liberal Democrats",
+      "ref": "854",
+      "url": null
+     },
+     {
+      "name": "Georgia Taylor",
+      "party": "Green Party",
+      "ref": "2298",
+      "url": null
+     },
+     {
+      "name": "Jo Walker",
+      "party": "Green Party",
+      "ref": "5309",
+      "url": "/representatives/east-sussex-county/jo-walker/"
+     },
+     {
+      "name": "Donald Walmsley",
+      "party": "Conservative",
+      "ref": "5294",
+      "url": null
+     },
+     {
+      "name": "Kelvin Williams",
+      "party": "Liberal Democrats",
+      "ref": "5304",
+      "url": null
+     },
+     {
+      "name": "Andy Woolley",
+      "party": "Reform UK",
+      "ref": "5300",
+      "url": null
+     }
+    ],
+    "apologies": [
+     "Peter Diplock (Liberal Democrats)",
+     "Shaun Dowling (Green Party)",
+     "Julia Hilton (Green Party)",
+     "Jane Reeves (Liberal Democrats)"
+    ],
+    "absent": [],
+    "area_councillors": [
+     "Aidan Fisher",
+     "Amanda Jobson",
+     "Becca Horn",
+     "Jo Walker",
+     "Karen Simnett",
+     "Mark Estcourt"
+    ],
+    "declarations": [],
+    "votes": []
+   },
+   {
+    "committee": "SBSA - Overview and Scrutiny Committee",
+    "day": "2026-12-03",
+    "time": "2.00 pm",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=658&MId=7198",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Progress on final Prosperity Strategy products",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Green Party",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Liberal Democrats",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "No party listed",
+      "present": 6,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 0,
+      "apologies": 1,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Paul Marshall",
+      "party": "",
+      "ref": "5253",
+      "url": null
+     },
+     {
+      "name": "Julia Hilton",
+      "party": "Green Party",
+      "ref": "2302",
+      "url": "/representatives/east-sussex-county/julia-hilton/"
+     },
+     {
+      "name": "Kathryn Field",
+      "party": "Liberal Democrats",
+      "ref": "22",
+      "url": null
+     },
+     {
+      "name": "John Hewitt",
+      "party": "",
+      "ref": "5546",
+      "url": null
+     },
+     {
+      "name": "Lauren Lloyd",
+      "party": "",
+      "ref": "5592",
+      "url": null
+     },
+     {
+      "name": "Sam Parrott",
+      "party": "",
+      "ref": "5547",
+      "url": null
+     },
+     {
+      "name": "Ollie Sykes",
+      "party": "",
+      "ref": "5572",
+      "url": null
+     },
+     {
+      "name": "Rob Venn",
+      "party": "",
+      "ref": "5543",
+      "url": null
+     }
+    ],
+    "apologies": [
+     "Tracy Pedro (Reform UK)"
+    ],
+    "absent": [],
+    "area_councillors": [
+     "Julia Hilton"
+    ],
+    "declarations": [],
+    "votes": []
+   }
+  ],
+  "cancelled": [],
+  "late_minutes": [
+   {
+    "committee": "Sussex and Brighton Strategic Authority Board",
+    "day": "2026-11-11",
+    "time": "10.00 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7188&Ver=4",
+    "minutes": true,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Draft Prosperity Strategy, Policy Prospectus and consultation",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "SBSA Investment Strategic Overview",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Support for Affordable Homes",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Statutory Instrument for the transfer of Fire and Rescue Authority functions to the Strategic Authority",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Fire and Rescue: Shadow arrangements for the setting of the precept before 1 April 2027",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Appointment of the Combined County Authority Returning Officer",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Constitution: Board Lead Member Positions and the Representatives Panel",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "No party listed",
+      "present": 4,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Jay Mercer",
+      "party": "",
+      "ref": "5503",
+      "url": null
+     },
+     {
+      "name": "Pete Morley",
+      "party": "Reform UK",
+      "ref": "5307",
+      "url": null
+     },
+     {
+      "name": "Nicholas Russell",
+      "party": "",
+      "ref": "5504",
+      "url": null
+     },
+     {
+      "name": "Bella Sankey",
+      "party": "",
+      "ref": "5251",
+      "url": null
+     },
+     {
+      "name": "Jacob Taylor",
+      "party": "",
+      "ref": "5252",
+      "url": null
+     },
+     {
+      "name": "Andy Woolley",
+      "party": "Reform UK",
+      "ref": "5300",
+      "url": null
+     }
+    ],
+    "apologies": [],
+    "absent": [],
+    "area_councillors": [],
+    "declarations": [
+     {
+      "name": "Pete Morley",
+      "party": "Reform UK",
+      "text": "Councillor Morley declared an interest in Item 8 as a member of the East Sussex Fire Authority."
+     }
+    ],
+    "votes": []
+   },
+   {
+    "committee": "East Sussex Schools Forum",
+    "day": "2026-11-20",
+    "time": "9.30 am",
+    "status": "Confirmed",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=496&MId=7457&Ver=4",
+    "minutes": true,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Matters arising and Declaration of Interests",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "Local SEND Reform Plan - Update",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     },
+     {
+      "title": "AOB",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": []
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Reform UK",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Paul Soane",
+      "party": "Reform UK",
+      "ref": "5305",
+      "url": null
+     }
+    ],
+    "apologies": [],
+    "absent": [],
+    "area_councillors": [],
+    "declarations": [],
+    "votes": []
+   }
+  ],
+  "ahead": [
+   {
+    "committee": "Cabinet",
+    "day": "2026-12-08",
+    "time": "10.00 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792",
+    "agenda": [
+     {
+      "title": "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+      "text": "Report by the Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Council Monitoring Report - Q2 2026/27",
+      "text": "Report by the Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+      "text": "Report by the Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+      "text": "Report by the Chief Finance Officer",
+      "local": false
+     },
+     {
+      "title": "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+      "text": "Report by the Director of Communities, Economy and Transport",
+      "local": false
+     },
+     {
+      "title": "Any other items considered urgent by the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "To agree which items are to be reported to the County Council",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Governance Committee",
+    "day": "2026-12-08",
+    "time": "10.30 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=151&MId=6802",
+    "agenda": [
+     {
+      "title": "Amendments to Constitution - Council Procedure Rules - Advance submission of amendments to motions",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Amendments to Constitution - Council Procedure Rules - Amendments to motions accepted by the Mover and Seconder",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Amendments to Constitution - Local Government Pension Scheme Governance - Officer Roles and Delegations",
+      "text": "Report by the Chief Finance Officer",
+      "local": false
+     },
+     {
+      "title": "Appointments to Outside Bodies: Border to Coast Pensions Partnership Ltd",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Appointment to external Gatwick related groups",
+      "text": "Report by the Director of Communities, Economy and Transport",
+      "local": false
+     },
+     {
+      "title": "Appointment to Conservators of Ashdown Forest",
+      "text": "Report by the Deputy Chief Executive",
+      "local": false
+     },
+     {
+      "title": "Independent Auditor's, Grant Thornton (GT), Report to those charged with governance and Statement of Accounts for 2025/26.",
+      "text": "Report by the Chief Finance Officer",
+      "local": false
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Resources and Climate Resilience",
+    "day": "2026-12-08",
+    "time": "2.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=158&MId=6957",
+    "agenda": [
+     {
+      "title": "Decisions made by the Lead Cabinet Member on 15 September 2026",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "East Sussex County Council Strategic Asset Plan 2026-2029",
+      "text": "Report by the Chief Operating Officer",
+      "local": false
+     },
+     {
+      "title": "Schools Catering Services for East Sussex County Council: Capital Investment Modification",
+      "text": "Report by the Chief Operating Officer",
+      "local": false
+     },
+     {
+      "title": "Any non-exempt urgent items previously notified under agenda item 3",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Schools Catering Services for East Sussex County Council: Capital Investment Modification - Exempt Information",
+      "text": "Report by Chief Operating Officer",
+      "local": false
+     },
+     {
+      "title": "Any exempt urgent items previously notified under agenda item 3",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Sussex and Brighton Strategic Authority Board",
+    "day": "2026-12-09",
+    "time": "10.00 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=649&MId=7189",
+    "agenda": [
+     {
+      "title": "Draft Revenue and Capital Budget 2027/28 and Medium-Term Financial Plan 2027/28 to 2030/31 for consultation",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Quarter 2 Revenue Budget Monitoring 2026/27",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Development of the 2027/28 Treasury Management Strategy, Capital Strategy and Minimum Revenue Provision (MRP) Policy",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Adult Skills Fund Strategic Skills and Commissioning Plan",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Members' Allowances: report of the Independent Remuneration Panel",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Audit and Governance Committee: appointment of the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Calendar of Meetings",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Planning Committee",
+    "day": "2026-12-09",
+    "time": "10.30 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=157&MId=6817",
+    "agenda": [
+     {
+      "title": "Traffic Regulation Orders - report(s) by the Director of Communities, Economy and Transport",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Lewes Parking Review 3 -Traffic Regulation Orders",
+      "text": "Report by the Director of Communities, Economy and Transport",
+      "local": false
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Health Overview and Scrutiny Committee",
+    "day": "2026-12-10",
+    "time": "10.30 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=154&MId=6831",
+    "agenda": [
+     {
+      "title": "NHS Surrey and Sussex Winter Plan 2026/27",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Dementia Transformation Programme",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Access to General Practice",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Social Prescribing",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "HOSC future work programme",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Any other items previously notified under agenda item 4",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Adult Social Care and Health",
+    "day": "2026-12-10",
+    "time": "3.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=130&MId=6869",
+    "agenda": [
+     {
+      "title": "Decisions made by the Lead Member on 19 November 2026",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Approval for a 12-month extension, via explicit modification of the existing contract for the Assisted Discharge Service and Home from Hospital/Carer Crisis Service",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Community Health & Wellbeing Workers",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Award of the contract for the Provision of Sensory Support Services in East Sussex",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Award of the contract for the Provision of Sensory Support Services in East Sussex - exempt information",
+      "text": "Report by the Director of Adult Social Care and Health",
+      "local": false
+     },
+     {
+      "title": "Any other exempt items previously notified under agenda item 3",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Transport and Environment",
+    "day": "2026-12-14",
+    "time": "10.00 am",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=177&MId=6963",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Discretionary Transport Appeal Panel",
+    "day": "2026-12-14",
+    "time": "2.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=384&MId=7458",
+    "agenda": [
+     {
+      "title": "Any other non-exempt items considered urgent by the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Exempt minutes",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Report on previous cases",
+      "text": "· Case number 21/25 · Case number 14/26 · Case number 18/26 · Case number 41/26",
+      "local": false
+     },
+     {
+      "title": "To consider if it is necessary to make an offer of transport or a change to provision in the following applications",
+      "text": "· Case number 48/26 ( to follow ) · Case number 49/26 · Case number 51/26",
+      "local": false
+     },
+     {
+      "title": "Any other exempt items considered urgent by the Chair",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Date and time for future meetings",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Lead Member for Education and Inclusion, Special Educational Needs and Disability",
+    "day": "2026-12-17",
+    "time": "2.00 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=456&MId=6936",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Lead Member for Children and Families",
+    "day": "2026-12-17",
+    "time": "2.15 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=134&MId=6946",
+    "agenda": [],
+    "agenda_published": false
+   },
+   {
+    "committee": "Lead Member for Economy",
+    "day": "2026-12-18",
+    "time": "2.30 pm",
+    "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=145&MId=7377",
+    "agenda": [],
+    "agenda_published": false
+   }
+  ],
+  "ombudsman": [],
+  "members_url": "https://democracy.eastsussex.gov.uk/mgMemberIndex.aspx",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/hastings-news/accountability/week/2026-12-05/east-sussex-county/",
+  "path": "/accountability/week/2026-12-05/east-sussex-county/"
+ },
+ "2026-12-05/hastings-and-rye-mp": {
+  "subject": "hastings-and-rye-mp",
+  "kind": "mp",
+  "name": "Helena Dollimore",
+  "party": "Labour (Co-op)",
+  "title": "Helena Dollimore MP (Hastings and Rye)",
+  "constituency": "Hastings and Rye",
+  "posts": [],
+  "committees": [
+   "Environment, Food and Rural Affairs Committee",
+   "Statutory Instruments (Joint Committee)",
+   "Statutory Instruments (Select Committee)",
+   "National Policy Statement for Data Centres Committee"
+  ],
+  "counts": {
+   "vote": 15,
+   "speech": 0,
+   "question": 2,
+   "answer": 2,
+   "edm": 0,
+   "interest": 0,
+   "missed": 2,
+   "against_party": 0,
+   "votes_total": 17
+  },
+  "items": [
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill: Clause 3 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2499",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 303,
+    "noes": 149,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill: New Clause 1",
+    "url": "https://votes.parliament.uk/votes/commons/division/2500",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 155,
+    "noes": 305,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: New Clause 3",
+    "url": "https://votes.parliament.uk/votes/commons/division/2502",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 98,
+    "noes": 307,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Clause 7 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2501",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 379,
+    "noes": 93,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Clause 52 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2504",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 304,
+    "noes": 77,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-11-30",
+    "title": "Finance Bill Committee: Amendment 17",
+    "url": "https://votes.parliament.uk/votes/commons/division/2503",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 78,
+    "noes": 302,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "question",
+    "day": "2026-12-01",
+    "title": "Written question to Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48417",
+    "text": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "where": null,
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "question",
+    "day": "2026-12-01",
+    "title": "Written question to Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48414",
+    "text": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "where": null,
+    "by": null,
+    "question": "",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Heathrow Airport (third runway): 10 Minute Rule Motion",
+    "url": "https://votes.parliament.uk/votes/commons/division/2505",
+    "how": "did not vote",
+    "result": "passed",
+    "ayes": 91,
+    "noes": 78,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill: Clause 83 Stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2506",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 295,
+    "noes": 170,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: New Clause 8",
+    "url": "https://votes.parliament.uk/votes/commons/division/2507",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 104,
+    "noes": 299,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Clause 98 stand part",
+    "url": "https://votes.parliament.uk/votes/commons/division/2508",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 299,
+    "noes": 144,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Amendment 13",
+    "url": "https://votes.parliament.uk/votes/commons/division/2509",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 143,
+    "noes": 299,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: Amendment 8",
+    "url": "https://votes.parliament.uk/votes/commons/division/2510",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 142,
+    "noes": 300,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-01",
+    "title": "Finance Bill Committee: New Clause 24",
+    "url": "https://votes.parliament.uk/votes/commons/division/2511",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 146,
+    "noes": 288,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-02",
+    "title": "Opposition day: UK-EU cooperation and Income Tax policy",
+    "url": "https://votes.parliament.uk/votes/commons/division/2514",
+    "how": "did not vote",
+    "result": "defeated",
+    "ayes": 60,
+    "noes": 373,
+    "against_party": false,
+    "party_side": null,
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-02",
+    "title": "Opposition day: Maternity services",
+    "url": "https://votes.parliament.uk/votes/commons/division/2515",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 62,
+    "noes": 285,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-03",
+    "title": "Energy Independence bBill be read a second time",
+    "url": "https://votes.parliament.uk/votes/commons/division/2517",
+    "how": "Aye",
+    "result": "passed",
+    "ayes": 250,
+    "noes": 84,
+    "against_party": false,
+    "party_side": "Aye",
+    "teller": false
+   },
+   {
+    "kind": "vote",
+    "day": "2026-12-03",
+    "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
+    "url": "https://votes.parliament.uk/votes/commons/division/2516",
+    "how": "No",
+    "result": "defeated",
+    "ayes": 81,
+    "noes": 256,
+    "against_party": false,
+    "party_side": "No",
+    "teller": false
+   },
+   {
+    "kind": "answer",
+    "day": "2026-12-04",
+    "title": "Answer from Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48414",
+    "text": "The House of Commons nursery is currently based in 1 Parliament Street and is therefore not within the scope of the Restoration and Renewal (R&R) Programme, which is responsible for the long-term restoration of the Palace of Westminster.The Commons Bu...",
+    "where": null,
+    "by": null,
+    "question": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   },
+   {
+    "kind": "answer",
+    "day": "2026-12-04",
+    "title": "Answer from Restoration and Renewal Client Board",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48417",
+    "text": "The House of Commons nursery is currently based in 1 Parliament Street and is therefore not within the scope of the Restoration and Renewal (R&R) Programme, which is responsible for the long-term restoration of the Palace of Westminster.The R&R Cl...",
+    "where": null,
+    "by": null,
+    "question": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, what consideration the Board has given to improving childcare facilities including out of hours provision for hon. Members and staff when the Hous",
+    "tabled": null,
+    "supporters": null,
+    "local": false
+   }
+  ],
+  "sitting_days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "profile_url": "/representatives/hastings-and-rye/mp/",
+  "parliament_url": "https://members.parliament.uk/member/5192",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/hastings-news/accountability/week/2026-12-05/hastings-and-rye-mp/",
+  "path": "/accountability/week/2026-12-05/hastings-and-rye-mp/"
+ },
+ "2026-12-05/hastings-borough": {
+  "subject": "hastings-borough",
+  "kind": "council",
+  "council_key": "hbc",
+  "name": "Hastings Borough Council",
+  "title": "Hastings Borough Council",
+  "area_only": false,
+  "blocks": {
+   "seats": [
+    {
+     "party": "Green Party",
+     "seats": 19
+    },
+    {
+     "party": "Reform UK",
+     "seats": 6
+    },
+    {
+     "party": "Labour",
+     "seats": 3
+    },
+    {
+     "party": "Conservative",
+     "seats": 2
+    },
+    {
+     "party": "Independent",
+     "seats": 2
+    }
+   ],
+   "total": 32,
+   "majority": 17,
+   "leaders": [
+    {
+     "name": "Paul Foster",
+     "party": "Conservative",
+     "posts": "Conservative Group Leader"
+    },
+    {
+     "name": "Julia Hilton",
+     "party": "Green Party",
+     "posts": "Deputy Leader of the Council, Shaping Places, Regeneration and Community Wealth Building Portfolio Holder; Cabinet (Vice-Chair)"
+    },
+    {
+     "name": "Amanda Jobson",
+     "party": "Green Party",
+     "posts": "Deputy Mayor and Older Persons Champion"
+    },
+    {
+     "name": "Glenn Haffenden",
+     "party": "Green Party",
+     "posts": "Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder; Cabinet (Chair)"
+    },
+    {
+     "name": "Mark Etherington",
+     "party": "Green Party",
+     "posts": "Planning, Infrastructure & Regulatory Services Portfolio Holder; Armed Forces Champion; Cabinet"
+    },
+    {
+     "name": "Becca Horn",
+     "party": "Green Party",
+     "posts": "Community Safety and Environmental Services Portfolio Holder; Cabinet"
+    },
+    {
+     "name": "Paula Warne",
+     "party": "Green Party",
+     "posts": "Mayor of the Borough of Hastings"
+    },
+    {
+     "name": "Jo Walker",
+     "party": "Green Party",
+     "posts": "Climate, Nature and Green Spaces Portfolio Holder; Cabinet"
+    },
+    {
+     "name": "Helen Kay",
+     "party": "Labour",
+     "posts": "Anti-Poverty Champion, Labour Group Leader"
+    },
+    {
+     "name": "Darren Mackenzie",
+     "party": "Green Party",
+     "posts": "Finance, IT, Risk and Assets Portfolio Holder; Cabinet"
+    },
+    {
+     "name": "Solly Solamito",
+     "party": "Green Party",
+     "posts": "Corporate Services, Communities and Equalities Portfolio Holder; Cabinet"
+    },
+    {
+     "name": "Clem McCulloch",
+     "party": "Green Party",
+     "posts": "Chair of the Charity Committee; Cabinet"
+    },
+    {
+     "name": "Peter Clarke",
+     "party": "Reform UK",
+     "posts": "Reform Group Deputy Leader"
+    },
+    {
+     "name": "Doreena Ross",
+     "party": "Reform UK",
+     "posts": "Reform Group Leader"
+    }
+   ]
+  },
+  "meetings": [
+   {
+    "committee": "Overview and Scrutiny Committee",
+    "day": "2026-12-02",
+    "time": "6.00 pm",
+    "status": "Confirmed",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5850",
+    "minutes": false,
+    "decisions": false,
+    "business": [
+     {
+      "title": "Overview and Scrutiny Work Programme",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": [
+       {
+        "title": "Appendix A- Updated Overview and Scrutiny Work Programme 2026-27",
+        "url": "https://hastings.moderngov.co.uk/documents/s60466/doc.pdf",
+        "summary": ""
+       },
+       {
+        "title": "Work Programme Update 02.12.26",
+        "url": "https://hastings.moderngov.co.uk/documents/s60469/doc.pdf",
+        "summary": "This report, prepared for the Hastings Borough Council Overview and Scrutiny Committee meeting on 2 December 2026, provides an update on the 2026/27 Work Programme. It records that an informal evidence session on housing and homelessness was held on 4 November 2026, where members examined housing pressures, temporary accommodation, and rough sleeping. The report notes that the Twinning and International Friendship Links Review Group has completed initial scoping and evidence gathering.\n\nThe Committee is recommended to:\n1. Note the progress made in delivering the Overview and Scrutiny Work Programme 2026/27.\n2. Note the outcomes of the informal housing and homelessness evidence session held on 4 November 2026.\n3. Note the progress made by the Twinning and International Friendship Links Review Group.\n4. Endorse the continued delivery of the approved scrutiny work programme.\n5. Consider whether any additional topics should be incorporated into the work programme during the remainder of the municipal year.\n\nFuture scrutiny areas include the Four Courts Redevelopment, youth opportunities, and anti-poverty strategies. The report identifies no direct financial, legal, or environmental implications."
+       }
+      ]
+     },
+     {
+      "title": "Update on Twinning and International Friendship Scrutiny Review",
+      "decision": false,
+      "text": "",
+      "resolved": "",
+      "local": false,
+      "docs": [
+       {
+        "title": "Update on Twinning Review 02.12.26",
+        "url": "https://hastings.moderngov.co.uk/documents/s60467/doc.pdf",
+        "summary": "This report, dated 2 December 2026, updates the Overview and Scrutiny Committee on the Twinning and International Friendship Scrutiny Review. Established by Full Council, the Review Group met in November to define its scope, distinguishing between formal twinning with Dordrecht, Schwerte, Oudenaarde, and Béthune, and friendship links with Sierra Leone and Al Mawasi. The review has entered the evidence-gathering phase, with an evidence session held on 25 November 2026 involving the Hastings Association of Twin Towns and the Friends of Al Mawasi Group.\n\nThe report recommends that the Committee:\n1. Notes the progress made by the Review Group to date.\n2. Notes that the review has now entered the evidence-gathering phase.\n3. Notes that further findings and recommendations will be brought forward following completion of evidence gathering.\n\nThe Review Group is scheduled to report its final findings to Full Council in January 2027. The review aims to improve transparency regarding the Council’s international relationships and community participation."
+       },
+       {
+        "title": "Agreed Twinning Towns Motion",
+        "url": "https://hastings.moderngov.co.uk/documents/s60468/doc.pdf",
+        "summary": "A draft motion for the Hastings Borough Council Overview and Scrutiny Committee, dated 2026-12-02, proposes a review of the town’s international relationships. The document notes that Hastings maintains formal twinning arrangements with Dordrecht (Netherlands), Schwerte (Germany), Oudenaarde (Belgium), and Béthune (France), primarily coordinated by the independent Hastings Association of Twin Towns. It also lists friendship links with Hastings, Sierra Leone, and Al Mawasi, Gaza.\n\nThe proposed motion resolves to set out guiding principles for international partnerships, including public benefit, transparency, and community participation. It requests that the Overview and Scrutiny Committee provide a report to Full Council in January 2027. This report is to detail the Council’s current role, its relationship with external organisations, the status of all recognised links, and how information is made available to the public. The aim is to support Full Council in communicating a clearer, more transparent account of the Council’s approach to international engagement, addressing resident requests for clarity on how these links operate and whether they remain appropriate for Hastings today."
+       }
+      ]
+     }
+    ],
+    "attendance_by_party": [
+     {
+      "party": "Conservative",
+      "present": 0,
+      "apologies": 1,
+      "absent": 0
+     },
+     {
+      "party": "Green Party",
+      "present": 6,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Independent",
+      "present": 0,
+      "apologies": 0,
+      "absent": 1
+     },
+     {
+      "party": "Labour",
+      "present": 1,
+      "apologies": 0,
+      "absent": 0
+     },
+     {
+      "party": "Reform UK",
+      "present": 2,
+      "apologies": 0,
+      "absent": 0
+     }
+    ],
+    "present": [
+     {
+      "name": "Helen Kay",
+      "party": "Labour",
+      "ref": "2320",
+      "url": "/representatives/hastings-borough/helen-kay/"
+     },
+     {
+      "name": "Rob Drew",
+      "party": "Reform UK",
+      "ref": "2807",
+      "url": "/representatives/hastings-borough/rob-drew/"
+     },
+     {
+      "name": "Steph Fawbert",
+      "party": "Green Party",
+      "ref": "2805",
+      "url": "/representatives/hastings-borough/steph-fawbert/"
+     },
+     {
+      "name": "Archie Lauchlan",
+      "party": "Green Party",
+      "ref": "2804",
+      "url": "/representatives/hastings-borough/archie-lauchlan/"
+     },
+     {
+      "name": "Dulcie Reynolds",
+      "party": "Green Party",
+      "ref": "2812",
+      "url": "/representatives/hastings-borough/dulcie-reynolds/"
+     },
+     {
+      "name": "Will Rumfitt",
+      "party": "Green Party",
+      "ref": "2803",
+      "url": "/representatives/hastings-borough/will-rumfitt/"
+     },
+     {
+      "name": "Doreena Ross",
+      "party": "Reform UK",
+      "ref": "2815",
+      "url": "/representatives/hastings-borough/doreena-ross/"
+     },
+     {
+      "name": "Karen Simnett",
+      "party": "Green Party",
+      "ref": "2809",
+      "url": "/representatives/hastings-borough/karen-simnett/"
+     },
+     {
+      "name": "Yunis Smith",
+      "party": "Green Party",
+      "ref": "2310",
+      "url": "/representatives/hastings-borough/yunis-smith/"
+     }
+    ],
+    "apologies": [
+     "Paul Foster (Conservative)"
+    ],
+    "absent": [
+     "Andy Batsford (Independent)"
+    ],
+    "area_councillors": [
+     "Archie Lauchlan",
+     "Doreena Ross",
+     "Dulcie Reynolds",
+     "Helen Kay",
+     "Karen Simnett",
+     "Rob Drew",
+     "Steph Fawbert",
+     "Will Rumfitt",
+     "Yunis Smith"
+    ],
+    "declarations": [],
+    "votes": []
+   }
+  ],
+  "cancelled": [],
+  "late_minutes": [],
+  "ahead": [
+   {
+    "committee": "Full Council",
+    "day": "2026-12-09",
+    "time": "6.00 pm",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=168&MId=5837",
+    "agenda": [
+     {
+      "title": "Announcements from the Mayor and Leader",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Election of the Deputy Mayor",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Questions (if any) from:",
+      "text": "a) Members of the public under Rule 11 b) Councillors under Rule 12",
+      "local": false
+     },
+     {
+      "title": "Hastings Borough Council Local Plan - Submission Update",
+      "text": "",
+      "local": true
+     },
+     {
+      "title": "Appointment of a Youth Champion",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Fees & Charges 2027/28",
+      "text": "",
+      "local": false
+     },
+     {
+      "title": "Membership of Committees",
+      "text": "To give effect to any request received from a political group for a change in their representation on committee(s).",
+      "local": false
+     },
+     {
+      "title": "Reports of Committees",
+      "text": "a) To resolve that the public be excluded from the meeting during the discussion of any items considered while the public were excluded by the relevant committee because it is likely that if members of the public were present there would be disclosure to them of exempt information as defined in the…",
+      "local": true
+     },
+     {
+      "title": "Motion (Rule 14)",
+      "text": "Motion: Community Cohesion, Opposition to Antisemitism and Support for Jewish Self-Determination Proposed by: Cllr Doreena Ross, The Reform Party Seconded by: Cllr Paul Foster, The Conservative Party This Council notes that: Hastings Borough Council is committed to equality, inclusion and fostering…",
+      "local": true
+     },
+     {
+      "title": "Cabinet agendas- 9th November 2026",
+      "text": "",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Audit Committee",
+    "day": "2026-12-10",
+    "time": "6.00 pm",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=158&MId=5844",
+    "agenda": [
+     {
+      "title": "Treasury Management Update – 2026/27 Quarter 2",
+      "text": "(Kit Wheeler, Chief Finance Officer)",
+      "local": false
+     },
+     {
+      "title": "Internal Audit Progress Report - Quarter 2 (July 2026 - September 2026)",
+      "text": "(Mark Winton, Chief Internal Auditor)",
+      "local": false
+     },
+     {
+      "title": "External Auditor's Annual Report (Value for Money) Year ending 31 March 2026 (2025/26)",
+      "text": "(Kit Wheeler, Chief Finance Officer)",
+      "local": false
+     },
+     {
+      "title": "External Audit- Audit Findings Report 2025/26",
+      "text": "(Kit Wheeler, Chief Finance Officer)",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Charity Committee",
+    "day": "2026-12-14",
+    "time": "6.00 pm",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=172&MId=5856",
+    "agenda": [
+     {
+      "title": "Foreshore Trust Finance Monitoring Report to Period 7 2026/27",
+      "text": "(Louise Hutton, Finance Business Partner)",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   },
+   {
+    "committee": "Charity Committee",
+    "day": "2026-12-14",
+    "time": "6.30 pm",
+    "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=172&MId=5934",
+    "agenda": [
+     {
+      "title": "Foreshore Trust - Annual Report and Final Accounts 2025/26",
+      "text": "(Louise Hutton, Finance Business Partner)",
+      "local": false
+     }
+    ],
+    "agenda_published": true
+   }
+  ],
+  "ombudsman": [],
+  "members_url": "https://hastings.moderngov.co.uk/mgMemberIndex.aspx",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
+  "url": "https://theknowledgecabinet.github.io/hastings-news/accountability/week/2026-12-05/hastings-borough/",
+  "path": "/accountability/week/2026-12-05/hastings-borough/"
+ },
  "2026-11-28/east-sussex-county": {
   "subject": "east-sussex-county",
   "kind": "council",
