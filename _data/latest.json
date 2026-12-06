@@ -1,8 +1,8 @@
 {
- "day": "2026-12-05",
- "label": "Saturday 5 December 2026",
- "issue": 46,
- "edition_label": "Evening edition",
+ "day": "2026-12-06",
+ "label": "Sunday 6 December 2026",
+ "issue": 47,
+ "edition_label": "Morning edition",
  "forecast": [
   {
    "day": "2026-12-06",
@@ -50,78 +50,38 @@
    "name": "morning",
    "label": "Morning edition",
    "weather": {
-    "day": "2026-12-05",
-    "code": 3,
-    "words": "cloudy",
-    "icon": "☁️",
-    "high": 9,
-    "low": 8,
-    "rain_chance": 0,
-    "rain_mm": 0.0,
-    "wind": 5,
-    "gusts": 11,
-    "direction": "north-easterly",
-    "sunrise": "07:43",
-    "sunset": "15:53",
-    "summary": "Cloudy. A high of 9°C and a low of 8°C, light winds from the north east. Sunrise 07:43, sunset 15:53."
-   }
-  },
-  {
-   "name": "midday",
-   "label": "Midday edition",
-   "weather": {
-    "day": "2026-12-05",
-    "code": 3,
-    "words": "cloudy",
-    "icon": "☁️",
-    "high": 9,
-    "low": 8,
-    "rain_chance": 0,
-    "rain_mm": 0.0,
-    "wind": 5,
-    "gusts": 11,
-    "direction": "north-easterly",
-    "sunrise": "07:43",
-    "sunset": "15:53",
-    "summary": "Cloudy. A high of 9°C and a low of 8°C, light winds from the north east. Sunrise 07:43, sunset 15:53."
-   }
-  },
-  {
-   "name": "evening",
-   "label": "Evening edition",
-   "weather": {
     "day": "2026-12-06",
-    "code": 3,
-    "words": "cloudy",
-    "icon": "☁️",
+    "code": 51,
+    "words": "light drizzle",
+    "icon": "🌦️",
     "high": 9,
-    "low": 8,
+    "low": 7,
     "rain_chance": 0,
-    "rain_mm": 0.0,
+    "rain_mm": 0.1,
     "wind": 10,
-    "gusts": 21,
-    "direction": "north-easterly",
+    "gusts": 20,
+    "direction": "easterly",
     "sunrise": "07:44",
     "sunset": "15:52",
-    "summary": "Cloudy. A high of 9°C and a low of 8°C, a moderate breeze from the north east. Sunrise 07:44, sunset 15:52."
+    "summary": "Light drizzle possible (0% chance). A high of 9°C and a low of 7°C, a moderate breeze from the east. Sunrise 07:44, sunset 15:52."
    }
   }
  ],
  "weather": {
   "day": "2026-12-06",
-  "code": 3,
-  "words": "cloudy",
-  "icon": "☁️",
+  "code": 51,
+  "words": "light drizzle",
+  "icon": "🌦️",
   "high": 9,
-  "low": 8,
+  "low": 7,
   "rain_chance": 0,
-  "rain_mm": 0.0,
+  "rain_mm": 0.1,
   "wind": 10,
-  "gusts": 21,
-  "direction": "north-easterly",
+  "gusts": 20,
+  "direction": "easterly",
   "sunrise": "07:44",
   "sunset": "15:52",
-  "summary": "Cloudy. A high of 9°C and a low of 8°C, a moderate breeze from the north east. Sunrise 07:44, sunset 15:52."
+  "summary": "Light drizzle possible (0% chance). A high of 9°C and a low of 7°C, a moderate breeze from the east. Sunrise 07:44, sunset 15:52."
  },
  "briefing": {
   "day": "2026-12-05",
@@ -143,6 +103,11 @@
   "title": "Hastings line opens in stages from the north"
  },
  "days": [
+  {
+   "day": "2026-12-06",
+   "url": "/2026/12/06/",
+   "label": "Sun 6 Dec"
+  },
   {
    "day": "2026-12-05",
    "url": "/2026/12/05/",
@@ -207,11 +172,6 @@
    "day": "2026-11-23",
    "url": "/2026/11/23/",
    "label": "Mon 23 Nov"
-  },
-  {
-   "day": "2026-11-22",
-   "url": "/2026/11/22/",
-   "label": "Sun 22 Nov"
   }
  ]
 }
