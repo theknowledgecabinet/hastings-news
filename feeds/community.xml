@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:36:52 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:09:03 +0000</lastBuildDate>
+  <item>
+    <title>The Bookkeeper: A decade of second-hand books in St Leonards</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/07/the-bookkeeper-a-decade-of-second-hand-books-in-st-leonards/</link>
+    <guid isPermaLink="false">story-353</guid>
+    <pubDate>Mon, 07 Dec 2026 07:09:03 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>The Bookkeeper, a second-hand bookshop on King’s Road in St Leonards, has become a local fixture since opening in 2015. Co-founder Carol Dennard says the shop began when her partner Roger inherited a large collection of books from his late cousin, a journalist. With their son Robert, who had recently returned to Hastings from university, they decided to open a shop rather than discard the collection.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/353/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>St Leonards gallery hosts retrospective of Welsh artist George Poole</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/05/st-leonards-gallery-hosts-retrospective-of-welsh-artist-george-poole/</link>
@@ -529,16 +540,6 @@
     <description>Drawing Life, run by Judy Parkinson, is hosting a Christmas exhibition at Electro Studios in St Leonards on 4, 5 and 6 December. The show features artworks created this year by unpaid carers and the people they care for.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/282/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Snow White panto returns to The White Rock this Christmas</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/25/snow-white-panto-returns-to-the-white-rock-this-christmas/</link>
-    <guid isPermaLink="false">story-278</guid>
-    <pubDate>Wed, 25 Nov 2026 18:41:46 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The White Rock in Hastings is set to host its Christmas panto, Snow White, from Saturday 12 December 2026 to Sunday 3 January 2027. The production features a cast led by Shona McGarty, who plays Snow White, and Matt Terry, who takes the role of Prince Henry.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/278/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
     </media:content>
   </item>
 </channel>

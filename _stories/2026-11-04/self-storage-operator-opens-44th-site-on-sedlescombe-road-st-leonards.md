@@ -54,6 +54,10 @@ image:
   page: ''
   default: false
 checked: '2026-11-04T12:49:31+00:00'
+related:
+- url: /2026/12/07/the-bookkeeper-a-decade-of-second-hand-books-in-st-leonards/
+  title: 'The Bookkeeper: A decade of second-hand books in St Leonards'
+  day: '2026-12-07'
 ---
 {% raw %}
 Self-storage specialist Cuboid Self Storage has opened its second site in Sussex, on Sedlescombe Road in St Leonards-on-Sea. The facility opened on 1 November and is the company's 44th site nationwide, joining its existing facility in Shoreham.

@@ -6,7 +6,28 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:36:52 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:09:03 +0000</lastBuildDate>
+  <item>
+    <title>The Bookkeeper: A decade of second-hand books in St Leonards</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/07/the-bookkeeper-a-decade-of-second-hand-books-in-st-leonards/</link>
+    <guid isPermaLink="false">story-353</guid>
+    <pubDate>Mon, 07 Dec 2026 07:09:03 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>The Bookkeeper, a second-hand bookshop on King’s Road in St Leonards, has become a local fixture since opening in 2015. Co-founder Carol Dennard says the shop began when her partner Roger inherited a large collection of books from his late cousin, a journalist. With their son Robert, who had recently returned to Hastings from university, they decided to open a shop rather than discard the collection.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/353/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>On this day, 1870: SER trains finally reach St Leonards Warrior Square</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/on-this-day/2026-12-07/</link>
+    <guid isPermaLink="false">otd-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+    <category>On this day</category>
+    <description>On 5 December 1870, a long-standing dispute between the South Eastern Railway (SER) and the London, Brighton and South Coast Railway (LB&amp;SCR) was finally resolved. The SER was officially allowed to run trains to St Leonards Warrior Square, ending years of friction between the two rival companies.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/onthisday/37/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
   <item>
     <title>St Leonards gallery hosts retrospective of Welsh artist George Poole</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/05/st-leonards-gallery-hosts-retrospective-of-welsh-artist-george-poole/</link>
@@ -841,26 +862,6 @@
     <description>The Local Government and Social Care Ombudsman has upheld a complaint against East Sussex County Council regarding the handling of a child’s special educational needs.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/279/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>On this day, 1846: Hastings line opens in stages from the north</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/on-this-day/2026-11-26/</link>
-    <guid isPermaLink="false">otd-2026-11-26</guid>
-    <pubDate>Thu, 26 Nov 2026 07:00:00 +0000</pubDate>
-    <category>On this day</category>
-    <description>This week in 1846, the Hastings line of the South Eastern Railway opened in stages from the north, with the first section commencing on 25 November. The line was later extended from Robertsbridge to Battle on 18 January 1852. It served as a terminus for only a month before the line was completed to Bopeep Junction on 18 February 1852.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/onthisday/36/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-    </media:content>
-  </item>
-  <item>
-    <title>Snow White panto returns to The White Rock this Christmas</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/25/snow-white-panto-returns-to-the-white-rock-this-christmas/</link>
-    <guid isPermaLink="false">story-278</guid>
-    <pubDate>Wed, 25 Nov 2026 18:41:46 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The White Rock in Hastings is set to host its Christmas panto, Snow White, from Saturday 12 December 2026 to Sunday 3 January 2027. The production features a cast led by Shona McGarty, who plays Snow White, and Matt Terry, who takes the role of Prince Henry.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/278/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
     </media:content>
   </item>
 </channel>

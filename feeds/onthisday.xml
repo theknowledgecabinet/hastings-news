@@ -6,7 +6,17 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/onthisday.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 26 Nov 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <item>
+    <title>On this day, 1870: SER trains finally reach St Leonards Warrior Square</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/on-this-day/2026-12-07/</link>
+    <guid isPermaLink="false">otd-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+    <category>On this day</category>
+    <description>On 5 December 1870, a long-standing dispute between the South Eastern Railway (SER) and the London, Brighton and South Coast Railway (LB&amp;SCR) was finally resolved. The SER was officially allowed to run trains to St Leonards Warrior Square, ending years of friction between the two rival companies.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/onthisday/37/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
   <item>
     <title>On this day, 1846: Hastings line opens in stages from the north</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/on-this-day/2026-11-26/</link>

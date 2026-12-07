@@ -55,6 +55,9 @@ image:
   default: false
 checked: '2026-11-29T12:37:19+00:00'
 related:
+- url: /2026/12/07/the-bookkeeper-a-decade-of-second-hand-books-in-st-leonards/
+  title: 'The Bookkeeper: A decade of second-hand books in St Leonards'
+  day: '2026-12-07'
 - url: /2026/10/29/hastings-butcher-releases-calendar-of-12-butchers-for-mental-health-uk/
   title: Hastings butcher releases calendar of 12 butchers for Mental Health UK
   day: '2026-10-29'
