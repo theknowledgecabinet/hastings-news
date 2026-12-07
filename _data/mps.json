@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "29 votes, 8 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "31 votes, 8 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,9 +75,9 @@
     ]
    }
   ],
-  "checked": "2026-12-07T22:02:57+00:00",
+  "checked": "2026-12-07T22:33:49+00:00",
   "last30": {
-   "vote": 29,
+   "vote": 31,
    "speech": 3,
    "question": 4,
    "answer": 5,
@@ -87,6 +87,51 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-07",
+    "items": [
+     {
+      "kind": "vote",
+      "title": "European Partnership Bill Second Reading - Reasoned Amendment",
+      "url": "https://votes.parliament.uk/votes/commons/division/2518",
+      "line": "Vote: European Partnership Bill Second Reading - Reasoned Amendment: voted No; defeated 116 to 400.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 116,
+      "noes": 400,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "European Partnership Bill: Second Reading",
+      "url": "https://votes.parliament.uk/votes/commons/division/2519",
+      "line": "Vote: European Partnership Bill: Second Reading: voted Aye; passed 397 to 116.",
+      "how": "Aye",
+      "teller": false,
+      "result": "passed",
+      "ayes": 397,
+      "noes": 116,
+      "against_party": false,
+      "party_side": "Aye",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     }
+    ]
+   },
    {
     "day": "2026-12-04",
     "items": [
@@ -1683,6 +1728,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 50 Commons votes recorded since 3 November 2026, they voted in 42 (84%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 52 Commons votes recorded since 3 November 2026, they voted in 44 (85%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
  }
 }
