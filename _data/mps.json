@@ -12,7 +12,28 @@
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
   "last30_text": "29 votes, 8 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
-  "committees": [],
+  "committees": [
+   {
+    "name": "Environment, Food and Rural Affairs Committee",
+    "since": "2026-10-26",
+    "info": null
+   },
+   {
+    "name": "Statutory Instruments (Joint Committee)",
+    "since": "2025-06-02",
+    "info": null
+   },
+   {
+    "name": "Statutory Instruments (Select Committee)",
+    "since": "2025-06-02",
+    "info": null
+   },
+   {
+    "name": "National Policy Statement for Data Centres Committee",
+    "since": "2026-11-11",
+    "info": null
+   }
+  ],
   "government_posts": [],
   "opposition_posts": [],
   "other_posts": [],
@@ -54,7 +75,7 @@
     ]
    }
   ],
-  "checked": "2026-12-07T02:13:23+00:00",
+  "checked": "2026-12-07T03:20:54+00:00",
   "last30": {
    "vote": 29,
    "speech": 3,
