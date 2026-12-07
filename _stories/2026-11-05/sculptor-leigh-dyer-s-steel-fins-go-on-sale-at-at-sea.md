@@ -56,15 +56,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/07/sculpture-unveiled-for-hastings-guitarist-andy-neate/
+  title: Sculpture unveiled for Hastings guitarist Andy Neate
+  day: '2026-12-07'
 - url: /2026/11/23/hastings-arts-forum-opens-made-for-giving-popup-shop/
   title: Hastings Arts Forum opens Made for Giving popup shop
   day: '2026-11-23'
 - url: /2026/11/06/seagull-artist-s-gull-version-masterpieces-on-show-in-crown-pub/
   title: Seagull artist's gull-version masterpieces on show in Crown pub
   day: '2026-11-06'
-- url: /2026/11/28/hastings-old-town-landmark-property-goes-to-auction/
-  title: Hastings Old Town landmark property goes to auction
-  day: '2026-11-28'
 ---
 {% raw %}
 The metal sculptor behind several well-known works around Hastings has opened a new line for sale at the At Sea gallery in the Old Town.

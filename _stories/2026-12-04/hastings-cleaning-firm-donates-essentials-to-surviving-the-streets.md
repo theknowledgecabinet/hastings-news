@@ -64,6 +64,9 @@ related:
 - url: /2026/11/21/hastings-water-supply-under-pressure-as-reservoir-stands-at-41-per/
   title: Hastings water supply under pressure as reservoir stands at 41 per cent
   day: '2026-11-21'
+- url: /2026/12/07/disabled-facilities-grants-help-residents-stay-at-home/
+  title: Disabled facilities grants help residents stay at home
+  day: '2026-12-07'
 ---
 {% raw %}
 Hastings-based specialist cleaning company DC Group has donated essential items to the local charity Surviving the Streets. The charity’s food bank was running low on supplies, prompting the donation.

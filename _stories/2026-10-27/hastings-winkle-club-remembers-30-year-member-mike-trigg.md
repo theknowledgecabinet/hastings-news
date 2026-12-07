@@ -57,6 +57,9 @@ related:
 - url: /2026/12/04/hastings-tree-of-light-publishes-new-dedications-to-loved-ones/
   title: Hastings Tree of Light publishes new dedications to loved ones
   day: '2026-12-04'
+- url: /2026/12/07/sculpture-unveiled-for-hastings-guitarist-andy-neate/
+  title: Sculpture unveiled for Hastings guitarist Andy Neate
+  day: '2026-12-07'
 ---
 {% raw %}
 The Hastings Winkle Club has paid tribute to Mike Trigg, a committee member for more than 30 years who died on 6 October.

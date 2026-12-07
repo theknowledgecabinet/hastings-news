@@ -62,12 +62,12 @@ related:
 - url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
   title: Hastings council to consider Age Friendly strategy for older residents
   day: '2026-11-04'
+- url: /2026/12/07/disabled-facilities-grants-help-residents-stay-at-home/
+  title: Disabled facilities grants help residents stay at home
+  day: '2026-12-07'
 - url: /2026/11/05/gp-link-worker-helping-hastings-residents-with-long-term-conditions/
   title: GP link worker helping Hastings residents with long-term conditions get active
   day: '2026-11-05'
-- url: /2026/11/19/police-appeal-for-witnesses-after-alleged-assault-in-hastings-town/
-  title: Police appeal for witnesses after alleged assault in Hastings town centre
-  day: '2026-11-19'
 ---
 {% raw %}
 A new support group for residents who use wheelchairs or mobility scooters is being launched in Hastings.
