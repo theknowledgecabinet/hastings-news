@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "31 votes, 8 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "31 votes, 9 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,7 +75,7 @@
     ]
    }
   ],
-  "checked": "2026-12-08T09:03:21+00:00",
+  "checked": "2026-12-08T17:08:16+00:00",
   "last30": {
    "vote": 31,
    "speech": 3,
@@ -83,10 +83,35 @@
    "answer": 5,
    "edm": 0,
    "interest": 0,
-   "missed": 8,
+   "missed": 9,
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "vote",
+      "title": "Northern Ireland poll (criteria and evidence): Ten Minute Rule",
+      "url": "https://votes.parliament.uk/votes/commons/division/2520",
+      "line": "Vote: Northern Ireland poll (criteria and evidence): Ten Minute Rule: did not vote; defeated 38 to 162.",
+      "how": "did not vote",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 38,
+      "noes": 162,
+      "against_party": false,
+      "party_side": null,
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     }
+    ]
+   },
    {
     "day": "2026-12-07",
     "items": [
@@ -1728,6 +1753,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 52 Commons votes recorded since 3 November 2026, they voted in 44 (85%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 53 Commons votes recorded since 3 November 2026, they voted in 44 (83%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
  }
 }
