@@ -1392,7 +1392,7 @@
   "since": "2026-05-07",
   "email": "cllr.mark.estcourt@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/mark-estcourt/",
-  "attendance_text": "13 of 14 meetings (93%)",
+  "attendance_text": "14 of 15 meetings (93%)",
   "committees": [
    {
     "id": "133",
@@ -1420,8 +1420,8 @@
    }
   ],
   "tally": {
-   "expected": 14,
-   "present": 13,
+   "expected": 15,
+   "present": 14,
    "apologies": 1,
    "absent": 0,
    "attended": 6,
@@ -1439,6 +1439,33 @@
    }
   ],
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Cabinet",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=133&MId=6792&Ver=4",
+      "business": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust",
+       "To agree which items are to be reported to the County Council"
+      ],
+      "decided": [
+       "East Sussex County Council's draft response to the Government's invitation for representations on its provisional decision for local government reorganisation (LGR) in East Sussex and Brighton and Hove",
+       "Council Monitoring Report - Q2 2026/27",
+       "Reconciling Policy, Performance and Resources (RPPR) - update on planning for 2027/28 and beyond",
+       "Treasury Management – Stewardship Report 2025/26 and Mid-Year Review 2026/27",
+       "Annual Accounts for Lewes Public Library and Museum Charitable Trust"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -1874,7 +1901,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5322",
   "also": [],
   "ref_raw": "5322",
-  "summary": "Mark Estcourt is a Reform UK councillor for Hastings - Hollington and Wishing Tree on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Adult Social Care and Health. In the last 12 months they were expected at 14 meetings and attended 13 (93%). The comparable figure is 83% for all East Sussex County Council councillors in this area and 90% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Mark Estcourt is a Reform UK councillor for Hastings - Hollington and Wishing Tree on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Adult Social Care and Health. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 83% for all East Sussex County Council councillors in this area and 90% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
  },
  "escc-5295": {
   "name": "Karen Simnett",
@@ -1919,7 +1946,7 @@
    "present": 6,
    "apologies": 2,
    "absent": 0,
-   "attended": 2,
+   "attended": 3,
    "substitute": 1,
    "declarations": 0,
    "votes": 2
@@ -1927,6 +1954,28 @@
   "rate": 75,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-08",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Lead Member for Resources and Climate Resilience",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=158&MId=6957&Ver=4",
+      "business": [
+       "Decisions made by the Lead Cabinet Member on 15 September 2026",
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification - Exempt Information"
+      ],
+      "decided": [
+       "East Sussex County Council Strategic Asset Plan 2026-2029",
+       "Schools Catering Services for East Sussex County Council: Capital Investment Modification"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-01",
     "items": [
@@ -2186,7 +2235,7 @@
    }
   ],
   "ref_raw": "5295",
-  "summary": "Karen Simnett is a Green Party councillor for Hastings - Maze Hill and West St Leonards on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 8 meetings and attended 6 (75%). The comparable figure is 83% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 3 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
+  "summary": "Karen Simnett is a Green Party councillor for Hastings - Maze Hill and West St Leonards on East Sussex County Council, a councillor since May 2026. In the last 12 months they were expected at 8 meetings and attended 6 (75%). The comparable figure is 83% for all East Sussex County Council councillors in this area and 79% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 4 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They took part in 2 named votes, voting the same way as most of their party group in 2."
  },
  "escc-2302": {
   "name": "Julia Hilton",
@@ -3477,9 +3526,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -3888,9 +3936,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -4212,7 +4259,7 @@
    "absent": 0,
    "attended": 0,
    "substitute": 0,
-   "declarations": 0,
+   "declarations": 1,
    "votes": 0
   },
   "rate": 86,
@@ -4250,9 +4297,8 @@
       "how": "present",
       "role": "Chair",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -4262,6 +4308,12 @@
        "Planning Appeals and Delegated Decisions"
       ],
       "decided": []
+     },
+     {
+      "kind": "declaration",
+      "committee": "Planning Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
+      "text": "Councillor Minute Interest Smith Minute 36a (Agenda item 4a) Personal (Prejudicial) – Member of the management of the East Sussex Islamic Association."
      }
     ]
    },
@@ -4646,7 +4698,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2310",
   "also": [],
   "ref_raw": "2310",
-  "summary": "Yunis Smith is a Green Party councillor for Baird on Hastings Borough Council. Their posts: Migrant Champion. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 3 committees and bodies, chairing Planning Committee."
+  "summary": "Yunis Smith is a Green Party councillor for Baird on Hastings Borough Council. Their posts: Migrant Champion. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 3 committees and bodies, chairing Planning Committee. They declared an interest at 1 meeting."
  },
  "hbc-2804": {
   "name": "Archie Lauchlan",
@@ -4817,9 +4869,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -5905,7 +5956,7 @@
    "absent": 0,
    "attended": 1,
    "substitute": 0,
-   "declarations": 0,
+   "declarations": 1,
    "votes": 0
   },
   "rate": 87,
@@ -5961,9 +6012,8 @@
       "how": "present",
       "role": "Vice-Chair",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -5973,6 +6023,12 @@
        "Planning Appeals and Delegated Decisions"
       ],
       "decided": []
+     },
+     {
+      "kind": "declaration",
+      "committee": "Planning Committee",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
+      "text": "Fawbert Minute 39 (Agenda item 5a) Personal (Prejudicial) – daughter had previously worked at the premises."
      }
     ]
    },
@@ -6247,7 +6303,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2805",
   "also": [],
   "ref_raw": "2805",
-  "summary": "Steph Fawbert is a Green Party councillor for Castle on Hastings Borough Council, a councillor since May 2026. Their posts: Heritage Champion. In the last 12 months they were expected at 15 meetings and attended 13 (87%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies."
+  "summary": "Steph Fawbert is a Green Party councillor for Castle on Hastings Borough Council, a councillor since May 2026. Their posts: Heritage Champion. In the last 12 months they were expected at 15 meetings and attended 13 (87%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 1 meeting."
  },
  "hbc-2313": {
   "name": "Adele Bates",
@@ -7985,9 +8041,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -8768,9 +8823,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -9421,9 +9475,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -13603,9 +13656,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",
@@ -14173,9 +14225,8 @@
       "how": "present",
       "role": "Committee Member",
       "committee": "Planning Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936",
+      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=5936&Ver=4",
       "business": [
-       "MATERIAL PLANNING CONSIDERATIONS",
        "Planning applications attracting a petition",
        "Hastings Mosque, Mercatoria, St Leonards-on-sea (HS/FA/26/00140)",
        "Land adjacent to 33 Nelson Road (rear of 133 Milward Road), Hastings (HS/FA/25/00741)",

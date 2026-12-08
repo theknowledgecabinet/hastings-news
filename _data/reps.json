@@ -11,7 +11,7 @@
    "contact": "https://members.parliament.uk/member/5192/contact",
    "parliament": "https://members.parliament.uk/member/5192",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "last30_text": "31 votes, 9 votes missed, 3 contributions, 4 written questions, 5 answers received"
+   "last30_text": "32 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received"
   }
  ],
  "councils": [],
@@ -88,7 +88,7 @@
     "contact": "https://members.parliament.uk/member/5192/contact",
     "parliament": "https://members.parliament.uk/member/5192",
     "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-    "last30_text": "31 votes, 9 votes missed, 3 contributions, 4 written questions, 5 answers received"
+    "last30_text": "32 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received"
    },
    "sections": [
     {
@@ -689,7 +689,7 @@
          "since": "2026-05-07",
          "email": "cllr.mark.estcourt@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/mark-estcourt/",
-         "attendance_text": "13 of 14 meetings (93%)"
+         "attendance_text": "14 of 15 meetings (93%)"
         }
        ]
       },
@@ -848,7 +848,7 @@
          "since": "2026-05-07",
          "email": "cllr.mark.estcourt@eastsussex.gov.uk",
          "url": "/representatives/east-sussex-county/mark-estcourt/",
-         "attendance_text": "13 of 14 meetings (93%)"
+         "attendance_text": "14 of 15 meetings (93%)"
         }
        ]
       },

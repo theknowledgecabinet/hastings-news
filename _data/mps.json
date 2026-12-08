@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "31 votes, 9 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "32 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,21 +75,81 @@
     ]
    }
   ],
-  "checked": "2026-12-08T19:48:48+00:00",
+  "checked": "2026-12-08T20:20:55+00:00",
   "last30": {
-   "vote": 31,
+   "vote": 32,
    "speech": 3,
    "question": 4,
    "answer": 5,
    "edm": 0,
    "interest": 0,
-   "missed": 9,
+   "missed": 11,
    "against_party": 0
   },
   "days": [
    {
     "day": "2026-12-08",
     "items": [
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (a)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2521",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (a): voted No; defeated 114 to 305.",
+      "how": "No",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 114,
+      "noes": 305,
+      "against_party": false,
+      "party_side": "No",
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2522",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b): did not vote; defeated 9 to 360.",
+      "how": "did not vote",
+      "teller": false,
+      "result": "defeated",
+      "ayes": 9,
+      "noes": 360,
+      "against_party": false,
+      "party_side": null,
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
+     {
+      "kind": "vote",
+      "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
+      "url": "https://votes.parliament.uk/votes/commons/division/2523",
+      "line": "Vote: Restoration and Renewal of the Palace of Westminster Programme (Motion): did not vote; passed 324 to 112.",
+      "how": "did not vote",
+      "teller": false,
+      "result": "passed",
+      "ayes": 324,
+      "noes": 112,
+      "against_party": false,
+      "party_side": null,
+      "text": null,
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": null
+     },
      {
       "kind": "vote",
       "title": "Northern Ireland poll (criteria and evidence): Ten Minute Rule",
@@ -1753,6 +1813,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 53 Commons votes recorded since 3 November 2026, they voted in 44 (83%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 56 Commons votes recorded since 3 November 2026, they voted in 45 (80%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
  }
 }
