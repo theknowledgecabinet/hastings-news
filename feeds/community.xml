@@ -6,7 +6,17 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:08:59 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 18:38:57 +0000</lastBuildDate>
+  <item>
+    <title>Hastings Ore WI raises £1,390 for Children in Need</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/08/hastings-ore-wi-raises-1-390-for-children-in-need/</link>
+    <guid isPermaLink="false">story-359</guid>
+    <pubDate>Tue, 08 Dec 2026 18:38:57 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Seventeen members of the Hastings Ore Women&#x27;s Institute raised £1,390 for BBC Children in Need during a 5k sponsored walk around Alexandra Park on 17 November.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/abstract/story-359/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+    </media:content>
+  </item>
   <item>
     <title>East Sussex Healthcare Trust Board meeting to be held online</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/08/east-sussex-healthcare-trust-board-meeting-to-be-held-online/</link>
@@ -528,17 +538,6 @@
     <category>Community &amp; people</category>
     <description>A new youth hub has opened at 6-7 Cornwallis Street in Hastings. The Department for Work and Pensions (DWP) said the facility is open Monday to Friday and is part of a government plan to deliver a youth hub in every area of the UK.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/289/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings United boss Ronnie Dolan confident of turnaround after slump</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/27/hastings-united-boss-ronnie-dolan-confident-of-turnaround-after-slump/</link>
-    <guid isPermaLink="false">story-288</guid>
-    <pubDate>Fri, 27 Nov 2026 12:38:52 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Hastings United manager Ronnie Dolan says the team will &quot;start firing again&quot; as they look to end a slump that has seen them lose five Isthmian League East games in six.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/288/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

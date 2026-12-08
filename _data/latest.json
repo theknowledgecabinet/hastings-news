@@ -2,7 +2,7 @@
  "day": "2026-12-08",
  "label": "Tuesday 8 December 2026",
  "issue": 49,
- "edition_label": "Morning edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-12-08",
@@ -65,6 +65,11 @@
     "sunset": "15:52",
     "summary": "Light drizzle possible (53% chance). A high of 8°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": null
   }
  ],
  "weather": {
