@@ -12,9 +12,9 @@
    "high": 9,
    "low": 6,
    "rain_chance": 41,
-   "rain_mm": 0.6,
-   "wind": 8,
-   "gusts": 16,
+   "rain_mm": 0.5,
+   "wind": 9,
+   "gusts": 18,
    "direction": "westerly",
    "sunrise": "07:46",
    "sunset": "15:52",
@@ -31,7 +31,7 @@
    "high": 11,
    "low": 9,
    "rain_chance": 43,
-   "rain_mm": 0.9,
+   "rain_mm": 0.2,
    "wind": 11,
    "gusts": 22,
    "direction": "westerly",
@@ -96,10 +96,10 @@
   "length": "5 min"
  },
  "video": {
-  "id": "suKFuCPqqQU",
-  "day": "2026-12-07",
-  "title": "Hastings Daily evening briefing, Monday 7 December",
-  "thumb": "/assets/video/2026-12-07.jpg"
+  "id": "s8j-a0AZTAU",
+  "day": "2026-12-08",
+  "title": "Hastings Daily evening briefing, Tuesday 8 December",
+  "thumb": "/assets/video/2026-12-08.jpg"
  },
  "otd": {
   "day": "2026-12-07",
