@@ -1,8 +1,8 @@
 {
- "day": "2026-12-07",
- "label": "Monday 7 December 2026",
- "issue": 48,
- "edition_label": "Evening edition",
+ "day": "2026-12-08",
+ "label": "Tuesday 8 December 2026",
+ "issue": 49,
+ "edition_label": "Morning edition",
  "forecast": [
   {
    "day": "2026-12-08",
@@ -50,78 +50,38 @@
    "name": "morning",
    "label": "Morning edition",
    "weather": {
-    "day": "2026-12-07",
-    "code": 3,
-    "words": "cloudy",
-    "icon": "☁️",
-    "high": 8,
-    "low": 6,
-    "rain_chance": 0,
-    "rain_mm": 0.0,
-    "wind": 8,
-    "gusts": 17,
-    "direction": "easterly",
-    "sunrise": "07:45",
-    "sunset": "15:52",
-    "summary": "Cloudy. A high of 8°C and a low of 6°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52."
-   }
-  },
-  {
-   "name": "midday",
-   "label": "Midday edition",
-   "weather": {
-    "day": "2026-12-07",
-    "code": 3,
-    "words": "cloudy",
-    "icon": "☁️",
-    "high": 8,
-    "low": 5,
-    "rain_chance": 0,
-    "rain_mm": 0.0,
-    "wind": 8,
-    "gusts": 17,
-    "direction": "easterly",
-    "sunrise": "07:45",
-    "sunset": "15:52",
-    "summary": "Cloudy. A high of 8°C and a low of 5°C, a moderate breeze from the east. Sunrise 07:45, sunset 15:52."
-   }
-  },
-  {
-   "name": "evening",
-   "label": "Evening edition",
-   "weather": {
     "day": "2026-12-08",
-    "code": 53,
-    "words": "drizzle",
+    "code": 51,
+    "words": "light drizzle",
     "icon": "🌦️",
-    "high": 9,
+    "high": 8,
     "low": 6,
-    "rain_chance": 14,
-    "rain_mm": 1.3,
+    "rain_chance": 53,
+    "rain_mm": 0.3,
     "wind": 7,
-    "gusts": 15,
+    "gusts": 14,
     "direction": "westerly",
     "sunrise": "07:46",
     "sunset": "15:52",
-    "summary": "Drizzle possible (14% chance). A high of 9°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
+    "summary": "Light drizzle possible (53% chance). A high of 8°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
    }
   }
  ],
  "weather": {
   "day": "2026-12-08",
-  "code": 53,
-  "words": "drizzle",
+  "code": 51,
+  "words": "light drizzle",
   "icon": "🌦️",
-  "high": 9,
+  "high": 8,
   "low": 6,
-  "rain_chance": 14,
-  "rain_mm": 1.3,
+  "rain_chance": 53,
+  "rain_mm": 0.3,
   "wind": 7,
-  "gusts": 15,
+  "gusts": 14,
   "direction": "westerly",
   "sunrise": "07:46",
   "sunset": "15:52",
-  "summary": "Drizzle possible (14% chance). A high of 9°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
+  "summary": "Light drizzle possible (53% chance). A high of 8°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
  },
  "briefing": {
   "day": "2026-12-07",
@@ -143,6 +103,11 @@
   "title": "SER trains finally reach St Leonards Warrior Square"
  },
  "days": [
+  {
+   "day": "2026-12-08",
+   "url": "/2026/12/08/",
+   "label": "Tue 8 Dec"
+  },
   {
    "day": "2026-12-07",
    "url": "/2026/12/07/",
@@ -207,11 +172,6 @@
    "day": "2026-11-25",
    "url": "/2026/11/25/",
    "label": "Wed 25 Nov"
-  },
-  {
-   "day": "2026-11-24",
-   "url": "/2026/11/24/",
-   "label": "Tue 24 Nov"
   }
  ]
 }

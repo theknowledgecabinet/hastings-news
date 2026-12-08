@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 07 Dec 2026 18:38:44 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:08:59 +0000</lastBuildDate>
+  <item>
+    <title>East Sussex Healthcare Trust Board meeting to be held online</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/08/east-sussex-healthcare-trust-board-meeting-to-be-held-online/</link>
+    <guid isPermaLink="false">story-357</guid>
+    <pubDate>Tue, 08 Dec 2026 07:08:59 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>The East Sussex Healthcare NHS Trust has announced that its next public Trust Board Meeting will be held online.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/357/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Ore community centre hosts free Christmas fair for families</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/07/ore-community-centre-hosts-free-christmas-fair-for-families/</link>
@@ -529,16 +540,6 @@
     <description>Hastings United manager Ronnie Dolan says the team will &quot;start firing again&quot; as they look to end a slump that has seen them lose five Isthmian League East games in six.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/288/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>East Sussex Healthcare NHS Trust asks visitors to wear masks amid respiratory rise</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/27/east-sussex-healthcare-nhs-trust-asks-visitors-to-wear-masks-amid/</link>
-    <guid isPermaLink="false">story-287</guid>
-    <pubDate>Fri, 27 Nov 2026 12:38:37 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>East Sussex Healthcare NHS Trust has asked people to wear face masks in some areas of its hospitals.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/287/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
     </media:content>
   </item>
 </channel>

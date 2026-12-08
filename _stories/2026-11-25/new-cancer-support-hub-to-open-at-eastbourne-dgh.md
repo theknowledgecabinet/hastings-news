@@ -59,12 +59,12 @@ related:
 - url: /2026/12/04/east-sussex-healthcare-trust-confirms-eastbourne-maternity-unit-rated/
   title: East Sussex Healthcare Trust confirms Eastbourne maternity unit rated Good by CQC
   day: '2026-12-04'
+- url: /2026/12/08/east-sussex-healthcare-trust-board-meeting-to-be-held-online/
+  title: East Sussex Healthcare Trust Board meeting to be held online
+  day: '2026-12-08'
 - url: /2026/11/22/simpler-disability-allowance-set-for-east-sussex-care-users/
   title: Simpler disability allowance set for East Sussex care users
   day: '2026-11-22'
-- url: /2026/11/27/new-youth-hub-opens-at-6-7-cornwallis-street-in-hastings/
-  title: New youth hub opens at 6-7 Cornwallis Street in Hastings
-  day: '2026-11-27'
 ---
 {% raw %}
 A new dedicated cancer support hub is set to open at Eastbourne District General Hospital, providing a space for patients and families across East Sussex.

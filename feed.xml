@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 07 Dec 2026 18:38:44 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:08:59 +0000</lastBuildDate>
+  <item>
+    <title>East Sussex Healthcare Trust Board meeting to be held online</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/08/east-sussex-healthcare-trust-board-meeting-to-be-held-online/</link>
+    <guid isPermaLink="false">story-357</guid>
+    <pubDate>Tue, 08 Dec 2026 07:08:59 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>The East Sussex Healthcare NHS Trust has announced that its next public Trust Board Meeting will be held online.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/357/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Ore community centre hosts free Christmas fair for families</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/07/ore-community-centre-hosts-free-christmas-fair-for-families/</link>
@@ -849,17 +860,6 @@
     <category>Politics</category>
     <description>Ofgem has announced that the energy price cap will rise to £2,166 for a typical dual-fuel household paying by direct debit from 1 January to 31 March 2027. The Parliamentary Under-Secretary of State for Energy Security and Net Zero, Ms Polly Billington, stated in the Commons that this increase is driven primarily by soaring international wholesale gas prices resulting from the war in Iran.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/283/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Drawing Life carers exhibition opens at Electro Studios</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/26/drawing-life-carers-exhibition-opens-at-electro-studios/</link>
-    <guid isPermaLink="false">story-282</guid>
-    <pubDate>Thu, 26 Nov 2026 18:39:53 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Drawing Life, run by Judy Parkinson, is hosting a Christmas exhibition at Electro Studios in St Leonards on 4, 5 and 6 December. The show features artworks created this year by unpaid carers and the people they care for.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/282/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
