@@ -5,25 +5,6 @@
  "edition_label": "Evening edition",
  "forecast": [
   {
-   "day": "2026-12-08",
-   "code": 51,
-   "words": "light drizzle",
-   "icon": "🌦️",
-   "high": 9,
-   "low": 6,
-   "rain_chance": 71,
-   "rain_mm": 0.3,
-   "wind": 8,
-   "gusts": 17,
-   "direction": "westerly",
-   "sunrise": "07:46",
-   "sunset": "15:52",
-   "summary": "Light drizzle likely. A high of 9°C and a low of 6°C, a moderate breeze from the west. Sunrise 07:46, sunset 15:52.",
-   "label": "Today",
-   "weekday": "Tue 8 Dec",
-   "long": "Tuesday 8 December"
-  },
-  {
    "day": "2026-12-09",
    "code": 51,
    "words": "light drizzle",
@@ -38,13 +19,32 @@
    "sunrise": "07:47",
    "sunset": "15:51",
    "summary": "Light drizzle possible (31% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51.",
-   "label": "Tomorrow",
+   "label": "Today",
    "weekday": "Wed 9 Dec",
    "long": "Wednesday 9 December"
+  },
+  {
+   "day": "2026-12-10",
+   "code": 53,
+   "words": "drizzle",
+   "icon": "🌦️",
+   "high": 12,
+   "low": 10,
+   "rain_chance": 75,
+   "rain_mm": 2.0,
+   "wind": 14,
+   "gusts": 28,
+   "direction": "westerly",
+   "sunrise": "07:48",
+   "sunset": "15:51",
+   "summary": "Drizzle likely. A high of 12°C and a low of 10°C, a moderate breeze from the west. Sunrise 07:48, sunset 15:51.",
+   "label": "Tomorrow",
+   "weekday": "Thu 10 Dec",
+   "long": "Thursday 10 December"
   }
  ],
- "today_label": "Tuesday 8 December 2026",
- "today_short": "Tue 8 Dec",
+ "today_label": "Wednesday 9 December 2026",
+ "today_short": "Wed 9 Dec",
  "editions": [
   {
    "name": "morning",
