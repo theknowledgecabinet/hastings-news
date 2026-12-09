@@ -141,14 +141,14 @@
    "keypost": false,
    "keyposts": null,
    "service": "Under a year",
-   "expected": 8,
-   "present": 6,
+   "expected": 9,
+   "present": 7,
    "apologies": 2,
    "absent": 0,
    "other": 4,
    "declarations": 0,
    "votes": 2,
-   "rate": 75,
+   "rate": 78,
    "committees": 4
   },
   {
@@ -166,14 +166,14 @@
    "keypost": true,
    "keyposts": "Lead Member for Adult Social Care and Health",
    "service": "Under a year",
-   "expected": 15,
-   "present": 14,
+   "expected": 16,
+   "present": 15,
    "apologies": 1,
    "absent": 0,
    "other": 7,
    "declarations": 1,
    "votes": 0,
-   "rate": 93,
+   "rate": 94,
    "committees": 4
   },
   {
@@ -1079,19 +1079,19 @@
     {
      "name": "Green Party",
      "councillors": 6,
-     "expected": 53,
-     "present": 42,
+     "expected": 54,
+     "present": 43,
      "apologies": 11,
      "absent": 0,
      "other": 31,
      "declarations": 6,
-     "rate": 79
+     "rate": 80
     },
     {
      "name": "Reform UK",
      "councillors": 2,
-     "expected": 30,
-     "present": 27,
+     "expected": 31,
+     "present": 28,
      "apologies": 3,
      "absent": 0,
      "other": 11,
@@ -1100,13 +1100,13 @@
     }
    ],
    "councillors": 8,
-   "expected": 83,
-   "present": 69,
+   "expected": 85,
+   "present": 71,
    "apologies": 14,
    "absent": 0,
    "other": 42,
    "declarations": 9,
-   "rate": 83
+   "rate": 84
   }
  ],
  "mps": [
