@@ -2,7 +2,7 @@
  "day": "2026-12-09",
  "label": "Wednesday 9 December 2026",
  "issue": 50,
- "edition_label": "Midday edition",
+ "edition_label": "Evening edition",
  "forecast": [
   {
    "day": "2026-12-09",
@@ -85,23 +85,43 @@
     "sunset": "15:51",
     "summary": "Light drizzle possible (55% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
    }
+  },
+  {
+   "name": "evening",
+   "label": "Evening edition",
+   "weather": {
+    "day": "2026-12-10",
+    "code": 55,
+    "words": "heavy drizzle",
+    "icon": "🌧️",
+    "high": 12,
+    "low": 10,
+    "rain_chance": 76,
+    "rain_mm": 2.4,
+    "wind": 15,
+    "gusts": 30,
+    "direction": "westerly",
+    "sunrise": "07:48",
+    "sunset": "15:51",
+    "summary": "Heavy drizzle likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51."
+   }
   }
  ],
  "weather": {
-  "day": "2026-12-09",
-  "code": 51,
-  "words": "light drizzle",
-  "icon": "🌦️",
-  "high": 11,
-  "low": 9,
-  "rain_chance": 55,
-  "rain_mm": 1.0,
-  "wind": 10,
-  "gusts": 20,
+  "day": "2026-12-10",
+  "code": 55,
+  "words": "heavy drizzle",
+  "icon": "🌧️",
+  "high": 12,
+  "low": 10,
+  "rain_chance": 76,
+  "rain_mm": 2.4,
+  "wind": 15,
+  "gusts": 30,
   "direction": "westerly",
-  "sunrise": "07:47",
+  "sunrise": "07:48",
   "sunset": "15:51",
-  "summary": "Light drizzle possible (55% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
+  "summary": "Heavy drizzle likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51."
  },
  "briefing": {
   "day": "2026-12-08",

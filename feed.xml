@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 09 Dec 2026 12:37:15 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 18:36:48 +0000</lastBuildDate>
+  <item>
+    <title>Hastings Police seize 46 illegal e-bikes and scooters</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/09/hastings-police-seize-46-illegal-e-bikes-and-scooters/</link>
+    <guid isPermaLink="false">story-364</guid>
+    <pubDate>Wed, 09 Dec 2026 18:36:48 +0000</pubDate>
+    <category>Crime &amp; courts</category>
+    <description>Hastings Police have seized 46 illegal e-bikes, e-scooters and one electric skateboard between October and November. The seizures were part of ongoing efforts to tackle the unlawful use of these vehicles in the area.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/364/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>New coffee shop Press opens in Old Observer Building</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/09/new-coffee-shop-press-opens-in-old-observer-building/</link>
@@ -851,17 +862,6 @@
     <category>Community &amp; people</category>
     <description>The John Logie Baird pub in Havelock Road, Hastings, has been awarded a platinum grading in the Loo of the Year Awards 2026. The accolade recognises the quality and standards of the facility&#x27;s toilets, which were judged by inspectors during unannounced visits.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/291/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings care home residents to be re-housed after funding dispute</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/</link>
-    <guid isPermaLink="false">story-290</guid>
-    <pubDate>Fri, 27 Nov 2026 18:37:37 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>East Sussex County Council is working to find new accommodation for 28 residents of Old Hastings House after failing to agree on increased placement costs.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/290/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>
 </channel>

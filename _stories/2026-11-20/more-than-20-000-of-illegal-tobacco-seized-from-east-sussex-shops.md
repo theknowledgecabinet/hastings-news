@@ -63,12 +63,12 @@ related:
 - url: /2026/11/11/police-seek-man-over-theft-of-cash-from-bexhill-m-s/
   title: Police seek man over theft of cash from Bexhill M&S
   day: '2026-11-11'
+- url: /2026/12/09/hastings-police-seize-46-illegal-e-bikes-and-scooters/
+  title: Hastings Police seize 46 illegal e-bikes and scooters
+  day: '2026-12-09'
 - url: /2026/11/18/officers-visit-east-sussex-college-to-talk-to-students-about-knife/
   title: Officers visit East Sussex College to talk to students about knife crime
   day: '2026-11-18'
-- url: /2026/11/11/donations-top-10-000-for-isfield-farm-shop-after-raid/
-  title: Donations top £10,000 for Isfield farm shop after raid
-  day: '2026-11-11'
 ---
 {% raw %}
 More than £20,000 of illegal tobacco has been seized from shops across East Sussex in a major operation to tackle money laundering.

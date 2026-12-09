@@ -62,12 +62,12 @@ related:
 - url: /2026/11/19/police-appeal-for-witnesses-after-alleged-assault-in-hastings-town/
   title: Police appeal for witnesses after alleged assault in Hastings town centre
   day: '2026-11-19'
+- url: /2026/12/09/hastings-police-seize-46-illegal-e-bikes-and-scooters/
+  title: Hastings Police seize 46 illegal e-bikes and scooters
+  day: '2026-12-09'
 - url: /2026/11/28/vehicle-seized-in-whitefriars-road-after-drug-reports/
   title: Vehicle seized in Whitefriars Road after drug reports
   day: '2026-11-28'
-- url: /2026/11/18/hastings-man-found-guilty-of-multiple-rapes-police-say/
-  title: Hastings man found guilty of multiple rapes, police say
-  day: '2026-11-18'
 ---
 {% raw %}
 Sussex Police made 18 arrests in Hastings and Rother between 30 October and 1 November, a spokesperson said.
