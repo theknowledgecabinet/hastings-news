@@ -61,9 +61,9 @@ related:
 - url: /2026/11/27/hastings-united-boss-ronnie-dolan-confident-of-turnaround-after-slump/
   title: Hastings United boss Ronnie Dolan confident of turnaround after slump
   day: '2026-11-27'
-- url: /2026/11/19/battle-and-rye-both-win-in-east-sussex-league-weekend/
-  title: Battle and Rye both win in East Sussex League weekend
-  day: '2026-11-19'
+- url: /2026/12/09/hastings-outlaws-beat-worthing-88-45-to-top-division-2/
+  title: Hastings Outlaws beat Worthing 88-45 to top Division 2
+  day: '2026-12-09'
 ---
 {% raw %}
 Hastings United suffered a heavy defeat on a cold Saturday afternoon at The Pilot Field, where Steyning Town produced a second-half comeback to win 4-1 in the Isthmian South East division in front of a crowd of 1,034.

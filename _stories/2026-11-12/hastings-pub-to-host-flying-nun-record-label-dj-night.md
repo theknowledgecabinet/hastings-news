@@ -59,12 +59,12 @@ related:
 - url: /2026/11/30/hastings-wetherspoon-seeks-later-opening-hours/
   title: Hastings Wetherspoon seeks later opening hours
   day: '2026-11-30'
+- url: /2026/12/09/crown-pub-in-hastings-old-town-decorated-for-christmas/
+  title: Crown pub in Hastings Old Town decorated for Christmas
+  day: '2026-12-09'
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
-- url: /2026/11/02/hastings-joins-in-the-dusking-morris-dancing-tradition/
-  title: Hastings joins in the 'Dusking' morris-dancing tradition
-  day: '2026-11-02'
 ---
 {% raw %}
 A DJ night celebrating the music of New Zealand's Flying Nun record label is coming to Hastings.

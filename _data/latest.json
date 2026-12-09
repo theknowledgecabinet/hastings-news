@@ -1,8 +1,8 @@
 {
- "day": "2026-12-08",
- "label": "Tuesday 8 December 2026",
- "issue": 49,
- "edition_label": "Evening edition",
+ "day": "2026-12-09",
+ "label": "Wednesday 9 December 2026",
+ "issue": 50,
+ "edition_label": "Morning edition",
  "forecast": [
   {
    "day": "2026-12-09",
@@ -50,43 +50,38 @@
    "name": "morning",
    "label": "Morning edition",
    "weather": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "code": 51,
     "words": "light drizzle",
     "icon": "🌦️",
-    "high": 8,
-    "low": 6,
-    "rain_chance": 53,
-    "rain_mm": 0.3,
-    "wind": 7,
-    "gusts": 14,
+    "high": 11,
+    "low": 9,
+    "rain_chance": 19,
+    "rain_mm": 0.5,
+    "wind": 11,
+    "gusts": 22,
     "direction": "westerly",
-    "sunrise": "07:46",
-    "sunset": "15:52",
-    "summary": "Light drizzle possible (53% chance). A high of 8°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
+    "sunrise": "07:47",
+    "sunset": "15:51",
+    "summary": "Light drizzle possible (19% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
    }
-  },
-  {
-   "name": "evening",
-   "label": "Evening edition",
-   "weather": null
   }
  ],
  "weather": {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "code": 51,
   "words": "light drizzle",
   "icon": "🌦️",
-  "high": 8,
-  "low": 6,
-  "rain_chance": 53,
-  "rain_mm": 0.3,
-  "wind": 7,
-  "gusts": 14,
+  "high": 11,
+  "low": 9,
+  "rain_chance": 19,
+  "rain_mm": 0.5,
+  "wind": 11,
+  "gusts": 22,
   "direction": "westerly",
-  "sunrise": "07:46",
-  "sunset": "15:52",
-  "summary": "Light drizzle possible (53% chance). A high of 8°C and a low of 6°C, light winds from the west. Sunrise 07:46, sunset 15:52."
+  "sunrise": "07:47",
+  "sunset": "15:51",
+  "summary": "Light drizzle possible (19% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
  },
  "briefing": {
   "day": "2026-12-08",
@@ -102,12 +97,17 @@
   "thumb": "/assets/video/2026-12-08.jpg"
  },
  "otd": {
-  "day": "2026-12-07",
-  "url": "/on-this-day/2026-12-07/",
-  "year": 1870,
-  "title": "SER trains finally reach St Leonards Warrior Square"
+  "day": "2026-12-09",
+  "url": "/on-this-day/2026-12-09/",
+  "year": 1846,
+  "title": "Sarah Whitear marries the 8th Earl Waldegrave in 1846"
  },
  "days": [
+  {
+   "day": "2026-12-09",
+   "url": "/2026/12/09/",
+   "label": "Wed 9 Dec"
+  },
   {
    "day": "2026-12-08",
    "url": "/2026/12/08/",
@@ -172,11 +172,6 @@
    "day": "2026-11-26",
    "url": "/2026/11/26/",
    "label": "Thu 26 Nov"
-  },
-  {
-   "day": "2026-11-25",
-   "url": "/2026/11/25/",
-   "label": "Wed 25 Nov"
   }
  ]
 }

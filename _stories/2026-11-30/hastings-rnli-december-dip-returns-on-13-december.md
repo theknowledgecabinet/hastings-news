@@ -64,12 +64,12 @@ related:
 - url: /2026/11/28/quiz-night-raises-983-for-hastings-rnli-lifeboat-crew/
   title: Quiz night raises £983 for Hastings RNLI lifeboat crew
   day: '2026-11-28'
+- url: /2026/12/09/christmas-soul-party-to-raise-funds-for-surviving-christmas/
+  title: Christmas Soul Party to raise funds for Surviving Christmas
+  day: '2026-12-09'
 - url: /2026/11/18/hastings-rnli-fish-supper-raises-920-at-old-town-fryer/
   title: Hastings RNLI fish supper raises £920 at Old Town Fryer
   day: '2026-11-18'
-- url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
-  title: Hastings Old Town traders to hold late-night Christmas shopping event
-  day: '2026-11-24'
 ---
 {% raw %}
 The Hastings RNLI is organising its traditional December dip on Sunday, 13 December, at Hastings Lifeboat Station. The event aims to raise funds to help save lives at sea.

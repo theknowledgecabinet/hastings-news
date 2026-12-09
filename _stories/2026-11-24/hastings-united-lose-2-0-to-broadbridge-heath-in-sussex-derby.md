@@ -60,12 +60,12 @@ related:
 - url: /2026/11/15/steyning-second-half-surge-sinks-hastings-united-4-1/
   title: Steyning second-half surge sinks Hastings United 4-1
   day: '2026-11-15'
+- url: /2026/12/09/hastings-outlaws-beat-worthing-88-45-to-top-division-2/
+  title: Hastings Outlaws beat Worthing 88-45 to top Division 2
+  day: '2026-12-09'
 - url: /2026/11/19/battle-and-rye-both-win-in-east-sussex-league-weekend/
   title: Battle and Rye both win in East Sussex League weekend
   day: '2026-11-19'
-- url: /2026/11/23/hastings-east-sussex-football-league-teams-play-out-cup-thrillers/
-  title: Hastings East Sussex Football League teams play out cup thrillers
-  day: '2026-11-23'
 ---
 {% raw %}
 Broadbridge Heath took the latest Sussex derby honours by beating Hastings United 2-0 and moving into the Isthmian South East play-off places. The victory saw Broadbridge Heath move into one of the play-off places in seventh – just one point behind Hastings United.

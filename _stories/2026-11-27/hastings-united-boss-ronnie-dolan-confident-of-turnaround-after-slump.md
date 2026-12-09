@@ -62,9 +62,9 @@ related:
 - url: /2026/11/24/hastings-united-lose-2-0-to-broadbridge-heath-in-sussex-derby/
   title: Hastings United lose 2-0 to Broadbridge Heath in Sussex derby
   day: '2026-11-24'
-- url: /2026/11/03/one-east-sussex-reorganisation-to-proceed-with-four-lewes-wards/
-  title: One East Sussex reorganisation to proceed, with four Lewes wards moving to Brighton
-  day: '2026-11-03'
+- url: /2026/12/09/hastings-outlaws-beat-worthing-88-45-to-top-division-2/
+  title: Hastings Outlaws beat Worthing 88-45 to top Division 2
+  day: '2026-12-09'
 ---
 {% raw %}
 Hastings United manager Ronnie Dolan says the team will "start firing again" as they look to end a slump that has seen them lose five Isthmian League East games in six.
