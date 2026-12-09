@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:10:11 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 12:37:15 +0000</lastBuildDate>
+  <item>
+    <title>New coffee shop Press opens in Old Observer Building</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/09/new-coffee-shop-press-opens-in-old-observer-building/</link>
+    <guid isPermaLink="false">story-363</guid>
+    <pubDate>Wed, 09 Dec 2026 12:37:15 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>A new specialist coffee shop called Press has opened in the former print works of the Old Observer Building on Cambridge Road. It opened on November 18 and is run by the same team that operates Bunka on the building&#x27;s roof-top and Kiosk at the West Hill Cafe site.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/363/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Crown pub in Hastings Old Town decorated for Christmas</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/09/crown-pub-in-hastings-old-town-decorated-for-christmas/</link>
@@ -529,17 +540,6 @@
     <category>Community &amp; people</category>
     <description>A mixed commercial and residential property in Hastings Old Town is coming up for auction in December. The end-terrace at 58A &amp; 58B High Street is listed with a freehold guide price of £260,000-plus. It is famously known as the Shirley Leaf &amp; Petal Company and home to the Flower Makers Museum.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/293/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Quiz night raises £983 for Hastings RNLI lifeboat crew</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/28/quiz-night-raises-983-for-hastings-rnli-lifeboat-crew/</link>
-    <guid isPermaLink="false">story-292</guid>
-    <pubDate>Sat, 28 Nov 2026 07:07:00 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Hastings RNLI has raised £983 to support its lifeboat crew following a quiz night held on Sunday, November 22. The event took place at the East Hastings Sea Angling Association.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/292/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

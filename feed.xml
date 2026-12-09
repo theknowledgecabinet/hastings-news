@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:10:11 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 12:37:15 +0000</lastBuildDate>
+  <item>
+    <title>New coffee shop Press opens in Old Observer Building</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/09/new-coffee-shop-press-opens-in-old-observer-building/</link>
+    <guid isPermaLink="false">story-363</guid>
+    <pubDate>Wed, 09 Dec 2026 12:37:15 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>A new specialist coffee shop called Press has opened in the former print works of the Old Observer Building on Cambridge Road. It opened on November 18 and is run by the same team that operates Bunka on the building&#x27;s roof-top and Kiosk at the West Hill Cafe site.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/363/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Crown pub in Hastings Old Town decorated for Christmas</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/09/crown-pub-in-hastings-old-town-decorated-for-christmas/</link>
@@ -850,17 +861,6 @@
     <category>Community &amp; people</category>
     <description>East Sussex County Council is working to find new accommodation for 28 residents of Old Hastings House after failing to agree on increased placement costs.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/290/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>New youth hub opens at 6-7 Cornwallis Street in Hastings</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/27/new-youth-hub-opens-at-6-7-cornwallis-street-in-hastings/</link>
-    <guid isPermaLink="false">story-289</guid>
-    <pubDate>Fri, 27 Nov 2026 18:37:35 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>A new youth hub has opened at 6-7 Cornwallis Street in Hastings. The Department for Work and Pensions (DWP) said the facility is open Monday to Friday and is part of a government plan to deliver a youth hub in every area of the UK.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/289/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

@@ -2,7 +2,7 @@
  "day": "2026-12-09",
  "label": "Wednesday 9 December 2026",
  "issue": 50,
- "edition_label": "Morning edition",
+ "edition_label": "Midday edition",
  "forecast": [
   {
    "day": "2026-12-09",
@@ -65,6 +65,26 @@
     "sunset": "15:51",
     "summary": "Light drizzle possible (19% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
    }
+  },
+  {
+   "name": "midday",
+   "label": "Midday edition",
+   "weather": {
+    "day": "2026-12-09",
+    "code": 51,
+    "words": "light drizzle",
+    "icon": "🌦️",
+    "high": 11,
+    "low": 9,
+    "rain_chance": 55,
+    "rain_mm": 1.0,
+    "wind": 10,
+    "gusts": 20,
+    "direction": "westerly",
+    "sunrise": "07:47",
+    "sunset": "15:51",
+    "summary": "Light drizzle possible (55% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
+   }
   }
  ],
  "weather": {
@@ -74,14 +94,14 @@
   "icon": "🌦️",
   "high": 11,
   "low": 9,
-  "rain_chance": 19,
-  "rain_mm": 0.5,
-  "wind": 11,
-  "gusts": 22,
+  "rain_chance": 55,
+  "rain_mm": 1.0,
+  "wind": 10,
+  "gusts": 20,
   "direction": "westerly",
   "sunrise": "07:47",
   "sunset": "15:51",
-  "summary": "Light drizzle possible (19% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
+  "summary": "Light drizzle possible (55% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
  },
  "briefing": {
   "day": "2026-12-08",
