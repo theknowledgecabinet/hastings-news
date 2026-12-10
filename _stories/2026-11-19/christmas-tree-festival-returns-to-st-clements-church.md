@@ -53,12 +53,12 @@ related:
 - url: /2026/11/20/metal-christmas-tree-returns-to-hastings-town-centre/
   title: Metal Christmas tree returns to Hastings town centre
   day: '2026-11-20'
+- url: /2026/12/10/illuminated-christmas-tractor-run-returns-to-hastings-on-saturday/
+  title: Illuminated Christmas Tractor Run returns to Hastings on Saturday
+  day: '2026-12-10'
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
-- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
-  title: Christmas crafts and market planned at Hastings Country Park
-  day: '2026-12-02'
 ---
 {% raw %}
 St Clements Church in Hastings Old Town is holding its popular Christmas Tree Festival from Saturday 28 November.

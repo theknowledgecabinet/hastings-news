@@ -55,15 +55,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/10/hastings-rollers-hold-first-meeting-to-discuss-local-accessibility/
+  title: Hastings Rollers hold first meeting to discuss local accessibility
+  day: '2026-12-10'
 - url: /2026/11/28/quiz-night-raises-983-for-hastings-rnli-lifeboat-crew/
   title: Quiz night raises £983 for Hastings RNLI lifeboat crew
   day: '2026-11-28'
 - url: /2026/11/27/hastings-pub-wins-platinum-grading-in-loo-of-the-year-awards/
   title: Hastings pub wins platinum grading in Loo of the Year Awards
   day: '2026-11-27'
-- url: /2026/10/27/hastings-round-table-donates-10-000-to-conquest-hospital-appeal/
-  title: Hastings Round Table donates £10,000 to Conquest Hospital appeal
-  day: '2026-10-27'
 ---
 {% raw %}
 Hastings Rowing Club has marked the end of a successful year at its annual general meeting and awards night. The event brought together members to recognise the contributions of rowers, coaches, and volunteers throughout 2026.

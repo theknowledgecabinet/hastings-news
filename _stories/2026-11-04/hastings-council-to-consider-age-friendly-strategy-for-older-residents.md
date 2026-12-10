@@ -64,9 +64,9 @@ related:
 - url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
   title: Hastings to get £1.2 million Fairness Fund for community projects
   day: '2026-10-28'
-- url: /2026/11/12/new-wheelchair-and-mobility-scooter-support-group-launched-in-hastings/
-  title: New wheelchair and mobility scooter support group launched in Hastings
-  day: '2026-11-12'
+- url: /2026/12/10/hastings-rollers-hold-first-meeting-to-discuss-local-accessibility/
+  title: Hastings Rollers hold first meeting to discuss local accessibility
+  day: '2026-12-10'
 ---
 {% raw %}
 Hastings Borough Council has drawn up an Age Friendly Hastings Strategy and Action Plan, with proposals to make the town more accessible and inclusive for people aged 50 and over.

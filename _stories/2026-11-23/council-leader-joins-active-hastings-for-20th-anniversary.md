@@ -62,9 +62,9 @@ related:
 - url: /2026/11/05/gp-link-worker-helping-hastings-residents-with-long-term-conditions/
   title: GP link worker helping Hastings residents with long-term conditions get active
   day: '2026-11-05'
-- url: /2026/11/06/call-for-interest-in-future-use-of-sandhurst-recreation-ground/
-  title: Call for interest in future use of Sandhurst Recreation Ground
-  day: '2026-11-06'
+- url: /2026/12/10/hastings-rollers-hold-first-meeting-to-discuss-local-accessibility/
+  title: Hastings Rollers hold first meeting to discuss local accessibility
+  day: '2026-12-10'
 ---
 {% raw %}
 Councillor Glenn Haffenden, leader of Hastings Borough Council, is visiting Active Hastings sessions to mark the organisation's 20th anniversary. The council leader, who is also the lead councillor for sport and leisure, will meet participants at various venues across the town to hear about the impact of the activities on their health and wellbeing.

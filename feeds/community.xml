@@ -6,7 +6,29 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/community.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 10 Dec 2026 07:12:32 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 12:38:09 +0000</lastBuildDate>
+  <item>
+    <title>Hastings Rollers hold first meeting to discuss local accessibility</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/10/hastings-rollers-hold-first-meeting-to-discuss-local-accessibility/</link>
+    <guid isPermaLink="false">story-372</guid>
+    <pubDate>Thu, 10 Dec 2026 12:38:09 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>Hastings Rollers held its first meeting last week, bringing together residents to share experiences of navigating the town. The gathering was organised by Hastings Borough Council, with attendees hearing from Bexhill Town Councillor John Lee and the Hastings Disability Group about available services.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/372/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
+  <item>
+    <title>Illuminated Christmas Tractor Run returns to Hastings on Saturday</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/10/illuminated-christmas-tractor-run-returns-to-hastings-on-saturday/</link>
+    <guid isPermaLink="false">story-371</guid>
+    <pubDate>Thu, 10 Dec 2026 12:37:29 +0000</pubDate>
+    <category>Community &amp; people</category>
+    <description>More than 150 decorated tractors will take to the streets of Hastings on Saturday, 19 December, for the annual illuminated Christmas procession. The event, organised by Westfield Christmas Lights and Rural Past Times, is set to begin at 5.30pm from the Stade in Hastings Old Town.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/371/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>The Albion reveals its traditional Christmas pie</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/10/the-albion-reveals-its-traditional-christmas-pie/</link>
@@ -520,28 +542,6 @@
     <category>Community &amp; people</category>
     <description>Experimental big band Statue of Liberty is returning to Henry Ward Hall in Hastings on Friday 18 December. The 20-strong group, which draws on local musicians with diverse backgrounds in jazz, post-punk, and classical, previously played a sold-out show during Refugee Week in June.</description>
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/314/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Free weight management course starts in January</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/01/free-weight-management-course-starts-in-january/</link>
-    <guid isPermaLink="false">story-311</guid>
-    <pubDate>Tue, 01 Dec 2026 12:36:51 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>Active Hastings is inviting residents to join its free Lean In To It weight management course, which begins in January 2027. The 12-week programme is designed for adults aged 18 and over living in Hastings and surrounding areas with a body mass index (BMI) of 30 or above.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/311/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
-      <media:credit role="illustrator">AI-generated illustration</media:credit>
-    </media:content>
-  </item>
-  <item>
-    <title>Hastings Old Town hosts Catterning and Clemmening</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/</link>
-    <guid isPermaLink="false">story-307</guid>
-    <pubDate>Mon, 30 Nov 2026 12:38:48 +0000</pubDate>
-    <category>Community &amp; people</category>
-    <description>The old custom of Catterning and Clemmening took place in Hastings Old Town on Friday, November 27. According to the Hastings Observer, the town is the last place in England where this tradition is still upheld.</description>
-    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/307/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
   </item>

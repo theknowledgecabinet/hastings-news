@@ -59,15 +59,15 @@ image:
   default: false
 checked: '2026-11-12T07:44:09+00:00'
 related:
+- url: /2026/12/10/hastings-rollers-hold-first-meeting-to-discuss-local-accessibility/
+  title: Hastings Rollers hold first meeting to discuss local accessibility
+  day: '2026-12-10'
 - url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
   title: Hastings council to consider Age Friendly strategy for older residents
   day: '2026-11-04'
 - url: /2026/12/07/disabled-facilities-grants-help-residents-stay-at-home/
   title: Disabled facilities grants help residents stay at home
   day: '2026-12-07'
-- url: /2026/11/05/gp-link-worker-helping-hastings-residents-with-long-term-conditions/
-  title: GP link worker helping Hastings residents with long-term conditions get active
-  day: '2026-11-05'
 ---
 {% raw %}
 A new support group for residents who use wheelchairs or mobility scooters is being launched in Hastings.

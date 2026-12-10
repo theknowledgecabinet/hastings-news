@@ -55,15 +55,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/10/illuminated-christmas-tractor-run-returns-to-hastings-on-saturday/
+  title: Illuminated Christmas Tractor Run returns to Hastings on Saturday
+  day: '2026-12-10'
 - url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
   title: Hastings Old Town hosts Catterning and Clemmening
   day: '2026-11-30'
 - url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
   title: Christmas Tree Festival returns to St Clements Church
   day: '2026-11-19'
-- url: /2026/11/28/hastings-old-town-landmark-property-goes-to-auction/
-  title: Hastings Old Town landmark property goes to auction
-  day: '2026-11-28'
 ---
 {% raw %}
 Hastings Old Town traders are inviting residents to a late-night Christmas shopping event on Thursday, 3 December. The shops will remain open until 8pm.

@@ -62,9 +62,9 @@ related:
 - url: /2026/11/20/battle-town-council-marks-remembrance-day-and-sets-festive-dates/
   title: Battle Town Council marks Remembrance Day and sets festive dates
   day: '2026-11-20'
-- url: /2026/12/09/christmas-soul-party-to-raise-funds-for-surviving-christmas/
-  title: Christmas Soul Party to raise funds for Surviving Christmas
-  day: '2026-12-09'
+- url: /2026/12/10/illuminated-christmas-tractor-run-returns-to-hastings-on-saturday/
+  title: Illuminated Christmas Tractor Run returns to Hastings on Saturday
+  day: '2026-12-10'
 ---
 {% raw %}
 Hastings' annual Act of Remembrance will take place at the war memorial in Alexandra Park at 11am on Sunday 8 November.
