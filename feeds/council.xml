@@ -6,7 +6,18 @@
   <atom:link href="https://theknowledgecabinet.github.io/hastings-news/feeds/council.xml" rel="self" type="application/rss+xml"/>
   <description>Local news for Hastings and St Leonards, three times a day.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 04 Dec 2026 18:37:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:37:56 +0000</lastBuildDate>
+  <item>
+    <title>East Sussex council urges residents to use free Warm Home Check service</title>
+    <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/10/east-sussex-council-urges-residents-to-use-free-warm-home-check/</link>
+    <guid isPermaLink="false">story-374</guid>
+    <pubDate>Thu, 10 Dec 2026 18:37:56 +0000</pubDate>
+    <category>Council</category>
+    <description>East Sussex County Council is urging residents to keep warm and healthy this winter by using its free Warm Home Check service. Public Health bosses say the service offers telephone advice, money-saving tips, and home visits for eligible households.</description>
+    <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/374/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
+      <media:credit role="illustrator">AI-generated illustration</media:credit>
+    </media:content>
+  </item>
   <item>
     <title>Foreshore Trust accounts due for committee approval</title>
     <link>https://theknowledgecabinet.github.io/hastings-news/2026/12/04/foreshore-trust-accounts-due-for-committee-approval/</link>
@@ -519,14 +530,6 @@
     <media:content url="https://theknowledgecabinet.github.io/hastings-news/assets/media/story/118/share.jpg" medium="image" type="image/jpeg" width="1200" height="630">
       <media:credit role="illustrator">AI-generated illustration</media:credit>
     </media:content>
-  </item>
-  <item>
-    <title>Update: White Rock Gardens could get covered padel and tennis courts</title>
-    <link>https://theknowledgecabinet.github.io/hastings-news/2026/10/27/white-rock-gardens-could-get-covered-padel-and-tennis-courts/</link>
-    <guid isPermaLink="false">story-28-update-2026-11-05T13:47:17+00:00</guid>
-    <pubDate>Thu, 05 Nov 2026 13:47:17 +0000</pubDate>
-    <category>Council</category>
-    <description>Hastings Borough Council has announced it is in line to receive £1.3million of investment funding to construct a new covered tennis and padel centre, with a projected overall cost of £1.8million and the council pledging £500,000 match funding.</description>
   </item>
 </channel>
 </rss>

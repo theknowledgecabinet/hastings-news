@@ -58,15 +58,15 @@ image:
   default: false
 checked: '2026-12-05T12:37:17+00:00'
 related:
+- url: /2026/12/10/east-sussex-council-urges-residents-to-use-free-warm-home-check/
+  title: East Sussex council urges residents to use free Warm Home Check service
+  day: '2026-12-10'
 - url: /2026/11/22/simpler-disability-allowance-set-for-east-sussex-care-users/
   title: Simpler disability allowance set for East Sussex care users
   day: '2026-11-22'
 - url: /2026/10/28/local-energy-advice-service-backs-campaign-to-save-radio-4-s-you-and/
   title: Local energy advice service backs campaign to save Radio 4's You and Yours
   day: '2026-10-28'
-- url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
-  title: Hastings council to consider Age Friendly strategy for older residents
-  day: '2026-11-04'
 ---
 {% raw %}
 Age UK East Sussex has launched a Christmas appeal called “Don’t Count Us Out. Count Us In.” to keep its Information & Advice service available to older people across the county. The charity says Christmas can be a lonely time, with national research finding one million older people are more isolated during the festive period than at any other time.

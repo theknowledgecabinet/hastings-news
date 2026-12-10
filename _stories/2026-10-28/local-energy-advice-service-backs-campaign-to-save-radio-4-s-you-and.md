@@ -60,12 +60,12 @@ related:
 - url: /2026/11/12/east-sussex-energy-group-urges-residents-to-contact-mps-on-heat-pumps/
   title: East Sussex energy group urges residents to contact MPs on heat pumps and EV targets
   day: '2026-11-12'
+- url: /2026/12/10/east-sussex-council-urges-residents-to-use-free-warm-home-check/
+  title: East Sussex council urges residents to use free Warm Home Check service
+  day: '2026-12-10'
 - url: /2026/10/21/warm-homes-plan-cuts-would-be-terrible-blunder-local-energy-service/
   title: Warm Homes Plan cuts would be 'terrible blunder', local energy service warns
   day: '2026-10-21'
-- url: /2026/12/05/age-uk-east-sussex-launches-christmas-appeal-for-older-people/
-  title: Age UK East Sussex launches Christmas appeal for older people
-  day: '2026-12-05'
 ---
 {% raw %}
 Energise Sussex Coast, the local energy advice service, is urging East Sussex residents to sign a national petition to save Radio 4's consumer programme You and Yours, according to the Hastings Online Times.

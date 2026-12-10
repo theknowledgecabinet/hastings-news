@@ -59,12 +59,12 @@ related:
 - url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
   title: Hastings council to consider Age Friendly strategy for older residents
   day: '2026-11-04'
+- url: /2026/12/10/leader-of-the-house-urges-hastings-council-to-use-new-derelict/
+  title: Leader of the House urges Hastings council to use new derelict building powers
+  day: '2026-12-10'
 - url: /2026/11/05/gp-link-worker-helping-hastings-residents-with-long-term-conditions/
   title: GP link worker helping Hastings residents with long-term conditions get active
   day: '2026-11-05'
-- url: /2026/12/10/hastings-rollers-hold-first-meeting-to-discuss-local-accessibility/
-  title: Hastings Rollers hold first meeting to discuss local accessibility
-  day: '2026-12-10'
 ---
 {% raw %}
 Councillor Glenn Haffenden, leader of Hastings Borough Council, is visiting Active Hastings sessions to mark the organisation's 20th anniversary. The council leader, who is also the lead councillor for sport and leisure, will meet participants at various venues across the town to hear about the impact of the activities on their health and wellbeing.

@@ -66,11 +66,11 @@ related:
 - url: /2026/11/22/political-accountability-hastings-and-rye-mp-takes-part-in-every-vote/
   title: 'Political accountability: Hastings and Rye MP takes part in every vote of the week'
   day: '2026-11-22'
+- url: /2026/12/10/leader-of-the-house-urges-hastings-council-to-use-new-derelict/
+  title: Leader of the House urges Hastings council to use new derelict building powers
+  day: '2026-12-10'
 - url: /2026/12/01/hastings-mp-leads-campaign-for-3g-football-pitches/
   title: Hastings MP leads campaign for 3G football pitches
-  day: '2026-12-01'
-- url: /2026/12/01/hastings-mp-and-residents-urge-action-over-pett-level-flooding/
-  title: Hastings MP and residents urge action over Pett Level flooding
   day: '2026-12-01'
 series: accountability
 series_label: Political accountability

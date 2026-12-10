@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-10-26T18:20:42+00:00'
 related:
+- url: /2026/12/10/east-sussex-council-urges-residents-to-use-free-warm-home-check/
+  title: East Sussex council urges residents to use free Warm Home Check service
+  day: '2026-12-10'
 - url: /2026/10/28/local-energy-advice-service-backs-campaign-to-save-radio-4-s-you-and/
   title: Local energy advice service backs campaign to save Radio 4's You and Yours
   day: '2026-10-28'
 - url: /2026/11/02/coalition-says-october-s-budget-cut-the-warm-homes-plan-by-up-to-5-7bn/
   title: Coalition says October's budget cut the Warm Homes Plan by up to £5.7bn
   day: '2026-11-02'
-- url: /2026/11/12/east-sussex-energy-group-urges-residents-to-contact-mps-on-heat-pumps/
-  title: East Sussex energy group urges residents to contact MPs on heat pumps and EV targets
-  day: '2026-11-12'
 ---
 {% raw %}
 A local energy advice service has warned that cuts to the government's Warm Homes Plan would be a 'terrible blunder' for households across East Sussex.
