@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "35 votes, 11 votes missed, 3 contributions, 4 written questions, 5 answers received",
+  "last30_text": "35 votes, 11 votes missed, 4 contributions, 4 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,10 +75,10 @@
     ]
    }
   ],
-  "checked": "2026-12-10T13:37:43+00:00",
+  "checked": "2026-12-10T14:08:58+00:00",
   "last30": {
    "vote": 35,
-   "speech": 3,
+   "speech": 4,
    "question": 4,
    "answer": 5,
    "edm": 0,
@@ -87,6 +87,31 @@
    "against_party": 0
   },
   "days": [
+   {
+    "day": "2026-12-10",
+    "items": [
+     {
+      "kind": "speech",
+      "title": "Business of the House",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-10/debates/F50C0203-2AE4-48F7-8009-F25AEECBE44D/BusinessOfTheHouse#contribution-BB604166-52A7-4568-9C33-4B5FEF3F44B8",
+      "line": "Spoke in \"Business of the House\" (Commons Chamber): \"We have many brilliant independent businesses across Hastings, Rye and the villages, but too often they are being held back because we have big, iconic buildings lying empty and derelict, from St Mary in the Castle to Azur, Queensbury House and the old Debenha\"",
+      "how": null,
+      "teller": null,
+      "result": null,
+      "ayes": null,
+      "noes": null,
+      "against_party": null,
+      "party_side": null,
+      "text": "We have many brilliant independent businesses across Hastings, Rye and the villages, but too often they are being held back because we have big, iconic buildings lying empty and derelict, from St Mary in the Castle to Azur, Queensbury House and the old Debenhams building. This Government have given councils new powers and £1 million to tackle derelict buildings and bring these iconic sites back into use. Does the Leader of the House agree that Green-run Hastings borough council should follow the example of other councils and waste no time in using the powers to bring those sites back into use?",
+      "question": null,
+      "by": null,
+      "tabled": null,
+      "category": null,
+      "supporters": null,
+      "where": "Commons Chamber"
+     }
+    ]
+   },
    {
     "day": "2026-12-09",
     "items": [
@@ -1878,6 +1903,6 @@
     ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 9 times in 6 debates (about 1,246 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
  }
 }

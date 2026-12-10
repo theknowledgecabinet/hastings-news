@@ -1116,20 +1116,20 @@
    "constituency": "Hastings and Rye",
    "url": "/representatives/hastings-and-rye/mp/",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 8 times in 6 debates (about 1,145 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2).",
+   "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 9 times in 6 debates (about 1,246 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2).",
    "since": "2026-11-03",
    "votes_total": 59,
    "votes_cast": 48,
    "missed": 11,
    "rate": 81,
    "against_party": 0,
-   "speeches": 8,
-   "speech_words": 1145,
+   "speeches": 9,
+   "speech_words": 1246,
    "debates": 6,
    "top_debates": [
     {
      "name": "Business of the House",
-     "count": 3
+     "count": 4
     },
     {
      "name": "Access to Legal Services",
