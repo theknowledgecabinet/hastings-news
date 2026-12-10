@@ -57,9 +57,9 @@ related:
 - url: /2026/12/01/sensory-soft-play-hosts-send-friendly-santa-grotto-in-hastings/
   title: Sensory Soft Play hosts SEND-friendly Santa grotto in Hastings
   day: '2026-12-01'
-- url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
-  title: Arts on Prescription moves Snowflake Ball to St Leonards Church
-  day: '2026-12-01'
+- url: /2026/12/10/fear-of-last-orders-to-play-christmas-show-at-jenny-lind/
+  title: Fear of Last Orders to play Christmas show at Jenny Lind
+  day: '2026-12-10'
 ---
 {% raw %}
 Spun Glass Theatre is staging the final instalment of its Pizza and Plays series at Stade Hall in Hastings on 5 December. The event combines a new short play with pizza from Sustenance and a post-show party hosted by Hidden Beach, aiming to make theatre feel social and relaxed.

@@ -60,12 +60,12 @@ related:
 - url: /2026/11/05/from-hastings-to-the-royal-albert-hall-count-us-in-set-to-perform/
   title: 'From Hastings to the Royal Albert Hall: Count Us IN set to perform'
   day: '2026-11-05'
+- url: /2026/12/10/soho-dukes-to-play-free-hastings-gig-for-mental-health-awareness/
+  title: Soho Dukes to play free Hastings gig for mental health awareness
+  day: '2026-12-10'
 - url: /2026/11/23/penny-pincher-s-christmas-carol-returns-to-white-rock-hotel/
   title: Penny Pincher's Christmas Carol returns to White Rock Hotel
   day: '2026-11-23'
-- url: /2026/11/25/snow-white-panto-returns-to-the-white-rock-this-christmas/
-  title: Snow White panto returns to The White Rock this Christmas
-  day: '2026-11-25'
 ---
 {% raw %}
 The 10cc will play a greatest hits show at the White Rock Theatre on Wednesday 20 May 2027, the band's booking for the town has been announced.

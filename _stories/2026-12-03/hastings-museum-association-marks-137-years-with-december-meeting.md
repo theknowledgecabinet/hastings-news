@@ -53,15 +53,15 @@ image:
   default: false
 checked: '2026-12-03T12:41:57+00:00'
 related:
+- url: /2026/12/10/hastings-writers-group-seeks-work-for-80th-anniversary-anthology/
+  title: Hastings Writers’ Group seeks work for 80th anniversary anthology
+  day: '2026-12-10'
 - url: /2026/11/22/political-accountability-hastings-museum-committee-meets-minutes-not/
   title: 'Political accountability: Hastings Museum Committee meets, minutes not yet published'
   day: '2026-11-22'
 - url: /2026/11/20/uk-disability-history-month-begins-in-hastings/
   title: UK Disability History Month begins in Hastings
   day: '2026-11-20'
-- url: /2026/11/19/hastings-museum-opens-sustainability-exhibition-with-natural-history/
-  title: Hastings Museum opens sustainability exhibition with Natural History Museum and local students
-  day: '2026-11-19'
 ---
 {% raw %}
 The Hastings & St Leonards’ Museum Association is holding its annual general meeting on Sunday 6 December to mark 137 years of activity. Established in October 1889 by sixteen men and one woman, the group was created to support a museum founded by former MP Thomas Brassey.

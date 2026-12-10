@@ -55,15 +55,15 @@ image:
   default: false
 checked: '2026-12-09T07:10:11+00:00'
 related:
+- url: /2026/12/10/the-albion-reveals-its-traditional-christmas-pie/
+  title: The Albion reveals its traditional Christmas pie
+  day: '2026-12-10'
 - url: /2026/11/30/hastings-old-town-hosts-catterning-and-clemmening/
   title: Hastings Old Town hosts Catterning and Clemmening
   day: '2026-11-30'
 - url: /2026/11/20/metal-christmas-tree-returns-to-hastings-town-centre/
   title: Metal Christmas tree returns to Hastings town centre
   day: '2026-11-20'
-- url: /2026/11/06/seagull-artist-s-gull-version-masterpieces-on-show-in-crown-pub/
-  title: Seagull artist's gull-version masterpieces on show in Crown pub
-  day: '2026-11-06'
 ---
 {% raw %}
 Staff at the Crown in All Saints Street, Hastings Old Town, have transformed the pub into a winter wonderland for the festive season. The team hand-painted the windows to create forest scenes featuring the iconic Narnia lamp-post, bringing a touch of the fictional world to the local landmark.

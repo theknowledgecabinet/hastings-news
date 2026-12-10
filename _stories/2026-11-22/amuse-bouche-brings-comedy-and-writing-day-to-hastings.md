@@ -55,6 +55,9 @@ related:
 - url: /2026/11/23/penny-pincher-s-christmas-carol-returns-to-white-rock-hotel/
   title: Penny Pincher's Christmas Carol returns to White Rock Hotel
   day: '2026-11-23'
+- url: /2026/12/10/soho-dukes-to-play-free-hastings-gig-for-mental-health-awareness/
+  title: Soho Dukes to play free Hastings gig for mental health awareness
+  day: '2026-12-10'
 - url: /2026/11/02/hastings-joins-in-the-dusking-morris-dancing-tradition/
   title: Hastings joins in the 'Dusking' morris-dancing tradition
   day: '2026-11-02'

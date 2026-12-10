@@ -56,15 +56,15 @@ image:
   default: false
 checked: '2026-11-12T19:12:54+00:00'
 related:
+- url: /2026/12/10/soho-dukes-to-play-free-hastings-gig-for-mental-health-awareness/
+  title: Soho Dukes to play free Hastings gig for mental health awareness
+  day: '2026-12-10'
 - url: /2026/11/30/hastings-wetherspoon-seeks-later-opening-hours/
   title: Hastings Wetherspoon seeks later opening hours
   day: '2026-11-30'
 - url: /2026/12/09/crown-pub-in-hastings-old-town-decorated-for-christmas/
   title: Crown pub in Hastings Old Town decorated for Christmas
   day: '2026-12-09'
-- url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
-  title: Hastings Old Town traders to hold late-night Christmas shopping event
-  day: '2026-11-24'
 ---
 {% raw %}
 A DJ night celebrating the music of New Zealand's Flying Nun record label is coming to Hastings.

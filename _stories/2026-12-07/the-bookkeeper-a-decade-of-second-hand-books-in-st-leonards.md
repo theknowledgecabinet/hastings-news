@@ -58,15 +58,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/10/black-gull-books-to-close-st-leonards-shop-in-september/
+  title: Black Gull Books to close St Leonards shop in September
+  day: '2026-12-10'
 - url: /2026/11/29/jj-waller-s-st-leonards-and-hastings-volume-3-released/
   title: JJ Waller's St Leonards and Hastings Volume 3 released
   day: '2026-11-29'
 - url: /2026/11/29/bookbuster-owner-tim-barton-urges-locals-to-support-independent-shops/
   title: Bookbuster owner Tim Barton urges locals to support independent shops
   day: '2026-11-29'
-- url: /2026/11/07/st-leonards-and-hastings-properties-sell-at-clive-emson-auction/
-  title: St Leonards and Hastings properties sell at Clive Emson auction
-  day: '2026-11-07'
 ---
 {% raw %}
 The Bookkeeper, a second-hand bookshop on King’s Road in St Leonards, has become a local fixture since opening in 2015. Co-founder Carol Dennard says the shop began when her partner Roger inherited a large collection of books from his late cousin, a journalist. With their son Robert, who had recently returned to Hastings from university, they decided to open a shop rather than discard the collection.

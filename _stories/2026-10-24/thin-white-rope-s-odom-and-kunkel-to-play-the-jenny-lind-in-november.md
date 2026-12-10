@@ -57,6 +57,9 @@ related:
 - url: /2026/11/16/minor-dents-with-hastings-born-holly-finch-play-the-jenny-lind/
   title: Minor Dents, with Hastings-born Holly Finch, play the Jenny Lind
   day: '2026-11-16'
+- url: /2026/12/10/fear-of-last-orders-to-play-christmas-show-at-jenny-lind/
+  title: Fear of Last Orders to play Christmas show at Jenny Lind
+  day: '2026-12-10'
 - url: /2026/12/01/statue-of-liberty-and-ron-geesin-return-to-henry-ward-hall/
   title: Statue of Liberty and Ron Geesin return to Henry Ward Hall
   day: '2026-12-01'

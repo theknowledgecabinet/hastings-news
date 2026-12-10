@@ -51,15 +51,15 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hastings_seafront_and_pier_-_geograph.org.uk_-_1604606.jpg
   default: false
 related:
+- url: /2026/12/10/fear-of-last-orders-to-play-christmas-show-at-jenny-lind/
+  title: Fear of Last Orders to play Christmas show at Jenny Lind
+  day: '2026-12-10'
 - url: /2026/10/24/thin-white-rope-s-odom-and-kunkel-to-play-the-jenny-lind-in-november/
   title: Thin White Rope's Odom and Kunkel to play the Jenny Lind in November
   day: '2026-10-24'
 - url: /2026/11/18/morris-dancers-close-hastings-old-town-cider-festival-at-the-crown/
   title: Morris dancers close Hastings Old Town Cider Festival at the Crown
   day: '2026-11-18'
-- url: /2026/11/23/penny-pincher-s-christmas-carol-returns-to-white-rock-hotel/
-  title: Penny Pincher's Christmas Carol returns to White Rock Hotel
-  day: '2026-11-23'
 ---
 {% raw %}
 A psychedelic rock trio fronted by a Hastings-born singer plays a free gig at the Jenny Lind in December for the last Adventures in Pop! music evening of the year.

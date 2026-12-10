@@ -60,12 +60,12 @@ related:
 - url: /2026/11/27/hastings-pub-wins-platinum-grading-in-loo-of-the-year-awards/
   title: Hastings pub wins platinum grading in Loo of the Year Awards
   day: '2026-11-27'
+- url: /2026/12/10/the-albion-reveals-its-traditional-christmas-pie/
+  title: The Albion reveals its traditional Christmas pie
+  day: '2026-12-10'
 - url: /2026/12/02/spun-glass-theatre-hosts-final-pizza-and-plays-night-at-stade-hall/
   title: Spun Glass Theatre hosts final Pizza and Plays night at Stade Hall
   day: '2026-12-02'
-- url: /2026/11/28/hastings-old-town-landmark-property-goes-to-auction/
-  title: Hastings Old Town landmark property goes to auction
-  day: '2026-11-28'
 ---
 {% raw %}
 Monellis Sourdough Pizza, a family-run pizzeria in Hastings Old Town, has been named the best in the world for 2026, topping The World's 100 Best Pizzerias, a list compiled by international travel and venue-ranking platform Worth a Journey.

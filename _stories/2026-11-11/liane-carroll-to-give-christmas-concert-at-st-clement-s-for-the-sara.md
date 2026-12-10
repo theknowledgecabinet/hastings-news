@@ -57,9 +57,9 @@ related:
 - url: /2026/12/01/st-leonards-wine-tasting-to-fund-hastings-sierra-leone-friendship-link/
   title: St Leonards wine tasting to fund Hastings Sierra Leone Friendship Link
   day: '2026-12-01'
-- url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
-  title: Christmas Tree Festival returns to St Clements Church
-  day: '2026-11-19'
+- url: /2026/12/10/soho-dukes-to-play-free-hastings-gig-for-mental-health-awareness/
+  title: Soho Dukes to play free Hastings gig for mental health awareness
+  day: '2026-12-10'
 ---
 {% raw %}
 Award-winning jazz artist Liane Carroll is to give a Christmas concert in Hastings to raise vital funds for the Sara Lee Trust, the local cancer charity.

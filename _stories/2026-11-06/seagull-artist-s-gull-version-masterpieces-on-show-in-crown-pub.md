@@ -63,6 +63,9 @@ related:
 - url: /2026/12/09/crown-pub-in-hastings-old-town-decorated-for-christmas/
   title: Crown pub in Hastings Old Town decorated for Christmas
   day: '2026-12-09'
+- url: /2026/12/10/the-albion-reveals-its-traditional-christmas-pie/
+  title: The Albion reveals its traditional Christmas pie
+  day: '2026-12-10'
 ---
 {% raw %}
 Hastings artist Bill Greenhead, known for his cartoon-style paintings of chip-stealing seagulls, has an exhibition in the Snug bar of the Crown in Hastings Old Town.

@@ -1,8 +1,8 @@
 {
- "day": "2026-12-09",
- "label": "Wednesday 9 December 2026",
- "issue": 50,
- "edition_label": "Evening edition",
+ "day": "2026-12-10",
+ "label": "Thursday 10 December 2026",
+ "issue": 51,
+ "edition_label": "Morning edition",
  "forecast": [
   {
    "day": "2026-12-10",
@@ -12,13 +12,13 @@
    "high": 12,
    "low": 10,
    "rain_chance": 80,
-   "rain_mm": 3.4,
+   "rain_mm": 3.8,
    "wind": 15,
-   "gusts": 32,
+   "gusts": 30,
    "direction": "westerly",
    "sunrise": "07:48",
    "sunset": "15:51",
-   "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 32 mph. Sunrise 07:48, sunset 15:51.",
+   "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51.",
    "label": "Today",
    "weekday": "Thu 10 Dec",
    "long": "Thursday 10 December"
@@ -50,78 +50,38 @@
    "name": "morning",
    "label": "Morning edition",
    "weather": {
-    "day": "2026-12-09",
-    "code": 51,
-    "words": "light drizzle",
-    "icon": "🌦️",
-    "high": 11,
-    "low": 9,
-    "rain_chance": 19,
-    "rain_mm": 0.5,
-    "wind": 11,
-    "gusts": 22,
-    "direction": "westerly",
-    "sunrise": "07:47",
-    "sunset": "15:51",
-    "summary": "Light drizzle possible (19% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
-   }
-  },
-  {
-   "name": "midday",
-   "label": "Midday edition",
-   "weather": {
-    "day": "2026-12-09",
-    "code": 51,
-    "words": "light drizzle",
-    "icon": "🌦️",
-    "high": 11,
-    "low": 9,
-    "rain_chance": 55,
-    "rain_mm": 1.0,
-    "wind": 10,
-    "gusts": 20,
-    "direction": "westerly",
-    "sunrise": "07:47",
-    "sunset": "15:51",
-    "summary": "Light drizzle possible (55% chance). A high of 11°C and a low of 9°C, a moderate breeze from the west. Sunrise 07:47, sunset 15:51."
-   }
-  },
-  {
-   "name": "evening",
-   "label": "Evening edition",
-   "weather": {
     "day": "2026-12-10",
-    "code": 55,
-    "words": "heavy drizzle",
-    "icon": "🌧️",
+    "code": 61,
+    "words": "light rain",
+    "icon": "🌦️",
     "high": 12,
     "low": 10,
-    "rain_chance": 76,
-    "rain_mm": 2.4,
+    "rain_chance": 80,
+    "rain_mm": 3.8,
     "wind": 15,
     "gusts": 30,
     "direction": "westerly",
     "sunrise": "07:48",
     "sunset": "15:51",
-    "summary": "Heavy drizzle likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51."
+    "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51."
    }
   }
  ],
  "weather": {
   "day": "2026-12-10",
-  "code": 55,
-  "words": "heavy drizzle",
-  "icon": "🌧️",
+  "code": 61,
+  "words": "light rain",
+  "icon": "🌦️",
   "high": 12,
   "low": 10,
-  "rain_chance": 76,
-  "rain_mm": 2.4,
+  "rain_chance": 80,
+  "rain_mm": 3.8,
   "wind": 15,
   "gusts": 30,
   "direction": "westerly",
   "sunrise": "07:48",
   "sunset": "15:51",
-  "summary": "Heavy drizzle likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51."
+  "summary": "Light rain likely. A high of 12°C and a low of 10°C, a moderate breeze from the west, gusting 30 mph. Sunrise 07:48, sunset 15:51."
  },
  "briefing": {
   "day": "2026-12-09",
@@ -143,6 +103,11 @@
   "title": "Sarah Whitear marries the 8th Earl Waldegrave in 1846"
  },
  "days": [
+  {
+   "day": "2026-12-10",
+   "url": "/2026/12/10/",
+   "label": "Thu 10 Dec"
+  },
   {
    "day": "2026-12-09",
    "url": "/2026/12/09/",
@@ -207,11 +172,6 @@
    "day": "2026-11-27",
    "url": "/2026/11/27/",
    "label": "Fri 27 Nov"
-  },
-  {
-   "day": "2026-11-26",
-   "url": "/2026/11/26/",
-   "label": "Thu 26 Nov"
   }
  ]
 }
