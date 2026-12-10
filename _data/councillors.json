@@ -1410,7 +1410,7 @@
   "since": "2026-05-07",
   "email": "cllr.mark.estcourt@eastsussex.gov.uk",
   "url": "/representatives/east-sussex-county/mark-estcourt/",
-  "attendance_text": "15 of 16 meetings (94%)",
+  "attendance_text": "16 of 17 meetings (94%)",
   "committees": [
    {
     "id": "133",
@@ -1438,8 +1438,8 @@
    }
   ],
   "tally": {
-   "expected": 16,
-   "present": 15,
+   "expected": 17,
+   "present": 16,
    "apologies": 1,
    "absent": 0,
    "attended": 6,
@@ -1450,6 +1450,31 @@
   "rate": 94,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-10",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "present",
+      "role": "Committee Member",
+      "committee": "Lead Member for Adult Social Care and Health",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=130&MId=6869&Ver=4",
+      "business": [
+       "Decisions made by the Lead Member on 19 November 2026",
+       "Approval for a 12-month extension, via explicit modification of the existing contract for the Assisted Discharge Service and Home from Hospital/Carer Crisis Service",
+       "Community Health & Wellbeing Workers",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex - exempt information"
+      ],
+      "decided": [
+       "Approval for a 12-month extension, via explicit modification of the existing contract for the Assisted Discharge Service and Home from Hospital/Carer Crisis Service",
+       "Community Health & Wellbeing Workers",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex - exempt information"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-08",
     "items": [
@@ -1934,7 +1959,7 @@
   "declarations_page": "https://democracy.eastsussex.gov.uk/mgListDeclarationsOfInterest.aspx?UID=5322",
   "also": [],
   "ref_raw": "5322",
-  "summary": "Mark Estcourt is a Reform UK councillor for Hastings - Hollington and Wishing Tree on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Adult Social Care and Health. In the last 12 months they were expected at 16 meetings and attended 15 (94%). The comparable figure is 84% for all East Sussex County Council councillors in this area and 91% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
+  "summary": "Mark Estcourt is a Reform UK councillor for Hastings - Hollington and Wishing Tree on East Sussex County Council, a councillor since May 2026. Their posts: Lead Member for Adult Social Care and Health. In the last 12 months they were expected at 17 meetings and attended 16 (94%). The comparable figure is 84% for all East Sussex County Council councillors in this area and 91% for its Reform UK councillors here. They sent apologies for 1 meeting. They also attended 7 meetings as a substitute or as a visiting councillor. They sit on 4 committees and bodies. They declared an interest at 1 meeting."
  },
  "escc-5295": {
   "name": "Karen Simnett",
@@ -2329,7 +2354,7 @@
    "present": 9,
    "apologies": 4,
    "absent": 0,
-   "attended": 11,
+   "attended": 12,
    "substitute": 2,
    "declarations": 0,
    "votes": 3
@@ -2337,6 +2362,31 @@
   "rate": 69,
   "upcoming": [],
   "days": [
+   {
+    "day": "2026-12-10",
+    "items": [
+     {
+      "kind": "meeting",
+      "how": "attended",
+      "role": "Other councillor",
+      "committee": "Lead Member for Adult Social Care and Health",
+      "url": "https://democracy.eastsussex.gov.uk/ieListDocuments.aspx?CId=130&MId=6869&Ver=4",
+      "business": [
+       "Decisions made by the Lead Member on 19 November 2026",
+       "Approval for a 12-month extension, via explicit modification of the existing contract for the Assisted Discharge Service and Home from Hospital/Carer Crisis Service",
+       "Community Health & Wellbeing Workers",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex - exempt information"
+      ],
+      "decided": [
+       "Approval for a 12-month extension, via explicit modification of the existing contract for the Assisted Discharge Service and Home from Hospital/Carer Crisis Service",
+       "Community Health & Wellbeing Workers",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex",
+       "Award of the contract for the Provision of Sensory Support Services in East Sussex - exempt information"
+      ]
+     }
+    ]
+   },
    {
     "day": "2026-12-03",
     "items": [
@@ -2904,7 +2954,7 @@
    }
   ],
   "ref_raw": "2302",
-  "summary": "Julia Hilton is a Green Party councillor for Hastings - Old Hastings and Tressell on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Green Party Group and Chair of Place Scrutiny Committee. In the last 12 months they were expected at 13 meetings and attended 9 (69%). The comparable figure is 84% for all East Sussex County Council councillors in this area and 80% for its Green Party councillors here. They sent apologies for 4 meetings. They also attended 13 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Place Scrutiny Committee. They took part in 3 named votes, voting the same way as most of their party group in 3."
+  "summary": "Julia Hilton is a Green Party councillor for Hastings - Old Hastings and Tressell on East Sussex County Council, a councillor since May 2021. Their posts: Leader of the Green Party Group and Chair of Place Scrutiny Committee. In the last 12 months they were expected at 13 meetings and attended 9 (69%). The comparable figure is 84% for all East Sussex County Council councillors in this area and 80% for its Green Party councillors here. They sent apologies for 4 meetings. They also attended 14 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Place Scrutiny Committee. They took part in 3 named votes, voting the same way as most of their party group in 3."
  },
  "escc-5316": {
   "name": "Shaun Dowling",
