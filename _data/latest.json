@@ -12,7 +12,7 @@
    "high": 10,
    "low": 2,
    "rain_chance": 38,
-   "rain_mm": 1.0,
+   "rain_mm": 0.9,
    "wind": 9,
    "gusts": 19,
    "direction": "northerly",
