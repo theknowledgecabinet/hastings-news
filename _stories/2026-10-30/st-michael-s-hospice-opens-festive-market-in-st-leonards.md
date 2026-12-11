@@ -62,9 +62,9 @@ related:
 - url: /2026/11/03/former-st-leonards-church-becomes-community-hub-with-weekly-market/
   title: Former St Leonards church becomes community hub with weekly market
   day: '2026-11-03'
-- url: /2026/12/04/mulberry-academy-st-leonards-to-hold-first-winter-fayre/
-  title: Mulberry Academy St Leonards to hold first winter fayre
-  day: '2026-12-04'
+- url: /2026/12/11/rotary-club-raises-nearly-2-500-for-st-michael-s-hospice/
+  title: Rotary Club raises nearly £2,500 for St Michael's Hospice
+  day: '2026-12-11'
 ---
 {% raw %}
 St Michael's Hospice is holding a two-day Festive Market at its Upper Maze Hill site in St Leonards on Saturday, November 14, and Sunday, November 15.

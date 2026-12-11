@@ -56,6 +56,9 @@ image:
   default: false
 checked: '2026-10-27T05:48:45+00:00'
 related:
+- url: /2026/12/11/hastings-council-to-review-antisemitism-definition/
+  title: Hastings council to review antisemitism definition
+  day: '2026-12-11'
 - url: /2026/11/05/labour-ends-cooperation-with-greens-on-11-councils/
   title: Labour ends cooperation with Greens on 11 councils
   day: '2026-11-05'

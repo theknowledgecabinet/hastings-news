@@ -57,15 +57,15 @@ image:
   default: false
 checked: '2026-10-29T19:29:26+00:00'
 related:
+- url: /2026/12/11/local-photographer-s-2027-calendars-support-warming-up-the-homeless/
+  title: Local photographer's 2027 calendars support Warming Up The Homeless
+  day: '2026-12-11'
 - url: /2026/12/10/soho-dukes-to-play-free-hastings-gig-for-mental-health-awareness/
   title: Soho Dukes to play free Hastings gig for mental health awareness
   day: '2026-12-10'
 - url: /2026/11/25/hastings-library-hosts-grief-workshops-and-photo-talk-in-december/
   title: Hastings Library hosts grief workshops and photo talk in December
   day: '2026-11-25'
-- url: /2026/11/24/surviving-christmas-cuts-hamper-numbers-to-800-as-costs-rise/
-  title: Surviving Christmas cuts hamper numbers to 800 as costs rise
-  day: '2026-11-24'
 ---
 {% raw %}
 Steve Fisher of P A Fisher & Son Family Butchers in Hastings is publishing a calendar featuring 12 independent butchers from across Great Britain to raise money for Mental Health UK.

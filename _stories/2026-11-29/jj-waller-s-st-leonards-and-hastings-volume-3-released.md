@@ -62,12 +62,12 @@ related:
 - url: /2026/12/07/the-bookkeeper-a-decade-of-second-hand-books-in-st-leonards/
   title: 'The Bookkeeper: A decade of second-hand books in St Leonards'
   day: '2026-12-07'
+- url: /2026/12/11/local-photographer-s-2027-calendars-support-warming-up-the-homeless/
+  title: Local photographer's 2027 calendars support Warming Up The Homeless
+  day: '2026-12-11'
 - url: /2026/11/24/hastings-old-town-traders-to-hold-late-night-christmas-shopping-event/
   title: Hastings Old Town traders to hold late-night Christmas shopping event
   day: '2026-11-24'
-- url: /2026/10/22/alabama-3-acoustic-show-at-st-leonard-s-church/
-  title: Alabama 3 acoustic show at St Leonard's Church
-  day: '2026-10-22'
 ---
 {% raw %}
 Photographer JJ Waller has released the third volume of his St Leonards and Hastings photography series in time for Christmas. The book is described by contributors Erica Smith and Tina Morris as a gift for local residents, capturing the town's change over the years.

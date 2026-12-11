@@ -63,9 +63,9 @@ related:
 - url: /2026/11/18/hastings-lions-donate-more-than-8-000-to-local-causes/
   title: Hastings Lions donate more than £8,000 to local causes
   day: '2026-11-18'
-- url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
-  title: Hastings to get £1.2 million Fairness Fund for community projects
-  day: '2026-10-28'
+- url: /2026/12/11/rotary-club-raises-nearly-2-500-for-st-michael-s-hospice/
+  title: Rotary Club raises nearly £2,500 for St Michael's Hospice
+  day: '2026-12-11'
 ---
 {% raw %}
 The 18th Smudger's Charity Golf Day has raised more than £7,500, taking the total raised since the charity launched to more than £110,000, the Hastings Observer reports.

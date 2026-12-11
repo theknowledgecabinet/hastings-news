@@ -63,9 +63,9 @@ related:
 - url: /2026/11/20/smudger-s-charity-golf-day-raises-over-7-500-for-two-local-causes/
   title: Smudger's Charity Golf Day raises over £7,500 for two local causes
   day: '2026-11-20'
-- url: /2026/10/27/hastings-round-table-donates-10-000-to-conquest-hospital-appeal/
-  title: Hastings Round Table donates £10,000 to Conquest Hospital appeal
-  day: '2026-10-27'
+- url: /2026/12/11/rotary-club-raises-nearly-2-500-for-st-michael-s-hospice/
+  title: Rotary Club raises nearly £2,500 for St Michael's Hospice
+  day: '2026-12-11'
 ---
 {% raw %}
 Hastings Lions has donated more than £8,000 to local causes.

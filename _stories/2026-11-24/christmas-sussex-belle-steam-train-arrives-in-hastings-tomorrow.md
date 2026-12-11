@@ -60,15 +60,15 @@ image:
   default: false
 checked: '2026-11-24T18:43:50+00:00'
 related:
+- url: /2026/12/11/hastings-miniature-railway-runs-lit-up-christmas-specials/
+  title: Hastings Miniature Railway runs lit-up Christmas specials
+  day: '2026-12-11'
 - url: /2026/12/10/illuminated-christmas-tractor-run-returns-to-hastings-on-saturday/
   title: Illuminated Christmas Tractor Run returns to Hastings on Saturday
   day: '2026-12-10'
 - url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
   title: Christmas Tree Festival returns to St Clements Church
   day: '2026-11-19'
-- url: /2026/12/02/christmas-crafts-and-market-planned-at-hastings-country-park/
-  title: Christmas crafts and market planned at Hastings Country Park
-  day: '2026-12-02'
 ---
 {% raw %}
 The Christmas Sussex Belle, a historic steam train operated by The Railway Touring Company, is due to visit Hastings tomorrow, November 25. The train will arrive at Hastings station at 3:53pm, hauled by a diesel locomotive from Eastbourne.

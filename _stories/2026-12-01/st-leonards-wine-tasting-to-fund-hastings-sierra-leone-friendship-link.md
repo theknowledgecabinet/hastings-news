@@ -58,15 +58,15 @@ image:
   default: false
 checked: '2026-12-01T18:44:18+00:00'
 related:
+- url: /2026/12/11/rotary-club-raises-nearly-2-500-for-st-michael-s-hospice/
+  title: Rotary Club raises nearly £2,500 for St Michael's Hospice
+  day: '2026-12-11'
 - url: /2026/12/04/mulberry-academy-st-leonards-to-hold-first-winter-fayre/
   title: Mulberry Academy St Leonards to hold first winter fayre
   day: '2026-12-04'
 - url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
   title: Arts on Prescription moves Snowflake Ball to St Leonards Church
   day: '2026-12-01'
-- url: /2026/11/30/local-filmmaker-to-screen-decades-of-hastings-event-footage/
-  title: Local filmmaker to screen decades of Hastings event footage
-  day: '2026-11-30'
 ---
 {% raw %}
 A wine tasting evening is due to take place at St Leonards CE Primary Academy on Saturday 12 December to raise funds for the Hastings Sierra Leone Friendship Link.

@@ -61,12 +61,12 @@ related:
 - url: /2026/10/30/st-michael-s-hospice-opens-festive-market-in-st-leonards/
   title: St Michael's Hospice opens Festive Market in St Leonards
   day: '2026-10-30'
+- url: /2026/12/11/rotary-club-raises-nearly-2-500-for-st-michael-s-hospice/
+  title: Rotary Club raises nearly £2,500 for St Michael's Hospice
+  day: '2026-12-11'
 - url: /2026/11/16/planning-round-up-hmo-proposals-in-st-leonards-among-latest/
   title: 'Planning round-up: HMO proposals in St Leonards among latest applications'
   day: '2026-11-16'
-- url: /2026/10/27/white-rock-gardens-could-get-covered-padel-and-tennis-courts/
-  title: White Rock Gardens could get covered padel and tennis courts
-  day: '2026-10-27'
 ---
 {% raw %}
 St Michael's Hospice is recruiting new gardens across Hastings and Rother to join its Open Gardens programme in 2027. The initiative aims to raise vital funds for local hospice care while allowing residents to share their outdoor spaces with visitors.

@@ -55,15 +55,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/11/hastings-miniature-railway-runs-lit-up-christmas-specials/
+  title: Hastings Miniature Railway runs lit-up Christmas specials
+  day: '2026-12-11'
 - url: /2026/12/01/arts-on-prescription-moves-snowflake-ball-to-st-leonards-church/
   title: Arts on Prescription moves Snowflake Ball to St Leonards Church
   day: '2026-12-01'
 - url: /2026/12/02/spun-glass-theatre-hosts-final-pizza-and-plays-night-at-stade-hall/
   title: Spun Glass Theatre hosts final Pizza and Plays night at Stade Hall
   day: '2026-12-02'
-- url: /2026/11/19/christmas-tree-festival-returns-to-st-clements-church/
-  title: Christmas Tree Festival returns to St Clements Church
-  day: '2026-11-19'
 ---
 {% raw %}
 Sensory Soft Play is hosting a sensory-friendly Santa grotto at Clements Hall in Hastings on Saturday 19 December 2026. The event is designed specifically for children with Special Educational Needs and Disabilities (SEND), offering a low-arousal environment with low-level lighting and wheelchair access.

@@ -62,12 +62,12 @@ related:
 - url: /2026/11/07/local-band-raises-3-000-for-warming-up-the-homeless/
   title: Local band raises £3,000 for Warming Up the Homeless
   day: '2026-11-07'
+- url: /2026/12/11/local-photographer-s-2027-calendars-support-warming-up-the-homeless/
+  title: Local photographer's 2027 calendars support Warming Up The Homeless
+  day: '2026-12-11'
 - url: /2026/11/18/hastings-asking-rents-up-to-23-above-ons-average-housing-data-shows/
   title: Hastings asking rents up to 23% above ONS average, housing data shows
   day: '2026-11-18'
-- url: /2026/11/27/new-youth-hub-opens-at-6-7-cornwallis-street-in-hastings/
-  title: New youth hub opens at 6-7 Cornwallis Street in Hastings
-  day: '2026-11-27'
 ---
 {% raw %}
 Warming up The Homeless (WuTH) reports that demand for its services is growing by 25 to 30 per cent each year. The charity, set up ten years ago, runs a night shelter and day centre from Gizmo House on Priory Street in Hastings. It also operates a distribution centre in Bexhill that cooks hot meals for over 1,000 people weekly.
