@@ -59,12 +59,12 @@ related:
 - url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
   title: 'Political accountability: Council approves new payment model for care homes'
   day: '2026-11-29'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/
   title: Hastings care home residents to be re-housed after funding dispute
   day: '2026-11-27'
-- url: /2026/11/26/ombudsman-upholds-complaint-against-east-sussex-county-council/
-  title: Ombudsman upholds complaint against East Sussex County Council
-  day: '2026-11-26'
 ---
 {% raw %}
 People in East Sussex who pay towards adult social care will get a simpler way to claim support for disability-related costs, the county council has approved.

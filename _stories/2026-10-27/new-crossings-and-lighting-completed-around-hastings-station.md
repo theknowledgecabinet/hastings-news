@@ -49,15 +49,15 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Front_of_Hastings_Station_-_geograph.org.uk_-_1751004.jpg
   default: false
 related:
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/11/05/hastings-care-home-rated-good-across-all-five-cqc-areas/
   title: Hastings care home rated 'Good' across all five CQC areas
   day: '2026-11-05'
 - url: /2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/
   title: Hastings care home residents to be re-housed after funding dispute
   day: '2026-11-27'
-- url: /2026/11/03/one-east-sussex-reorganisation-to-proceed-with-four-lewes-wards/
-  title: One East Sussex reorganisation to proceed, with four Lewes wards moving to Brighton
-  day: '2026-11-03'
 ---
 {% raw %}
 The improvement works around Hastings railway station have been completed, East Sussex County Council has said.

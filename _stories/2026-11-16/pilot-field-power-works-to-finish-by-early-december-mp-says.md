@@ -63,9 +63,9 @@ related:
 - url: /2026/11/21/hastings-water-supply-under-pressure-as-reservoir-stands-at-41-per/
   title: Hastings water supply under pressure as reservoir stands at 41 per cent
   day: '2026-11-21'
-- url: /2026/11/04/work-begins-on-27-luxury-flats-development-in-st-leonards/
-  title: Work begins on 27 'luxury flats' development in St Leonards
-  day: '2026-11-04'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 ---
 {% raw %}
 UK Power Networks has been working on an underground electrical main in the Pilot Field area of Hastings, and the works have caused a number of power cuts and noisy temporary generators in the neighbourhood in recent months.

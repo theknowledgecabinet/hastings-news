@@ -60,12 +60,12 @@ related:
 - url: /2026/11/27/hastings-care-home-residents-to-be-re-housed-after-funding-dispute/
   title: Hastings care home residents to be re-housed after funding dispute
   day: '2026-11-27'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/11/03/one-east-sussex-reorganisation-to-proceed-with-four-lewes-wards/
   title: One East Sussex reorganisation to proceed, with four Lewes wards moving to Brighton
   day: '2026-11-03'
-- url: /2026/11/22/simpler-disability-allowance-set-for-east-sussex-care-users/
-  title: Simpler disability allowance set for East Sussex care users
-  day: '2026-11-22'
 ---
 {% raw %}
 East Sussex County Council is looking for a local group to take on the lease of Hollington Community Centre in Old Church Road, after saying the building needs significant investment to bring it back into good repair.

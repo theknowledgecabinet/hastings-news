@@ -62,9 +62,9 @@ related:
 - url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
   title: Hastings council to consider Age Friendly strategy for older residents
   day: '2026-11-04'
-- url: /2026/11/23/council-leader-joins-active-hastings-for-20th-anniversary/
-  title: Council leader joins Active Hastings for 20th anniversary
-  day: '2026-11-23'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 ---
 {% raw %}
 Hastings Rollers held its first meeting last week, bringing together residents to share experiences of navigating the town. The gathering was organised by Hastings Borough Council, with attendees hearing from Bexhill Town Councillor John Lee and the Hastings Disability Group about available services.

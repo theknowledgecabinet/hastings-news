@@ -60,12 +60,12 @@ related:
 - url: /2026/11/21/hastings-water-supply-under-pressure-as-reservoir-stands-at-41-per/
   title: Hastings water supply under pressure as reservoir stands at 41 per cent
   day: '2026-11-21'
+- url: /2026/12/11/hastings-local-plan-decision-delayed-to-march-2027/
+  title: Hastings Local Plan decision delayed to March 2027
+  day: '2026-12-11'
 - url: /2026/10/30/hastings-cabinet-to-discuss-fee-freeze-and-heritage-funding-on-9/
   title: Hastings Cabinet to discuss fee freeze and heritage funding on 9 November
   day: '2026-10-30'
-- url: /2026/11/22/political-accountability-hastings-museum-committee-meets-minutes-not/
-  title: 'Political accountability: Hastings Museum Committee meets, minutes not yet published'
-  day: '2026-11-22'
 ---
 {% raw %}
 Hastings Borough Council’s recycling rate has fallen to its lowest level since 2015, according to government statistics. In 2025, the borough recycled 29.5% of its household waste, down from 32.2% two years prior. This figure sits well below the national average of 41.5%.

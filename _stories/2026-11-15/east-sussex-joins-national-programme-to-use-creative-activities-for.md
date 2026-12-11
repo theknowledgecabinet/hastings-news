@@ -53,15 +53,15 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Seven_Sisters_Panorama,_East_Sussex,_England_-_May_2009.jpg
   default: false
 related:
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/12/10/east-sussex-council-urges-residents-to-use-free-warm-home-check/
   title: East Sussex council urges residents to use free Warm Home Check service
   day: '2026-12-10'
 - url: /2026/11/22/simpler-disability-allowance-set-for-east-sussex-care-users/
   title: Simpler disability allowance set for East Sussex care users
   day: '2026-11-22'
-- url: /2026/11/04/council-to-seek-group-to-take-lease-of-hollington-community-centre/
-  title: Council to seek group to take lease of Hollington Community Centre
-  day: '2026-11-04'
 ---
 {% raw %}
 East Sussex County Council has been selected to join a national programme that uses creative and cultural activities to improve health and wellbeing.

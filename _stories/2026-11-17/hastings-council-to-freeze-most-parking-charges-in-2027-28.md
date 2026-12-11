@@ -64,9 +64,9 @@ related:
 - url: /2026/10/30/hastings-cabinet-to-discuss-fee-freeze-and-heritage-funding-on-9/
   title: Hastings Cabinet to discuss fee freeze and heritage funding on 9 November
   day: '2026-10-30'
-- url: /2026/11/11/hastings-council-budgets-1-937-861-for-st-mary-in-the-castle-in-2026/
-  title: Hastings council budgets £1,937,861 for St Mary in the Castle in 2026/27
-  day: '2026-11-11'
+- url: /2026/12/11/hastings-local-plan-decision-delayed-to-march-2027/
+  title: Hastings Local Plan decision delayed to March 2027
+  day: '2026-12-11'
 ---
 {% raw %}
 Hastings council has confirmed plans to freeze most pay-and-display parking charges for 2027/28, following three years of increases. Cabinet members backed the proposals on Monday (9 November) ahead of a full council vote.

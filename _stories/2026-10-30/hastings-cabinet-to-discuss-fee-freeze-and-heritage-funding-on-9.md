@@ -71,9 +71,9 @@ related:
 - url: /2026/11/17/hastings-council-to-freeze-most-parking-charges-in-2027-28/
   title: Hastings council to freeze most parking charges in 2027/28
   day: '2026-11-17'
-- url: /2026/12/04/foreshore-trust-accounts-due-for-committee-approval/
-  title: Foreshore Trust accounts due for committee approval
-  day: '2026-12-04'
+- url: /2026/12/11/hastings-local-plan-decision-delayed-to-march-2027/
+  title: Hastings Local Plan decision delayed to March 2027
+  day: '2026-12-11'
 ---
 {% raw %}
 Hastings Borough Council's Cabinet will meet on Monday 9 November to discuss a range of reports, the council said.

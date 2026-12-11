@@ -64,9 +64,9 @@ related:
 - url: /2026/11/22/political-accountability-hastings-museum-committee-meets-minutes-not/
   title: 'Political accountability: Hastings Museum Committee meets, minutes not yet published'
   day: '2026-11-22'
-- url: /2026/11/11/hastings-council-budgets-1-937-861-for-st-mary-in-the-castle-in-2026/
-  title: Hastings council budgets £1,937,861 for St Mary in the Castle in 2026/27
-  day: '2026-11-11'
+- url: /2026/12/11/hastings-local-plan-decision-delayed-to-march-2027/
+  title: Hastings Local Plan decision delayed to March 2027
+  day: '2026-12-11'
 ---
 {% raw %}
 Hastings Borough Council’s Charity Committee is due to consider the Foreshore Trust’s Annual Report and Final Accounts for 2025/26 on Monday 14 December. The meeting will take place at the Council Chamber in Muriel Matters House, Breeds Place, Hastings.

@@ -62,6 +62,9 @@ related:
 - url: /2026/11/10/bexhill-leisure-centre-named-uk-active-awards-finalist/
   title: Bexhill Leisure Centre named UK Active Awards finalist
   day: '2026-11-10'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 ---
 {% raw %}
 Fiona Yurteri, Home Manager at Care UK's Southlands Place on Hastings Road in Bexhill-on-Sea, has been shortlisted for the Leader of the Year Award at the East Sussex Care Awards 2026.

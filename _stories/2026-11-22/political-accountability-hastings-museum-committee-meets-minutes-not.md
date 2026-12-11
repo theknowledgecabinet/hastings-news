@@ -66,12 +66,12 @@ related:
 - url: /2026/10/30/hastings-cabinet-to-discuss-fee-freeze-and-heritage-funding-on-9/
   title: Hastings Cabinet to discuss fee freeze and heritage funding on 9 November
   day: '2026-10-30'
+- url: /2026/12/11/hastings-local-plan-decision-delayed-to-march-2027/
+  title: Hastings Local Plan decision delayed to March 2027
+  day: '2026-12-11'
 - url: /2026/11/05/hastings-draft-local-plan-convent-site-open-for-comment-until-12/
   title: 'Hastings Draft Local Plan: Convent site open for comment until 12 November'
   day: '2026-11-05'
-- url: /2026/12/04/foreshore-trust-accounts-due-for-committee-approval/
-  title: Foreshore Trust accounts due for committee approval
-  day: '2026-12-04'
 series: accountability
 series_label: Political accountability
 series_record: /accountability/week/2026-11-21/hastings-borough/

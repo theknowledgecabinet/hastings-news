@@ -57,15 +57,15 @@ image:
   page: ''
   default: false
 related:
+- url: /2026/12/11/hastings-local-plan-decision-delayed-to-march-2027/
+  title: Hastings Local Plan decision delayed to March 2027
+  day: '2026-12-11'
 - url: /2026/11/22/political-accountability-hastings-museum-committee-meets-minutes-not/
   title: 'Political accountability: Hastings Museum Committee meets, minutes not yet published'
   day: '2026-11-22'
 - url: /2026/10/30/hastings-cabinet-to-discuss-fee-freeze-and-heritage-funding-on-9/
   title: Hastings Cabinet to discuss fee freeze and heritage funding on 9 November
   day: '2026-10-30'
-- url: /2026/11/12/hastings-council-rejects-community-asset-bid-for-st-leonards-convent/
-  title: Hastings council rejects community asset bid for St Leonards convent site
-  day: '2026-11-12'
 ---
 {% raw %}
 The deadline for the public to comment on the Hastings Borough Council's Draft Local Plan is Thursday 12 November, and one of the most argued-over parts of it is what happens to the Convent of the Holy Child Jesus in Lower Bohemia.

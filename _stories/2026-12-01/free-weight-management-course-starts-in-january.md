@@ -63,12 +63,12 @@ related:
 - url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
   title: Hastings council to consider Age Friendly strategy for older residents
   day: '2026-11-04'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/11/05/gp-link-worker-helping-hastings-residents-with-long-term-conditions/
   title: GP link worker helping Hastings residents with long-term conditions get active
   day: '2026-11-05'
-- url: /2026/11/23/council-leader-joins-active-hastings-for-20th-anniversary/
-  title: Council leader joins Active Hastings for 20th anniversary
-  day: '2026-11-23'
 ---
 {% raw %}
 Active Hastings is inviting residents to join its free Lean In To It weight management course, which begins in January 2027. The 12-week programme is designed for adults aged 18 and over living in Hastings and surrounding areas with a body mass index (BMI) of 30 or above.

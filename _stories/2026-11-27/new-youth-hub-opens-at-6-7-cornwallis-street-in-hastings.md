@@ -62,9 +62,9 @@ related:
 - url: /2026/11/04/hastings-council-to-consider-age-friendly-strategy-for-older-residents/
   title: Hastings council to consider Age Friendly strategy for older residents
   day: '2026-11-04'
-- url: /2026/11/12/new-wheelchair-and-mobility-scooter-support-group-launched-in-hastings/
-  title: New wheelchair and mobility scooter support group launched in Hastings
-  day: '2026-11-12'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 ---
 {% raw %}
 A new youth hub has opened at 6-7 Cornwallis Street in Hastings. The Department for Work and Pensions (DWP) said the facility is open Monday to Friday and is part of a government plan to deliver a youth hub in every area of the UK.

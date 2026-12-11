@@ -61,15 +61,15 @@ image:
   default: false
 checked: '2026-10-27T05:39:16+00:00'
 related:
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/11/02/free-off-grid-solar-workshops-coming-to-hastings-and-battle/
   title: Free off-grid solar workshops coming to Hastings and Battle
   day: '2026-11-02'
 - url: /2026/11/03/free-parking-at-hastings-council-car-parks-in-december/
   title: Free parking at Hastings council car parks in December
   day: '2026-11-03'
-- url: /2026/10/29/hastings-business-group-welcomes-budget-rates-relief-package/
-  title: Hastings business group welcomes Budget rates relief package
-  day: '2026-10-29'
 ---
 {% raw %}
 A new free business support pilot will reach independent shops and businesses in selected East Sussex high streets, including Hastings Old Town and Rye, the county council said.

@@ -52,15 +52,15 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hastings_Town_Hall_-_geograph.org.uk_-_1197481.jpg
   default: false
 related:
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/10/28/hastings-to-get-1-2-million-fairness-fund-for-community-projects/
   title: Hastings to get £1.2 million Fairness Fund for community projects
   day: '2026-10-28'
 - url: /2026/10/28/one-in-ten-young-adults-in-hastings-on-unemployment-benefits/
   title: One in ten young adults in Hastings on unemployment benefits
   day: '2026-10-28'
-- url: /2026/11/13/rewilding-sessions-help-children-feel-calmer-hastings-project-says/
-  title: Rewilding sessions help children feel calmer, Hastings project says
-  day: '2026-11-13'
 ---
 {% raw %}
 Hastings Borough Council's Resettlement Employability Project has supported more than 384 people since launching in 2023, with 264 participants moving into employment or education, the council said. That includes 56 people so far this year.

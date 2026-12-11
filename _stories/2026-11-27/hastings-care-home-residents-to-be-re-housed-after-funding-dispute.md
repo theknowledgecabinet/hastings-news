@@ -70,12 +70,12 @@ related:
 - url: /2026/11/04/council-to-seek-group-to-take-lease-of-hollington-community-centre/
   title: Council to seek group to take lease of Hollington Community Centre
   day: '2026-11-04'
+- url: /2026/12/11/council-approves-hastings-health-worker-pilot-and-service-extensions/
+  title: Council approves Hastings health worker pilot and service extensions
+  day: '2026-12-11'
 - url: /2026/11/03/one-east-sussex-reorganisation-to-proceed-with-four-lewes-wards/
   title: One East Sussex reorganisation to proceed, with four Lewes wards moving to Brighton
   day: '2026-11-03'
-- url: /2026/11/29/political-accountability-council-approves-new-payment-model-for-care/
-  title: 'Political accountability: Council approves new payment model for care homes'
-  day: '2026-11-29'
 ---
 {% raw %}
 East Sussex County Council is working to find new accommodation for 28 residents of Old Hastings House after failing to agree on increased placement costs.
