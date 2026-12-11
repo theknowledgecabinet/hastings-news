@@ -3550,7 +3550,7 @@
   "since": null,
   "email": "cllr.sorrell.marlow-eastwood@hastings.gov.uk",
   "url": "/representatives/hastings-borough/sorrell-marlow-eastwood/",
-  "attendance_text": "14 of 15 meetings (93%)",
+  "attendance_text": "13 of 14 meetings (93%)",
   "committees": [
    {
     "id": "168",
@@ -3572,8 +3572,8 @@
    }
   ],
   "tally": {
-   "expected": 15,
-   "present": 14,
+   "expected": 14,
+   "present": 13,
    "apologies": 1,
    "absent": 0,
    "attended": 0,
@@ -3878,25 +3878,6 @@
       "text": "Councillor Minute Interest Marlow-Eastwood 4."
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=1175",
@@ -3905,7 +3886,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1175",
   "also": [],
   "ref_raw": "1175",
-  "summary": "Sorrell Marlow-Eastwood is a Conservative councillor for Ashdown on Hastings Borough Council. In the last 12 months they were expected at 15 meetings and attended 14 (93%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 74% for its Conservative councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Sorrell Marlow-Eastwood is a Conservative councillor for Ashdown on Hastings Borough Council. In the last 12 months they were expected at 14 meetings and attended 13 (93%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 73% for its Conservative councillors here. They sent apologies for 1 meeting. They sit on 3 committees and bodies. They declared an interest at 2 meetings."
  },
  "hbc-2803": {
   "name": "Will Rumfitt",
@@ -4308,7 +4289,7 @@
   "since": null,
   "email": "Cllr.Yunis.Smith@Hastings.gov.uk",
   "url": "/representatives/hastings-borough/yunis-smith/",
-  "attendance_text": "18 of 21 meetings (86%)",
+  "attendance_text": "17 of 20 meetings (85%)",
   "committees": [
    {
     "id": "168",
@@ -4330,8 +4311,8 @@
    }
   ],
   "tally": {
-   "expected": 21,
-   "present": 18,
+   "expected": 20,
+   "present": 17,
    "apologies": 3,
    "absent": 0,
    "attended": 0,
@@ -4339,7 +4320,7 @@
    "declarations": 1,
    "votes": 0
   },
-  "rate": 86,
+  "rate": 85,
   "upcoming": [],
   "days": [
    {
@@ -4741,25 +4722,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2310",
@@ -4768,7 +4730,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2310",
   "also": [],
   "ref_raw": "2310",
-  "summary": "Yunis Smith is a Green Party councillor for Baird on Hastings Borough Council. Their posts: Deputy Mayor & Migrant Champion. In the last 12 months they were expected at 21 meetings and attended 18 (86%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 3 committees and bodies, chairing Planning Committee. They declared an interest at 1 meeting."
+  "summary": "Yunis Smith is a Green Party councillor for Baird on Hastings Borough Council. Their posts: Deputy Mayor & Migrant Champion. In the last 12 months they were expected at 20 meetings and attended 17 (85%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 3 committees and bodies, chairing Planning Committee. They declared an interest at 1 meeting."
  },
  "hbc-2804": {
   "name": "Archie Lauchlan",
@@ -6359,7 +6321,7 @@
   "since": null,
   "email": "cllr.adele.bates@hastings.gov.uk",
   "url": "/representatives/hastings-borough/adele-bates/",
-  "attendance_text": "10 of 13 meetings (77%)",
+  "attendance_text": "10 of 12 meetings (83%)",
   "committees": [
    {
     "id": "173",
@@ -6393,16 +6355,16 @@
    }
   ],
   "tally": {
-   "expected": 13,
+   "expected": 12,
    "present": 10,
-   "apologies": 3,
+   "apologies": 2,
    "absent": 0,
    "attended": 0,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
   },
-  "rate": 77,
+  "rate": 83,
   "upcoming": [],
   "days": [
    {
@@ -6630,25 +6592,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "apologies",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2313",
@@ -6657,7 +6600,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2313",
   "also": [],
   "ref_raw": "2313",
-  "summary": "Adele Bates is a Green Party councillor for Central St Leonards on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 10 (77%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 3 meetings. They sit on 5 committees and bodies, chairing Council Appointments Committee."
+  "summary": "Adele Bates is a Green Party councillor for Central St Leonards on Hastings Borough Council. In the last 12 months they were expected at 12 meetings and attended 10 (83%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 5 committees and bodies, chairing Council Appointments Committee."
  },
  "hbc-2806": {
   "name": "Solly Solamito",
@@ -7294,7 +7237,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=1173",
   "also": [],
   "ref_raw": "1173",
-  "summary": "Paul Foster is a Conservative councillor for Conquest on Hastings Borough Council, a councillor since May 2024. Their posts: Conservative Group Leader. In the last 12 months they were expected at 16 meetings and attended 9 (56%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 74% for its Conservative councillors here. They sent apologies for 6 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
+  "summary": "Paul Foster is a Conservative councillor for Conquest on Hastings Borough Council, a councillor since May 2024. Their posts: Conservative Group Leader. In the last 12 months they were expected at 16 meetings and attended 9 (56%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 73% for its Conservative councillors here. They sent apologies for 6 meetings and were recorded absent without apologies at 1. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 5 committees and bodies."
  },
  "hbc-2807": {
   "name": "Rob Drew",
@@ -7528,7 +7471,7 @@
   "since": null,
   "email": "cllr.amanda.jobson@hastings.gov.uk",
   "url": "/representatives/hastings-borough/amanda-jobson/",
-  "attendance_text": "18 of 18 meetings (100%)",
+  "attendance_text": "17 of 17 meetings (100%)",
   "committees": [
    {
     "id": "168",
@@ -7562,8 +7505,8 @@
    }
   ],
   "tally": {
-   "expected": 18,
-   "present": 18,
+   "expected": 17,
+   "present": 17,
    "apologies": 0,
    "absent": 0,
    "attended": 0,
@@ -7908,25 +7851,6 @@
       ]
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2158",
@@ -7941,7 +7865,7 @@
    }
   ],
   "ref_raw": "2158",
-  "summary": "Amanda Jobson is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Older Persons Champion. In the last 12 months they were expected at 18 meetings and attended 18 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sit on 5 committees and bodies, chairing Licensing Committee."
+  "summary": "Amanda Jobson is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Older Persons Champion. In the last 12 months they were expected at 17 meetings and attended 17 (100%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sit on 5 committees and bodies, chairing Licensing Committee."
  },
  "hbc-2314": {
   "name": "Paula Warne",
@@ -7954,7 +7878,7 @@
   "since": null,
   "email": "cllr.paula.warne@hastings.gov.uk",
   "url": "/representatives/hastings-borough/paula-warne/",
-  "attendance_text": "22 of 24 meetings (92%)",
+  "attendance_text": "21 of 23 meetings (91%)",
   "committees": [
    {
     "id": "158",
@@ -7994,8 +7918,8 @@
    }
   ],
   "tally": {
-   "expected": 24,
-   "present": 22,
+   "expected": 23,
+   "present": 21,
    "apologies": 2,
    "absent": 0,
    "attended": 0,
@@ -8003,7 +7927,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 92,
+  "rate": 91,
   "upcoming": [],
   "days": [
    {
@@ -8453,25 +8377,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2314",
@@ -8480,7 +8385,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2314",
   "also": [],
   "ref_raw": "2314",
-  "summary": "Paula Warne is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Mayor of the Borough of Hastings. In the last 12 months they were expected at 24 meetings and attended 22 (92%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 6 committees and bodies, chairing Full Council."
+  "summary": "Paula Warne is a Green Party councillor for Gensing on Hastings Borough Council. Their posts: Mayor of the Borough of Hastings. In the last 12 months they were expected at 23 meetings and attended 21 (91%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 2 meetings. They sit on 6 committees and bodies, chairing Full Council."
  },
  "hbc-2315": {
   "name": "Danuta Kean",
@@ -8493,7 +8398,7 @@
   "since": null,
   "email": "cllr.danuta.kean@hastings.gov.uk",
   "url": "/representatives/hastings-borough/danuta-kean/",
-  "attendance_text": "8 of 11 meetings (73%)",
+  "attendance_text": "8 of 10 meetings (80%)",
   "committees": [
    {
     "id": "158",
@@ -8509,16 +8414,16 @@
    }
   ],
   "tally": {
-   "expected": 11,
+   "expected": 10,
    "present": 8,
-   "apologies": 3,
+   "apologies": 2,
    "absent": 0,
    "attended": 0,
    "substitute": 0,
    "declarations": 0,
    "votes": 0
   },
-  "rate": 73,
+  "rate": 80,
   "upcoming": [],
   "days": [
    {
@@ -8718,25 +8623,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "apologies",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2315",
@@ -8745,7 +8631,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2315",
   "also": [],
   "ref_raw": "2315",
-  "summary": "Danuta Kean is an Independent councillor for Hollington on Hastings Borough Council. In the last 12 months they were expected at 11 meetings and attended 8 (73%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 54% for its Independent councillors here. They sent apologies for 3 meetings. They sit on 2 committees and bodies, chairing Audit Committee."
+  "summary": "Danuta Kean is an Independent councillor for Hollington on Hastings Borough Council. In the last 12 months they were expected at 10 meetings and attended 8 (80%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 55% for its Independent councillors here. They sent apologies for 2 meetings. They sit on 2 committees and bodies, chairing Audit Committee."
  },
  "hbc-2808": {
   "name": "Will Chapman",
@@ -11532,7 +11418,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2317",
   "also": [],
   "ref_raw": "2317",
-  "summary": "Billie Barnes is a Labour councillor for Silverhill on Hastings Borough Council. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Labour councillors here. They were recorded absent without apologies at 1. They sit on 2 committees and bodies."
+  "summary": "Billie Barnes is a Labour councillor for Silverhill on Hastings Borough Council. In the last 12 months they were expected at 6 meetings and attended 5 (83%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Labour councillors here. They were recorded absent without apologies at 1. They sit on 2 committees and bodies."
  },
  "hbc-2812": {
   "name": "Dulcie Reynolds",
@@ -11766,7 +11652,7 @@
   "since": null,
   "email": "cllr.andy.batsford@hastings.gov.uk",
   "url": "/representatives/hastings-borough/andy-batsford/",
-  "attendance_text": "5 of 13 meetings (38%)",
+  "attendance_text": "4 of 12 meetings (33%)",
   "committees": [
    {
     "id": "168",
@@ -11782,8 +11668,8 @@
    }
   ],
   "tally": {
-   "expected": 13,
-   "present": 5,
+   "expected": 12,
+   "present": 4,
    "apologies": 7,
    "absent": 1,
    "attended": 0,
@@ -11791,7 +11677,7 @@
    "declarations": 0,
    "votes": 0
   },
-  "rate": 38,
+  "rate": 33,
   "upcoming": [],
   "days": [
    {
@@ -12020,25 +11906,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=110",
@@ -12047,7 +11914,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=110",
   "also": [],
   "ref_raw": "110",
-  "summary": "Andy Batsford is an Independent councillor for St Helens on Hastings Borough Council. In the last 12 months they were expected at 13 meetings and attended 5 (38%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 54% for its Independent councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 1. They sit on 2 committees and bodies."
+  "summary": "Andy Batsford is an Independent councillor for St Helens on Hastings Borough Council. In the last 12 months they were expected at 12 meetings and attended 4 (33%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 55% for its Independent councillors here. They sent apologies for 7 meetings and were recorded absent without apologies at 1. They sit on 2 committees and bodies."
  },
  "hbc-2813": {
   "name": "Peter Clarke",
@@ -12355,7 +12222,7 @@
   "since": null,
   "email": "cllr.glenn.haffenden@hastings.gov.uk",
   "url": "/representatives/hastings-borough/glenn-haffenden/",
-  "attendance_text": "17 of 18 meetings (94%)",
+  "attendance_text": "16 of 17 meetings (94%)",
   "committees": [
    {
     "id": "130",
@@ -12377,8 +12244,8 @@
    }
   ],
   "tally": {
-   "expected": 18,
-   "present": 17,
+   "expected": 17,
+   "present": 16,
    "apologies": 1,
    "absent": 0,
    "attended": 0,
@@ -12804,25 +12671,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Guest",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=2159",
@@ -12831,7 +12679,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2159",
   "also": [],
   "ref_raw": "2159",
-  "summary": "Glenn Haffenden is a Green Party councillor for Tressell on Hastings Borough Council. Their posts: Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder. In the last 12 months they were expected at 18 meetings and attended 17 (94%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Cabinet and Employment Committee."
+  "summary": "Glenn Haffenden is a Green Party councillor for Tressell on Hastings Borough Council. Their posts: Leader of the Council and Housing, Health, Active Communities and LGR Portfolio Holder. In the last 12 months they were expected at 17 meetings and attended 16 (94%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 88% for its Green Party councillors here. They sent apologies for 1 meeting. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Cabinet and Employment Committee."
  },
  "hbc-2319": {
   "name": "Natalie Gaimster",
@@ -13438,7 +13286,7 @@
   "since": null,
   "email": "cllr.trevor.webb@hastings.gov.uk",
   "url": "/representatives/hastings-borough/trevor-webb/",
-  "attendance_text": "15 of 19 meetings (79%)",
+  "attendance_text": "14 of 18 meetings (78%)",
   "committees": [
    {
     "id": "158",
@@ -13478,8 +13326,8 @@
    }
   ],
   "tally": {
-   "expected": 19,
-   "present": 15,
+   "expected": 18,
+   "present": 14,
    "apologies": 3,
    "absent": 1,
    "attended": 0,
@@ -13487,7 +13335,7 @@
    "declarations": 2,
    "votes": 0
   },
-  "rate": 79,
+  "rate": 78,
   "upcoming": [],
   "days": [
    {
@@ -13899,25 +13747,6 @@
       "decided": []
      }
     ]
-   },
-   {
-    "day": "2025-12-10",
-    "items": [
-     {
-      "kind": "meeting",
-      "how": "present",
-      "role": "Committee Member",
-      "committee": "Overview and Scrutiny Committee",
-      "url": "https://hastings.moderngov.co.uk/ieListDocuments.aspx?CId=391&MId=5640&Ver=4",
-      "business": [
-       "Overview and Scrutiny Work Programme",
-       "Local Government Reorganisation Submission Review",
-       "Discussion with East Sussex Healthcare Trust (ESHT) Representatives",
-       "Financial and Performance Monitoring"
-      ],
-      "decided": []
-     }
-    ]
    }
   ],
   "council_page": "https://hastings.moderngov.co.uk/mgUserInfo.aspx?UID=142",
@@ -13926,7 +13755,7 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=142",
   "also": [],
   "ref_raw": "142",
-  "summary": "Trevor Webb is a Labour councillor for West St Leonards on Hastings Borough Council. In the last 12 months they were expected at 19 meetings and attended 15 (79%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Labour councillors here. They sent apologies for 3 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings."
+  "summary": "Trevor Webb is a Labour councillor for West St Leonards on Hastings Borough Council. In the last 12 months they were expected at 18 meetings and attended 14 (78%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Labour councillors here. They sent apologies for 3 meetings and were recorded absent without apologies at 1. They also attended 2 meetings as a substitute or as a visiting councillor. They sit on 6 committees and bodies. They declared an interest at 2 meetings."
  },
  "hbc-2815": {
   "name": "Doreena Ross",
@@ -14595,6 +14424,6 @@
   "declarations_page": "https://hastings.moderngov.co.uk/mgListDeclarationsOfInterest.aspx?UID=2320",
   "also": [],
   "ref_raw": "2320",
-  "summary": "Helen Kay is a Labour councillor for Wishing Tree on Hastings Borough Council. Their posts: Anti-Poverty Champion, Labour Group Leader. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 83% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Overview and Scrutiny Committee."
+  "summary": "Helen Kay is a Labour councillor for Wishing Tree on Hastings Borough Council. Their posts: Anti-Poverty Champion, Labour Group Leader. In the last 12 months they were expected at 10 meetings and attended 9 (90%). The comparable figure is 84% for all Hastings Borough Council councillors in this area and 82% for its Labour councillors here. They sent apologies for 1 meeting. They also attended 1 meeting as a substitute or as a visiting councillor. They sit on 3 committees and bodies, chairing Overview and Scrutiny Committee."
  }
 }

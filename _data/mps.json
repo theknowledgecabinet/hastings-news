@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "35 votes, 11 votes missed, 4 contributions, 4 written questions, 5 answers received",
+  "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,11 +75,11 @@
     ]
    }
   ],
-  "checked": "2026-12-10T23:41:36+00:00",
+  "checked": "2026-12-11T00:12:24+00:00",
   "last30": {
    "vote": 35,
    "speech": 4,
-   "question": 4,
+   "question": 2,
    "answer": 5,
    "edm": 0,
    "interest": 0,

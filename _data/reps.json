@@ -11,7 +11,7 @@
    "contact": "https://members.parliament.uk/member/5192/contact",
    "parliament": "https://members.parliament.uk/member/5192",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "last30_text": "35 votes, 11 votes missed, 4 contributions, 4 written questions, 5 answers received"
+   "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
   }
  ],
  "councils": [],
@@ -88,7 +88,7 @@
     "contact": "https://members.parliament.uk/member/5192/contact",
     "parliament": "https://members.parliament.uk/member/5192",
     "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-    "last30_text": "35 votes, 11 votes missed, 4 contributions, 4 written questions, 5 answers received"
+    "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
    },
    "sections": [
     {
@@ -125,7 +125,7 @@
          "since": null,
          "email": "cllr.sorrell.marlow-eastwood@hastings.gov.uk",
          "url": "/representatives/hastings-borough/sorrell-marlow-eastwood/",
-         "attendance_text": "14 of 15 meetings (93%)"
+         "attendance_text": "13 of 14 meetings (93%)"
         }
        ]
       },
@@ -156,7 +156,7 @@
          "since": null,
          "email": "Cllr.Yunis.Smith@Hastings.gov.uk",
          "url": "/representatives/hastings-borough/yunis-smith/",
-         "attendance_text": "18 of 21 meetings (86%)"
+         "attendance_text": "17 of 20 meetings (85%)"
         }
        ]
       },
@@ -236,7 +236,7 @@
          "since": null,
          "email": "cllr.adele.bates@hastings.gov.uk",
          "url": "/representatives/hastings-borough/adele-bates/",
-         "attendance_text": "10 of 13 meetings (77%)"
+         "attendance_text": "10 of 12 meetings (83%)"
         },
         {
          "name": "Solly Solamito",
@@ -298,7 +298,7 @@
          "since": null,
          "email": "cllr.amanda.jobson@hastings.gov.uk",
          "url": "/representatives/hastings-borough/amanda-jobson/",
-         "attendance_text": "18 of 18 meetings (100%)"
+         "attendance_text": "17 of 17 meetings (100%)"
         },
         {
          "name": "Paula Warne",
@@ -311,7 +311,7 @@
          "since": null,
          "email": "cllr.paula.warne@hastings.gov.uk",
          "url": "/representatives/hastings-borough/paula-warne/",
-         "attendance_text": "22 of 24 meetings (92%)"
+         "attendance_text": "21 of 23 meetings (91%)"
         }
        ]
       },
@@ -329,7 +329,7 @@
          "since": null,
          "email": "cllr.danuta.kean@hastings.gov.uk",
          "url": "/representatives/hastings-borough/danuta-kean/",
-         "attendance_text": "8 of 11 meetings (73%)"
+         "attendance_text": "8 of 10 meetings (80%)"
         },
         {
          "name": "Will Chapman",
@@ -484,7 +484,7 @@
          "since": null,
          "email": "cllr.andy.batsford@hastings.gov.uk",
          "url": "/representatives/hastings-borough/andy-batsford/",
-         "attendance_text": "5 of 13 meetings (38%)"
+         "attendance_text": "4 of 12 meetings (33%)"
         },
         {
          "name": "Peter Clarke",
@@ -515,7 +515,7 @@
          "since": null,
          "email": "cllr.glenn.haffenden@hastings.gov.uk",
          "url": "/representatives/hastings-borough/glenn-haffenden/",
-         "attendance_text": "17 of 18 meetings (94%)"
+         "attendance_text": "16 of 17 meetings (94%)"
         },
         {
          "name": "Natalie Gaimster",
@@ -559,7 +559,7 @@
          "since": null,
          "email": "cllr.trevor.webb@hastings.gov.uk",
          "url": "/representatives/hastings-borough/trevor-webb/",
-         "attendance_text": "15 of 19 meetings (79%)"
+         "attendance_text": "14 of 18 meetings (78%)"
         }
        ]
       },
