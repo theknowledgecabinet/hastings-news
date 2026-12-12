@@ -216,14 +216,14 @@
    "keypost": false,
    "keyposts": null,
    "service": "A year or more",
-   "expected": 12,
-   "present": 10,
+   "expected": 11,
+   "present": 9,
    "apologies": 2,
    "absent": 0,
    "other": 0,
    "declarations": 0,
    "votes": 0,
-   "rate": 83,
+   "rate": 82,
    "committees": 5
   },
   {
@@ -416,14 +416,14 @@
    "keypost": false,
    "keyposts": null,
    "service": "A year or more",
-   "expected": 10,
+   "expected": 9,
    "present": 8,
-   "apologies": 2,
+   "apologies": 1,
    "absent": 0,
    "other": 0,
    "declarations": 0,
    "votes": 0,
-   "rate": 80,
+   "rate": 89,
    "committees": 2
   },
   {
@@ -741,14 +741,14 @@
    "keypost": true,
    "keyposts": "Conservative Group Leader",
    "service": "A year or more",
-   "expected": 16,
-   "present": 9,
+   "expected": 15,
+   "present": 8,
    "apologies": 6,
    "absent": 1,
    "other": 1,
    "declarations": 0,
    "votes": 0,
-   "rate": 56,
+   "rate": 53,
    "committees": 5
   },
   {
@@ -766,8 +766,8 @@
    "keypost": true,
    "keyposts": "Mayor of the Borough of Hastings",
    "service": "A year or more",
-   "expected": 23,
-   "present": 21,
+   "expected": 22,
+   "present": 20,
    "apologies": 2,
    "absent": 0,
    "other": 0,
@@ -920,7 +920,7 @@
    "present": 14,
    "apologies": 3,
    "absent": 1,
-   "other": 2,
+   "other": 1,
    "declarations": 2,
    "votes": 0,
    "rate": 78,
@@ -1010,8 +1010,8 @@
     {
      "name": "Green Party",
      "councillors": 19,
-     "expected": 280,
-     "present": 246,
+     "expected": 278,
+     "present": 244,
      "apologies": 34,
      "absent": 0,
      "other": 9,
@@ -1036,39 +1036,39 @@
      "present": 28,
      "apologies": 4,
      "absent": 2,
-     "other": 3,
+     "other": 2,
      "declarations": 2,
      "rate": 82
     },
     {
      "name": "Conservative",
      "councillors": 2,
-     "expected": 30,
-     "present": 22,
+     "expected": 29,
+     "present": 21,
      "apologies": 7,
      "absent": 1,
      "other": 1,
      "declarations": 2,
-     "rate": 73
+     "rate": 72
     },
     {
      "name": "Independent",
      "councillors": 2,
-     "expected": 22,
+     "expected": 21,
      "present": 12,
-     "apologies": 9,
+     "apologies": 8,
      "absent": 1,
      "other": 0,
      "declarations": 0,
-     "rate": 55
+     "rate": 57
     }
    ],
    "councillors": 32,
-   "expected": 412,
-   "present": 346,
-   "apologies": 62,
+   "expected": 408,
+   "present": 343,
+   "apologies": 61,
    "absent": 4,
-   "other": 16,
+   "other": 15,
    "declarations": 8,
    "rate": 84
   },
@@ -1116,16 +1116,16 @@
    "constituency": "Hastings and Rye",
    "url": "/representatives/hastings-and-rye/mp/",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 9 times in 6 debates (about 1,246 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2).",
+   "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 8 times in 5 debates (about 1,140 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"Ofgem January Energy Price Cap\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2).",
    "since": "2026-11-03",
    "votes_total": 59,
    "votes_cast": 48,
    "missed": 11,
    "rate": 81,
    "against_party": 0,
-   "speeches": 9,
-   "speech_words": 1246,
-   "debates": 6,
+   "speeches": 8,
+   "speech_words": 1140,
+   "debates": 5,
    "top_debates": [
     {
      "name": "Business of the House",
@@ -1136,15 +1136,15 @@
      "count": 1
     },
     {
-     "name": "International Update",
-     "count": 1
-    },
-    {
      "name": "Ofgem January Energy Price Cap",
      "count": 1
     },
     {
      "name": "Strengthening Community Resilience",
+     "count": 1
+    },
+    {
+     "name": "Topical Questions",
      "count": 1
     }
    ],

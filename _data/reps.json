@@ -11,7 +11,7 @@
    "contact": "https://members.parliament.uk/member/5192/contact",
    "parliament": "https://members.parliament.uk/member/5192",
    "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-   "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
+   "last30_text": "32 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
   }
  ],
  "councils": [],
@@ -88,7 +88,7 @@
     "contact": "https://members.parliament.uk/member/5192/contact",
     "parliament": "https://members.parliament.uk/member/5192",
     "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-    "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
+    "last30_text": "32 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received"
    },
    "sections": [
     {
@@ -236,7 +236,7 @@
          "since": null,
          "email": "cllr.adele.bates@hastings.gov.uk",
          "url": "/representatives/hastings-borough/adele-bates/",
-         "attendance_text": "10 of 12 meetings (83%)"
+         "attendance_text": "9 of 11 meetings (82%)"
         },
         {
          "name": "Solly Solamito",
@@ -267,7 +267,7 @@
          "since": "2024-05-06",
          "email": "cllr.paul.foster@hastings.gov.uk",
          "url": "/representatives/hastings-borough/paul-foster/",
-         "attendance_text": "9 of 16 meetings (56%)"
+         "attendance_text": "8 of 15 meetings (53%)"
         },
         {
          "name": "Rob Drew",
@@ -311,7 +311,7 @@
          "since": null,
          "email": "cllr.paula.warne@hastings.gov.uk",
          "url": "/representatives/hastings-borough/paula-warne/",
-         "attendance_text": "21 of 23 meetings (91%)"
+         "attendance_text": "20 of 22 meetings (91%)"
         }
        ]
       },
@@ -329,7 +329,7 @@
          "since": null,
          "email": "cllr.danuta.kean@hastings.gov.uk",
          "url": "/representatives/hastings-borough/danuta-kean/",
-         "attendance_text": "8 of 10 meetings (80%)"
+         "attendance_text": "8 of 9 meetings (89%)"
         },
         {
          "name": "Will Chapman",

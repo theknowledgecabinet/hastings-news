@@ -10,7 +10,7 @@
   "contact": "https://members.parliament.uk/member/5192/contact",
   "parliament": "https://members.parliament.uk/member/5192",
   "portrait": "https://members-api.parliament.uk/api/Members/5192/Portrait?cropType=OneOne&webVersion=true",
-  "last30_text": "35 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received",
+  "last30_text": "32 votes, 11 votes missed, 4 contributions, 2 written questions, 5 answers received",
   "synopsis": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye , and has been an MP continually since 4 July 2024.",
   "committees": [
    {
@@ -75,9 +75,9 @@
     ]
    }
   ],
-  "checked": "2026-12-11T23:42:38+00:00",
+  "checked": "2026-12-12T00:13:23+00:00",
   "last30": {
-   "vote": 35,
+   "vote": 32,
    "speech": 4,
    "question": 2,
    "answer": 5,
@@ -1876,33 +1876,8 @@
       "where": null
      }
     ]
-   },
-   {
-    "day": "2026-10-12",
-    "items": [
-     {
-      "kind": "speech",
-      "title": "International Update",
-      "url": "https://hansard.parliament.uk/Commons/2026-10-12/debates/54FB2EDB-83AF-40FE-8A98-A914AD221CD7/InternationalUpdate#contribution-1151BB9B-ED14-4FB0-985D-54A6296A222E",
-      "line": "Spoke in \"International Update\" (Commons Chamber): \"I welcome the Prime Minister’s commitment to strengthening relations with our European neighbours. Can I give him one example of how he can boost economic growth by doing just that on the south coast? Thousands of the people I represent have called for interna\"",
-      "how": null,
-      "teller": null,
-      "result": null,
-      "ayes": null,
-      "noes": null,
-      "against_party": null,
-      "party_side": null,
-      "text": "I welcome the Prime Minister’s commitment to strengthening relations with our European neighbours. Can I give him one example of how he can boost economic growth by doing just that on the south coast? Thousands of the people I represent have called for international trains to come back to Ashford International. It would boost our economy by £2.7 billion and bring half a million more visitors to Sussex and Kent every year, and we have an international terminal sitting there ready to be used. It is a no-brainer, so will the Prime Minister give me his commitment that he will support this, like the Transport Secretary?",
-      "question": null,
-      "by": null,
-      "tabled": null,
-      "category": null,
-      "supporters": null,
-      "where": "Commons Chamber"
-     }
-    ]
    }
   ],
-  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 9 times in 6 debates (about 1,246 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"International Update\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
+  "summary": "Helena Dollimore is the Labour (Co-op) MP for Hastings and Rye. Of the 59 Commons votes recorded since 3 November 2026, they voted in 48 (81%), always with most Labour (Co-op) MPs. They spoke 8 times in 5 debates (about 1,140 words); most often in \"Business of the House\", \"Access to Legal Services\" and \"Ofgem January Energy Price Cap\". They tabled 8 written questions, most often to the Department for Digital, Culture, Media and Sport (3) and the Department for Environment, Food and Rural Affairs (2)."
  }
 }

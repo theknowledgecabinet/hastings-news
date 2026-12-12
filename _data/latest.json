@@ -5,25 +5,6 @@
  "edition_label": "Evening edition",
  "forecast": [
   {
-   "day": "2026-12-11",
-   "code": 51,
-   "words": "light drizzle",
-   "icon": "🌦️",
-   "high": 10,
-   "low": 1,
-   "rain_chance": 88,
-   "rain_mm": 0.9,
-   "wind": 9,
-   "gusts": 19,
-   "direction": "northerly",
-   "sunrise": "07:49",
-   "sunset": "15:51",
-   "summary": "Light drizzle likely. A high of 10°C and a low of 1°C, a moderate breeze from the north. Sunrise 07:49, sunset 15:51.",
-   "label": "Today",
-   "weekday": "Fri 11 Dec",
-   "long": "Friday 11 December"
-  },
-  {
    "day": "2026-12-12",
    "code": 61,
    "words": "light rain",
@@ -38,13 +19,32 @@
    "sunrise": "07:50",
    "sunset": "15:51",
    "summary": "Light rain possible (52% chance). A high of 12°C and a low of 0°C, a moderate breeze from the west. Sunrise 07:50, sunset 15:51.",
-   "label": "Tomorrow",
+   "label": "Today",
    "weekday": "Sat 12 Dec",
    "long": "Saturday 12 December"
+  },
+  {
+   "day": "2026-12-13",
+   "code": 53,
+   "words": "drizzle",
+   "icon": "🌦️",
+   "high": 11,
+   "low": 6,
+   "rain_chance": 66,
+   "rain_mm": 1.1,
+   "wind": 11,
+   "gusts": 22,
+   "direction": "westerly",
+   "sunrise": "07:51",
+   "sunset": "15:51",
+   "summary": "Drizzle likely. A high of 11°C and a low of 6°C, a moderate breeze from the west. Sunrise 07:51, sunset 15:51.",
+   "label": "Tomorrow",
+   "weekday": "Sun 13 Dec",
+   "long": "Sunday 13 December"
   }
  ],
- "today_label": "Friday 11 December 2026",
- "today_short": "Fri 11 Dec",
+ "today_label": "Saturday 12 December 2026",
+ "today_short": "Sat 12 Dec",
  "editions": [
   {
    "name": "morning",
